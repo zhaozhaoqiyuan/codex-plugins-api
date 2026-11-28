@@ -1,0 +1,16 @@
+{
+  "codex_api_mode": true,
+  "edition": "api-skill-adaptation",
+  "source_kind": "cached",
+  "source_plugin": "1password",
+  "source_version": "0.2.0",
+  "required_at_plugin_start": [],
+  "optional_commands_on_use": [
+    "1password-mcp"
+  ],
+  "service_or_platform_requirements": "实际账户操作需要安装并启用本地 1Password MCP，客户端连接需由 1Password 授权；Windows 不支持原稿中的本地 .env 挂载。包不自动注册该服务。",
+  "managed_apps_enabled": false,
+  "upstream_mcp_autostart": false,
+  "upstream_hooks_enabled": false,
+  "validation_scope": "Package structure, immutable source hashes, real Codex install and skills discovery. Service operations require their own runtime and credentials."
+}

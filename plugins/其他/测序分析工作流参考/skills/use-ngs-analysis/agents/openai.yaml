@@ -1,0 +1,4 @@
+interface:
+  display_name: "测序分析工作流参考"
+  short_description: "参考原有测序分析技能安排数据和统计步骤，核对样本信息、工具版本与结果证据。"
+  default_prompt: "使用 $extra-ngs-analysis:use-ngs-analysis 按我的实际要求完成任务，核对结果与限制。"

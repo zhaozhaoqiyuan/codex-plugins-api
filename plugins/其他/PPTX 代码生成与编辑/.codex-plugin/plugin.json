@@ -1,0 +1,15 @@
+{
+  "name": "extra-pptx-generator",
+  "version": "1.0.0",
+  "description": "使用已有 PptxGenJS 与 XML 工作流原稿生成或编辑幻灯片，核对页面与可编辑内容。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "PPTX 代码生成与编辑",
+    "shortDescription": "使用已有 PptxGenJS 与 XML 工作流原稿生成或编辑幻灯片，核对页面与可编辑内容。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

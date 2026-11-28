@@ -1,0 +1,15 @@
+{
+  "name": "extra-circleci",
+  "version": "1.0.0",
+  "description": "依据已有 CircleCI 资料配置与排查持续集成，区分本地配置检查与云端任务结果。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "CircleCI 流水线指南",
+    "shortDescription": "依据已有 CircleCI 资料配置与排查持续集成，区分本地配置检查与云端任务结果。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

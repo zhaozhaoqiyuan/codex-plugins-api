@@ -1,0 +1,67 @@
+{
+  "sources": [
+    {
+      "source": "test-android-apps",
+      "files": [
+        {
+          "path": "plugin.lock.json",
+          "sha256": "abdf510d1cab3b2bc4036c488b88b0f3014536cd049a5ac31a0591520bce7001"
+        },
+        {
+          "path": ".codex-plugin/plugin.json",
+          "sha256": "0b5ddf8db9cd0ce0364b8fdc3743593491b7fd57cab1ad957409f46d66c2265f"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "6ac5844288465f50e9eece2510b4ba1ac374ac32f4517a940a936cd8443e46c7"
+        },
+        {
+          "path": "assets/app-icon.png",
+          "sha256": "3e9984bfb849473e25a31b2df5b030209f27f76c0a5754008aa0460599ee34b4"
+        },
+        {
+          "path": "assets/test-android-apps-small.svg",
+          "sha256": "5d3932c17c9320ff877842f6684dadb9c914d3621c3c538bbef4aa5481d8b21e"
+        },
+        {
+          "path": "skills/android-emulator-qa/LICENSE.txt",
+          "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9"
+        },
+        {
+          "path": "skills/android-emulator-qa/SKILL.md",
+          "sha256": "0ce182ad60db73ea663f0eab6793f4fbf63b4b4e2ebba596a61b7b3b8985eeac"
+        },
+        {
+          "path": "skills/android-emulator-qa/agents/openai.yaml",
+          "sha256": "044c402ec483ef4e5c0fc50e463b48affed394d16a4e03b8736dae1ec2051874"
+        },
+        {
+          "path": "skills/android-emulator-qa/scripts/ui_pick.py",
+          "sha256": "642b10a7f6a84dc456cdec703f22a542703bdc6b48e75a77511a870953b138c8"
+        },
+        {
+          "path": "skills/android-emulator-qa/scripts/ui_tree_summarize.py",
+          "sha256": "9f3cb05ff7c67a5efa1bf29020a16b85dfb61afbac9fbe1c2dc775e01c45443b"
+        },
+        {
+          "path": "skills/android-performance/SKILL.md",
+          "sha256": "931867cdf98318c0efaad503c87f2e29e4650d97d4f2bc80e58490e0011aa791"
+        },
+        {
+          "path": "skills/android-performance/agents/openai.yaml",
+          "sha256": "1655cec8c00430ff778fd7f0ccb45a40faa117766591f74fc690d8d6f855ab79"
+        },
+        {
+          "path": "skills/android-performance/scripts/heapprofd_reports.sh",
+          "sha256": "908b41329a7c80e6772ce5000471848e746c49650fa7b6a03bc50515e24c427d"
+        },
+        {
+          "path": "skills/android-performance/scripts/simpleperf_hotspots.sh",
+          "sha256": "a10d44c7cad6509b954292183ebb4acc67005ea16a9b8ae0398ea3857d5d6afb"
+        }
+      ],
+      "archive": "sources.zip"
+    }
+  ],
+  "storage": "zip-original-paths-v1"
+}

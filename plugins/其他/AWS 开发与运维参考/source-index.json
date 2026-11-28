@@ -1,0 +1,142 @@
+{
+  "source": "aws-core",
+  "topics": [
+    {
+      "topic": "amazon-bedrock",
+      "path": "aws-core/skills/amazon-bedrock/SKILL.md",
+      "summary": "Builds generative AI applications on Amazon Bedrock. Covers model invocation (Converse API, InvokeModel), RAG with Knowledge Bases, Bedrock Agents, Guardrails, and AgentCore (inclu"
+    },
+    {
+      "topic": "aws-ai-ml",
+      "path": "aws-core/skills/aws-ai-ml/SKILL.md",
+      "summary": ""
+    },
+    {
+      "topic": "aws-auth",
+      "path": "aws-core/skills/aws-auth/SKILL.md",
+      "summary": ""
+    },
+    {
+      "topic": "aws-billing-and-cost-management",
+      "path": "aws-core/skills/aws-billing-and-cost-management/SKILL.md",
+      "summary": ""
+    },
+    {
+      "topic": "aws-blocks",
+      "path": "aws-core/skills/aws-blocks/SKILL.md",
+      "summary": "Guides building full-stack applications with AWS Blocks — an Infrastructure-from-Code framework. Applies when creating APIs, selecting Building Blocks (KVStore, DistributedTable, D"
+    },
+    {
+      "topic": "aws-cdk",
+      "path": "aws-core/skills/aws-cdk/SKILL.md",
+      "summary": "Authors, deploys, and troubleshoots AWS infrastructure using CDK with TypeScript or Python. Covers best practices, stack architecture, and construct patterns. Applies when writing "
+    },
+    {
+      "topic": "aws-cloudformation",
+      "path": "aws-core/skills/aws-cloudformation/SKILL.md",
+      "summary": "Authors, validates, and troubleshoots AWS CloudFormation templates. Covers template authoring with secure defaults, local validation with either cfn-lint or cloudformation-validate"
+    },
+    {
+      "topic": "aws-compute",
+      "path": "aws-core/skills/aws-compute/SKILL.md",
+      "summary": "Provisions, scales, and operates Amazon EC2 virtual-machine workloads: instance-type selection (Graviton/Arm64, burstable T credits, GPU, instance store vs EBS), launch templates, "
+    },
+    {
+      "topic": "aws-containers",
+      "path": "aws-core/skills/aws-containers/SKILL.md",
+      "summary": "Builds and deploys containerized workloads on Elastic Kubernetes Service (EKS), Elastic Container Service (ECS), Fargate, and ECR (Elastic Container Registry). Covers general EKS k"
+    },
+    {
+      "topic": "aws-database",
+      "path": "aws-core/skills/aws-database/SKILL.md",
+      "summary": "Routes any task involving AWS databases — choosing, comparing, recommending, getting started with, or operating a database — to the correct service-specific skill. Supersedes gener"
+    },
+    {
+      "topic": "aws-deployment",
+      "path": "aws-core/skills/aws-deployment/SKILL.md",
+      "summary": "Configures CI/CD pipelines using AWS CodePipeline, CodeBuild, CodeDeploy, CodeConnections, and CodeArtifact. Covers CodePipeline V2 (triggers, variables, execution modes, cross-acc"
+    },
+    {
+      "topic": "aws-emulator",
+      "path": "aws-core/skills/aws-emulator/SKILL.md",
+      "summary": "-"
+    },
+    {
+      "topic": "aws-iam",
+      "path": "aws-core/skills/aws-iam/SKILL.md",
+      "summary": "-"
+    },
+    {
+      "topic": "aws-investigation",
+      "path": "aws-core/skills/aws-investigation/SKILL.md",
+      "summary": "-"
+    },
+    {
+      "topic": "aws-messaging-and-streaming",
+      "path": "aws-core/skills/aws-messaging-and-streaming/SKILL.md",
+      "summary": "-"
+    },
+    {
+      "topic": "aws-networking",
+      "path": "aws-core/skills/aws-networking/SKILL.md",
+      "summary": "Routes AWS networking requests to the correct service skill for implementation. Covers Route 53 (DNS, health checks, routing policies, Resolver, DNS Firewall), CloudFront (caching,"
+    },
+    {
+      "topic": "aws-observability",
+      "path": "aws-core/skills/aws-observability/SKILL.md",
+      "summary": "-"
+    },
+    {
+      "topic": "aws-sdk-js-v3-usage",
+      "path": "aws-core/skills/aws-sdk-js-v3-usage/SKILL.md",
+      "summary": ""
+    },
+    {
+      "topic": "aws-sdk-python-usage",
+      "path": "aws-core/skills/aws-sdk-python-usage/SKILL.md",
+      "summary": ""
+    },
+    {
+      "topic": "aws-sdk-swift-usage",
+      "path": "aws-core/skills/aws-sdk-swift-usage/SKILL.md",
+      "summary": ""
+    },
+    {
+      "topic": "aws-secrets-manager",
+      "path": "aws-core/skills/aws-secrets-manager/SKILL.md",
+      "summary": ""
+    },
+    {
+      "topic": "aws-security",
+      "path": "aws-core/skills/aws-security/SKILL.md",
+      "summary": "AWS security service suitability, coverage and cost recommendations: WAF/origin overlap, AWS Network Firewall inspection coverage and policy review, VPC endpoint, Transit Gateway/C"
+    },
+    {
+      "topic": "aws-serverless",
+      "path": "aws-core/skills/aws-serverless/SKILL.md",
+      "summary": "Routes serverless requests to a compute form factor and the skill that owns it. Applies to Lambda, API Gateway, EventBridge, Step Functions and event-driven work while the compute,"
+    },
+    {
+      "topic": "aws-storage",
+      "path": "aws-core/skills/aws-storage/SKILL.md",
+      "summary": "Selects, investigates, and compares AWS object, file, and block storage services, and answers cost, performance, configuration, security, and troubleshooting questions about storag"
+    },
+    {
+      "topic": "aws-well-architected-review",
+      "path": "aws-core/skills/aws-well-architected-review/SKILL.md",
+      "summary": "Performs a full AWS Well-Architected Framework review evaluating every framework question across all pillars discovered from the live AWS documentation by analyzing code, IaC, and "
+    },
+    {
+      "topic": "launch-with-aws",
+      "path": "aws-core/skills/launch-with-aws/SKILL.md",
+      "summary": "Migrates vibe-coded web applications to AWS. Handles the full workflow from analysis through migration to deployment, producing deployable AWS Blocks infrastructure code. Supports "
+    },
+    {
+      "topic": "signing-in-to-aws",
+      "path": "aws-core/skills/signing-in-to-aws/SKILL.md",
+      "summary": ""
+    }
+  ],
+  "archive": "source-archive/sources.zip",
+  "reader": "scripts/read-source.ps1"
+}

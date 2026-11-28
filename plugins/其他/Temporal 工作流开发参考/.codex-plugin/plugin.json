@@ -1,0 +1,15 @@
+{
+  "name": "extra-temporal",
+  "version": "1.0.0",
+  "description": "使用已有 Temporal 资料编写和检查持久化工作流，核对重试、确定性与实际运行状态。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Temporal 工作流开发参考",
+    "shortDescription": "使用已有 Temporal 资料编写和检查持久化工作流，核对重试、确定性与实际运行状态。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

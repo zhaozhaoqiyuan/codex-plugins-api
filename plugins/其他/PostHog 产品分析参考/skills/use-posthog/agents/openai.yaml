@@ -1,0 +1,4 @@
+interface:
+  display_name: "PostHog 产品分析参考"
+  short_description: "根据已有 PostHog 资料编写埋点和分析查询，明确真实数据、时间范围与服务授权。"
+  default_prompt: "使用 $extra-posthog:use-posthog 按我的实际要求完成任务，核对结果与限制。"

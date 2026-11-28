@@ -1,0 +1,4 @@
+interface:
+  display_name: "Web 数据可视化参考"
+  short_description: "根据原有图表与数据叙事资料实现交互可视化，核对数据单位、筛选与图形含义。"
+  default_prompt: "使用 $extra-build-web-data-visualization:use-build-web-data-visualization 按我的实际要求完成任务，核对结果与限制。"

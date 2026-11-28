@@ -1,0 +1,4 @@
+interface:
+  display_name: "Superdesign 设计技能"
+  short_description: "使用已下载的 Superdesign 设计资料规划界面与视觉方案，按需检查 CLI 和服务登录。"
+  default_prompt: "使用 $extra-superdesign:use-superdesign 按我的实际要求完成任务，核对结果与限制。"

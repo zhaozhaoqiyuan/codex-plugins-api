@@ -1,0 +1,15 @@
+{
+  "name": "extra-game-studio",
+  "version": "1.0.0",
+  "description": "结合已有 Three.js 与 Phaser 等资料实现游戏原型，验证操作、资源加载和实际运行。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "网页游戏开发技能",
+    "shortDescription": "结合已有 Three.js 与 Phaser 等资料实现游戏原型，验证操作、资源加载和实际运行。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

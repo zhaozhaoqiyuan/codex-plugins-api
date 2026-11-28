@@ -1,0 +1,14 @@
+{
+  "codex_api_mode": true,
+  "edition": "api-skill-adaptation",
+  "source_kind": "cached",
+  "source_plugin": "sentry",
+  "source_version": "0.1.2",
+  "required_at_plugin_start": [],
+  "optional_commands_on_use": [],
+  "service_or_platform_requirements": "读取组织、项目与事件需要用户自己的 Sentry 权限；没有凭证时可分析用户导出的资料。",
+  "managed_apps_enabled": false,
+  "upstream_mcp_autostart": false,
+  "upstream_hooks_enabled": false,
+  "validation_scope": "Package structure, immutable source hashes, real Codex install and skills discovery. Service operations require their own runtime and credentials."
+}

@@ -1,0 +1,91 @@
+{
+  "sources": [
+    {
+      "source": "mixpanel-headless",
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "e68b3689010d9df0664ae23d72078ca36e2df7df704e568bdb09f9b072a4bb9e"
+        },
+        {
+          "path": "README.md",
+          "sha256": "ef5206ada58342dad614920dfbdfff5fc9b2ad1a1d7a0a82c66aa1e3761abb0b"
+        },
+        {
+          "path": ".codex-plugin/plugin.json",
+          "sha256": "8a2c16d4c15f89edf3963b32dc76ef03cc8ead74f57cfa9a98d299ac91e140df"
+        },
+        {
+          "path": "assets/app-icon.png",
+          "sha256": "1c3816789a9149e2e94f384e9364c044b3e226939a3232b702eb1f0c0a3406de"
+        },
+        {
+          "path": "assets/logo-dark.png",
+          "sha256": "0f47a5c3f481ac76b88e326befdb1267e58ef12e6a9a7f3bfcf94d88eb42e42d"
+        },
+        {
+          "path": "assets/logo.png",
+          "sha256": "3ebcb85818875354ca119b5651b1eee0467fa50d3ddf4243104dada9381ed8c2"
+        },
+        {
+          "path": "assets/screenshot-1.png",
+          "sha256": "9084092ced779fc0f386d2cef1eb064b9d39821c3cbbd5cc1e0b9fc3f2bedf0c"
+        },
+        {
+          "path": "assets/screenshot-2.png",
+          "sha256": "1824a9eb749a47d177ce50f2cb5005035ce1230e2e03dec672d744a388550e6a"
+        },
+        {
+          "path": "assets/screenshot-3.png",
+          "sha256": "b3dac7eab6a9dd0a3060778c345529dfe1d7881e07c774b950e5d696160f3b39"
+        },
+        {
+          "path": "skills/dashboard-expert/SKILL.md",
+          "sha256": "9caccf53e947097de4aea8f0ff2e6f9076ca4604076f1693665e5bf8d5d329e8"
+        },
+        {
+          "path": "skills/dashboard-expert/references/bookmark-pipeline.md",
+          "sha256": "1f196ce5c7d7925ee405136aac729e68943f7aecf7312496c7330942b7722351"
+        },
+        {
+          "path": "skills/dashboard-expert/references/chart-types.md",
+          "sha256": "88c984e9f6600368a40f79195f5896138726cdbb1d05874b5a2b322349fd708d"
+        },
+        {
+          "path": "skills/dashboard-expert/references/dashboard-reference.md",
+          "sha256": "36eb5ad98df081cae66ec042d2cb1cd73e336e6cf8249f3eeff17ed4e2b5ba05"
+        },
+        {
+          "path": "skills/dashboard-expert/references/dashboard-templates.md",
+          "sha256": "bb7ff996d4e3df7edf74d77beba33951069ee1266b173935a9b186d2787bd772"
+        },
+        {
+          "path": "skills/mixpanel-auth/SKILL.md",
+          "sha256": "d813765d0f36fad6f5dc15f6041e33be5554ed0e6b572e13bf11fb1e17669548"
+        },
+        {
+          "path": "skills/mixpanelyst/SKILL.md",
+          "sha256": "33bd3c7ec38e95ac093e48d91f9b18d4dd5943607449812e299f69bafd23c1f1"
+        },
+        {
+          "path": "skills/mixpanelyst/scripts/auth_manager.py",
+          "sha256": "662cac271563a5d3df53b7c337ebdb1a120a07e93beec505167f3ff7acde1b45"
+        },
+        {
+          "path": "skills/mixpanelyst/scripts/help.py",
+          "sha256": "8a3d23d0e76d05934b216e07768a6752c54050314c106f41698d5894296ad4a2"
+        },
+        {
+          "path": "skills/setup/SKILL.md",
+          "sha256": "1724fbfb68297f4fc40c8685bb31934be0efc8f550617242c85df035ebfff6fc"
+        },
+        {
+          "path": "skills/setup/scripts/setup.sh",
+          "sha256": "67a1a0e5804c1cb5b6e4cd25621e74cfead73f98f4bff970f89ffeedbc6503d6"
+        }
+      ],
+      "archive": "sources.zip"
+    }
+  ],
+  "storage": "zip-original-paths-v1"
+}

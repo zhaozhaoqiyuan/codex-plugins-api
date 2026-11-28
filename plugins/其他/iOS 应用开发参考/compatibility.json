@@ -1,0 +1,16 @@
+{
+  "codex_api_mode": true,
+  "edition": "api-skill-adaptation",
+  "source_kind": "cached",
+  "source_plugin": "build-ios-apps",
+  "source_version": "0.1.2",
+  "required_at_plugin_start": [],
+  "optional_commands_on_use": [
+    "xcodebuild"
+  ],
+  "service_or_platform_requirements": "iOS 编译、签名和模拟器需要 macOS/Xcode；Windows 可以阅读与编写代码，不声称完成 iOS 构建。",
+  "managed_apps_enabled": false,
+  "upstream_mcp_autostart": false,
+  "upstream_hooks_enabled": false,
+  "validation_scope": "Package structure, immutable source hashes, real Codex install and skills discovery. Service operations require their own runtime and credentials."
+}

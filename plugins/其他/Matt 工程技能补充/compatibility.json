@@ -1,0 +1,14 @@
+{
+  "codex_api_mode": true,
+  "edition": "api-skill-adaptation",
+  "source_kind": "cached",
+  "source_plugin": "mattpocock-remainder",
+  "source_version": "1.3.3",
+  "required_at_plugin_start": [],
+  "optional_commands_on_use": [],
+  "service_or_platform_requirements": "已在编程开发上传的五个源技能目录不重复归档。本包保留其余工程、沟通及原包试验资料；试验资料不作为已稳定发布功能。只选择用户当前任务相关方法，不执行原平台初始化、自动分支或委派代理。",
+  "managed_apps_enabled": false,
+  "upstream_mcp_autostart": false,
+  "upstream_hooks_enabled": false,
+  "validation_scope": "Package structure, immutable source hashes, real Codex install and skills discovery. Service operations require their own runtime and credentials."
+}

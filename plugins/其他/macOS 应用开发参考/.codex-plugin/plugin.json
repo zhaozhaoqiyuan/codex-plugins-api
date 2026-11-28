@@ -1,0 +1,15 @@
+{
+  "name": "extra-build-macos-apps",
+  "version": "1.0.0",
+  "description": "参考 AppKit 与 SwiftUI 原有资料编写桌面应用代码，核对构建环境和平台要求。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "macOS 应用开发参考",
+    "shortDescription": "参考 AppKit 与 SwiftUI 原有资料编写桌面应用代码，核对构建环境和平台要求。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

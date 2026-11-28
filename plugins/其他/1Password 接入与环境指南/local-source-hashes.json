@@ -1,0 +1,59 @@
+{
+  "sources": [
+    {
+      "source": "1password",
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "20ba69f5a3bb735bb5580001790f98a086f949b91ac194cb01f53fb7d080e3c9"
+        },
+        {
+          "path": ".codex-plugin/plugin.json",
+          "sha256": "0c1f452b94a16eb5b77c6532996a65e34ebd6f7a6a63305316cdbe265a69e195"
+        },
+        {
+          "path": ".codex-plugin/assets/composer-icon.svg",
+          "sha256": "7d94577e881e3c80da7e924e6f36724ed4e3493b8608268b62aa47798ae8ef44"
+        },
+        {
+          "path": ".codex-plugin/assets/logo.svg",
+          "sha256": "7d94577e881e3c80da7e924e6f36724ed4e3493b8608268b62aa47798ae8ef44"
+        },
+        {
+          "path": "assets/icon.svg",
+          "sha256": "7d94577e881e3c80da7e924e6f36724ed4e3493b8608268b62aa47798ae8ef44"
+        },
+        {
+          "path": "assets/logo-dark.png",
+          "sha256": "263d62cd7e603693af64aa1b584f3e1a826042515f1dae6fdc927bbd22b416f2"
+        },
+        {
+          "path": "assets/logo-light.png",
+          "sha256": "b055bb8f810918db3c7fbad183d169dad2e80851fa402d1b819de0a8c6b11ea2"
+        },
+        {
+          "path": "assets/logo.svg",
+          "sha256": "35d710dbfd8d5635304c0e2414ac763e2e33dbe0de59cf9b82734c7de5e6f04d"
+        },
+        {
+          "path": "skills/1password-environments/SKILL.md",
+          "sha256": "c25edd71a0aff056a8222c71fdbba946b3af5947d9d60242e0a6c927f3264507"
+        },
+        {
+          "path": "skills/1password-environments/agents/openai.yaml",
+          "sha256": "b4fd4c376be9e180d403d645f3410f77e9e773780ca40a9e477c23a8354cf25f"
+        },
+        {
+          "path": "skills/1password-environments/assets/icon.svg",
+          "sha256": "7d94577e881e3c80da7e924e6f36724ed4e3493b8608268b62aa47798ae8ef44"
+        },
+        {
+          "path": "skills/1password-environments/assets/logo.png",
+          "sha256": "b055bb8f810918db3c7fbad183d169dad2e80851fa402d1b819de0a8c6b11ea2"
+        }
+      ],
+      "archive": "sources.zip"
+    }
+  ],
+  "storage": "zip-original-paths-v1"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Falcon Foundry 开发参考"
+  short_description: "使用已有 Foundry 示例与技能资料编写应用和集成，核对 SDK、凭证与资源作用范围。"
+  default_prompt: "使用 $extra-crowdstrike-falcon-foundry:use-crowdstrike-falcon-foundry 按我的实际要求完成任务，核对结果与限制。"

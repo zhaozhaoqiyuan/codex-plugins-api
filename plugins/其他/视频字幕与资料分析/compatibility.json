@@ -1,0 +1,14 @@
+{
+  "codex_api_mode": true,
+  "edition": "api-skill-adaptation",
+  "source_kind": "local",
+  "source_plugin": "video-understanding",
+  "source_version": null,
+  "required_at_plugin_start": [],
+  "optional_commands_on_use": [],
+  "service_or_platform_requirements": "先区分实际获得的字幕、章节、视频帧和仅有标题/简介的资料。只有标题或链接时不能声称已观看视频。使用用户提供的字幕或合法可访问的数据生成摘要、时间线和待核查点。需要转写或多模态理解时核对当前 API 模型与工具能力，缺少后端就明确说明，不能把原稿的 web_fetch 等名称当作必定存在的工具。",
+  "managed_apps_enabled": false,
+  "upstream_mcp_autostart": false,
+  "upstream_hooks_enabled": false,
+  "validation_scope": "Package structure, immutable source hashes, real Codex install and skills discovery. Service operations require their own runtime and credentials."
+}

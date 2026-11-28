@@ -1,0 +1,16 @@
+{
+  "codex_api_mode": true,
+  "edition": "api-skill-adaptation",
+  "source_kind": "local",
+  "source_plugin": "pptx-generator",
+  "source_version": null,
+  "required_at_plugin_start": [],
+  "optional_commands_on_use": [
+    "node"
+  ],
+  "service_or_platform_requirements": "创建新 PPTX 时可采用 PptxGenJS，修改模板时先检查 ZIP/XML 结构及关系。只在项目需要时准备对应 Node 包，不从原环境绝对目录加载。保留用户模板与可编辑文本，核对内容、页数和代表页渲染；无法渲染时说明尚未视觉验收。不调用原生账号的 Spaces 或 Google Slides 连接器。",
+  "managed_apps_enabled": false,
+  "upstream_mcp_autostart": false,
+  "upstream_hooks_enabled": false,
+  "validation_scope": "Package structure, immutable source hashes, real Codex install and skills discovery. Service operations require their own runtime and credentials."
+}

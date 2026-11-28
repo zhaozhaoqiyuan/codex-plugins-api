@@ -1,0 +1,42 @@
+{
+  "source": "crowdstrike-falcon-fusion",
+  "topics": [
+    {
+      "topic": "authoring",
+      "path": "crowdstrike-falcon-fusion/skills/authoring/SKILL.md",
+      "summary": ""
+    },
+    {
+      "topic": "deployment",
+      "path": "crowdstrike-falcon-fusion/skills/deployment/SKILL.md",
+      "summary": ""
+    },
+    {
+      "topic": "execution",
+      "path": "crowdstrike-falcon-fusion/skills/execution/SKILL.md",
+      "summary": ""
+    },
+    {
+      "topic": "foundry-redirect",
+      "path": "crowdstrike-falcon-fusion/skills/foundry-redirect/SKILL.md",
+      "summary": ""
+    },
+    {
+      "topic": "lookup-files",
+      "path": "crowdstrike-falcon-fusion/skills/lookup-files/SKILL.md",
+      "summary": ""
+    },
+    {
+      "topic": "setup",
+      "path": "crowdstrike-falcon-fusion/skills/setup/SKILL.md",
+      "summary": ""
+    },
+    {
+      "topic": "workflows",
+      "path": "crowdstrike-falcon-fusion/skills/workflows/SKILL.md",
+      "summary": ""
+    }
+  ],
+  "archive": "source-archive/sources.zip",
+  "reader": "scripts/read-source.ps1"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "extra-coderabbit",
+  "version": "1.0.0",
+  "description": "根据已有 CodeRabbit 资料准备代码审查流程，检查客户端和实际可读取的审查结果。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "CodeRabbit 审查接入指南",
+    "shortDescription": "根据已有 CodeRabbit 资料准备代码审查流程，检查客户端和实际可读取的审查结果。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

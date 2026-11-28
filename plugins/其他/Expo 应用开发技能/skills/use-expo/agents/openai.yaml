@@ -1,0 +1,4 @@
+interface:
+  display_name: "Expo 应用开发技能"
+  short_description: "参考已下载的 Expo 与 React Native 资料实现跨平台应用，核对路由、构建和测试环境。"
+  default_prompt: "使用 $extra-expo:use-expo 按我的实际要求完成任务，核对结果与限制。"

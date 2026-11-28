@@ -1,0 +1,14 @@
+{
+  "codex_api_mode": true,
+  "edition": "api-skill-adaptation",
+  "source_kind": "native",
+  "source_plugin": "pdf",
+  "source_version": "26.1123.11515",
+  "required_at_plugin_start": [],
+  "optional_commands_on_use": [],
+  "service_or_platform_requirements": "本地 PDF 处理可使用 pypdf、ReportLab、PyMuPDF 或 Poppler；先核对实际安装情况。没有原平台运行目录时使用用户项目环境，不引用容器绝对路径。",
+  "managed_apps_enabled": false,
+  "upstream_mcp_autostart": false,
+  "upstream_hooks_enabled": false,
+  "validation_scope": "Package structure, immutable source hashes, real Codex install and skills discovery. Service operations require their own runtime and credentials."
+}

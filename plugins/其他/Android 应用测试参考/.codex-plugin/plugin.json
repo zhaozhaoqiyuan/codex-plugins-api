@@ -1,0 +1,15 @@
+{
+  "name": "extra-test-android-apps",
+  "version": "1.0.0",
+  "description": "依据已有 Android 测试资料制定和执行检查，核对设备、模拟器与可观察的测试证据。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Android 应用测试参考",
+    "shortDescription": "依据已有 Android 测试资料制定和执行检查，核对设备、模拟器与可观察的测试证据。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

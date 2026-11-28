@@ -1,0 +1,4 @@
+interface:
+  display_name: "Boltz 科研接口指南"
+  short_description: "结合已有 Boltz 工作流资料编写科研计算请求，检查客户端、凭证与任务状态。"
+  default_prompt: "使用 $extra-boltz-api-cli:use-boltz-api-cli 按我的实际要求完成任务，核对结果与限制。"

@@ -1,0 +1,12 @@
+{
+  "source": "liuyao-bagua",
+  "topics": [
+    {
+      "topic": "liuyao-bagua",
+      "path": "liuyao-bagua/SKILL.md",
+      "summary": "六爻八卦命理分析。根据用户提供的出生年月日时分，排出八字（四柱）、起六爻卦象，并进行性格、运势解读。触发词：算命、八卦、六爻、命理、看看我的命盘、八字、排盘。"
+    }
+  ],
+  "archive": "source-archive/sources.zip",
+  "reader": "scripts/read-source.ps1"
+}

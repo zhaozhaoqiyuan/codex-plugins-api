@@ -1,0 +1,15 @@
+{
+  "name": "extra-superpowers",
+  "version": "1.0.0",
+  "description": "结合已有开发流程资料理解需求、实施改动和验证行为，保留用户授权与项目实际约束。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Superpowers 开发流程技能",
+    "shortDescription": "结合已有开发流程资料理解需求、实施改动和验证行为，保留用户授权与项目实际约束。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

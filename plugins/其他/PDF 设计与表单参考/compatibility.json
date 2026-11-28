@@ -1,0 +1,16 @@
+{
+  "codex_api_mode": true,
+  "edition": "api-skill-adaptation",
+  "source_kind": "local",
+  "source_plugin": "minimax-pdf",
+  "source_version": null,
+  "required_at_plugin_start": [],
+  "optional_commands_on_use": [
+    "python"
+  ],
+  "service_or_platform_requirements": "根据任务选择 PDF 生成、AcroForm 填写或排版调整，读取相关参考和脚本。使用实际可用的 ReportLab、pypdf、PyMuPDF 或已安装 PDF 工具；先确认依赖，再执行代码。提取文字不等于保留排版；填写表单不应意外丢失字段。渲染并核查代表页，未渲染时明确说明。",
+  "managed_apps_enabled": false,
+  "upstream_mcp_autostart": false,
+  "upstream_hooks_enabled": false,
+  "validation_scope": "Package structure, immutable source hashes, real Codex install and skills discovery. Service operations require their own runtime and credentials."
+}

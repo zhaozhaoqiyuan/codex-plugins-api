@@ -1,0 +1,51 @@
+{
+  "sources": [
+    {
+      "source": "sentry",
+      "files": [
+        {
+          "path": ".mcp.json",
+          "sha256": "c4efdc960531f55167bda03b1e096de01ba190771467a46f4f771b6fdac8598d"
+        },
+        {
+          "path": ".codex-plugin/plugin.json",
+          "sha256": "94cd7467c6b3ddbb5051ec94e95e4d66e1748f4fc7c52d321fabfc35df259b9e"
+        },
+        {
+          "path": "assets/sentry-small.svg",
+          "sha256": "f1de8efc906c03b583b4d74560b003175c8a3d9ea5950d891ce3142fec11ca99"
+        },
+        {
+          "path": "assets/sentry.png",
+          "sha256": "b61e0534635a275cf56f7dad26ac7cc36504b7bd9a60c95791d6e72634129fb1"
+        },
+        {
+          "path": "skills/sentry/LICENSE.txt",
+          "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9"
+        },
+        {
+          "path": "skills/sentry/SKILL.md",
+          "sha256": "c8ae3a1f7521b9b560adf8d0824c5ff49b1182d7f8870361b292ad1803b639c6"
+        },
+        {
+          "path": "skills/sentry/agents/openai.yaml",
+          "sha256": "c7ed57441b9a1e3f4caa19da4d90d432a65cd398c4f361b47dbf9408be0e065f"
+        },
+        {
+          "path": "skills/sentry/assets/sentry-small.svg",
+          "sha256": "f1de8efc906c03b583b4d74560b003175c8a3d9ea5950d891ce3142fec11ca99"
+        },
+        {
+          "path": "skills/sentry/assets/sentry.png",
+          "sha256": "b61e0534635a275cf56f7dad26ac7cc36504b7bd9a60c95791d6e72634129fb1"
+        },
+        {
+          "path": "skills/sentry/scripts/sentry_api.py",
+          "sha256": "d16ea37c73541d3cb704d95510b4908e90f603d4061eed996c093d9c3de326ec"
+        }
+      ],
+      "archive": "sources.zip"
+    }
+  ],
+  "storage": "zip-original-paths-v1"
+}

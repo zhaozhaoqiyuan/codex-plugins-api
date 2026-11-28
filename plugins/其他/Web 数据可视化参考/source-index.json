@@ -1,0 +1,97 @@
+{
+  "source": "build-web-data-visualization",
+  "topics": [
+    {
+      "topic": "accessibility-and-inclusive-visualization",
+      "path": "build-web-data-visualization/skills/accessibility-and-inclusive-visualization/SKILL.md",
+      "summary": "Make data visualizations accessible and inclusive. Use when the user needs chart or diagram accessibility guidance, text alternatives for complex visuals, color and contrast review"
+    },
+    {
+      "topic": "canvas2d-data-visualization",
+      "path": "build-web-data-visualization/skills/canvas2d-data-visualization/SKILL.md",
+      "summary": "Render data visualizations with Canvas2D. Use when the visualization needs high mark counts, fast redraws, immediate-mode rendering, custom hit testing, or a hybrid Canvas plus SVG"
+    },
+    {
+      "topic": "d3-data-visualization",
+      "path": "build-web-data-visualization/skills/d3-data-visualization/SKILL.md",
+      "summary": "Build custom data visualizations with D3. Use when the user needs SVG or DOM-based charts, rich annotation, domain-native contextual backgrounds, data joins, custom scales or inter"
+    },
+    {
+      "topic": "dashboards-and-real-time-visualization",
+      "path": "build-web-data-visualization/skills/dashboards-and-real-time-visualization/SKILL.md",
+      "summary": "Design dashboards and live visualization systems. Use when the user needs monitoring views, streaming charts, coordinated interactions, downsampling, or performance-aware operation"
+    },
+    {
+      "topic": "data-visualization",
+      "path": "build-web-data-visualization/skills/data-visualization/SKILL.md",
+      "summary": "Route web data visualization work. Use when the user needs chart choice, visual critique, dashboards, maps or geospatial views, Gantt timelines, UML/software diagrams, scrollytelli"
+    },
+    {
+      "topic": "gantt-chart-visualization",
+      "path": "build-web-data-visualization/skills/gantt-chart-visualization/SKILL.md",
+      "summary": "Design, critique, route, and implement Gantt charts and schedule visualizations. Use when the user mentions Gantt charts, project schedules, roadmaps with task spans, milestones, d"
+    },
+    {
+      "topic": "geospatial-and-cartographic-visualization",
+      "path": "build-web-data-visualization/skills/geospatial-and-cartographic-visualization/SKILL.md",
+      "summary": "Design geospatial and cartographic visualizations. Use when the user needs help deciding whether to use a map, choosing projections or basemaps, building choropleths or symbol maps"
+    },
+    {
+      "topic": "grammar-of-graphics-and-declarative-visualization",
+      "path": "build-web-data-visualization/skills/grammar-of-graphics-and-declarative-visualization/SKILL.md",
+      "summary": "Build data visualizations with declarative grammars. Use when the user needs Vega-Lite, Vega, Observable Plot, or grammar-of-graphics reasoning, especially for tabular charts that "
+    },
+    {
+      "topic": "node-link-and-diagram-layout",
+      "path": "build-web-data-visualization/skills/node-link-and-diagram-layout/SKILL.md",
+      "summary": "Choose and apply automatic layout strategies for node-link diagrams and connected-node visuals. Use when the user asks how to auto-arrange nodes, reduce line crossings, route edges"
+    },
+    {
+      "topic": "react-and-nextjs-data-visualization",
+      "path": "build-web-data-visualization/skills/react-and-nextjs-data-visualization/SKILL.md",
+      "summary": "Integrate data visualizations into React and Next.js applications. Use when the user needs chart components, UML-like or architecture diagram components, React integration patterns"
+    },
+    {
+      "topic": "reports-pdfs-and-slide-automation",
+      "path": "build-web-data-visualization/skills/reports-pdfs-and-slide-automation/SKILL.md",
+      "summary": "Lay out and export data-rich reports and documents. Use when the user needs report structure, figure packaging, PDFs, PowerPoint or Google Slides automation, or programmatic insert"
+    },
+    {
+      "topic": "scrollytelling-and-parallax-data-visualization",
+      "path": "build-web-data-visualization/skills/scrollytelling-and-parallax-data-visualization/SKILL.md",
+      "summary": "Design and implement parallax scrolling and scrollytelling data visualizations. Use when the user asks for parallax scrolling, scrollytelling, scroll-driven timelines, sticky graph"
+    },
+    {
+      "topic": "statistical-and-uncertainty-visualization",
+      "path": "build-web-data-visualization/skills/statistical-and-uncertainty-visualization/SKILL.md",
+      "summary": "Design statistically honest and uncertainty-aware visualizations. Use when the user needs help showing distributions, intervals, confidence, missingness, sampling effects, or analy"
+    },
+    {
+      "topic": "testing-data-visualizations",
+      "path": "build-web-data-visualization/skills/testing-data-visualizations/SKILL.md",
+      "summary": "Test data visualizations and dashboards. Use when the user needs chart or diagram test strategy, screenshot or image diff testing, visual regression, mocked or synthetic chart data"
+    },
+    {
+      "topic": "threejs-data-visualization",
+      "path": "build-web-data-visualization/skills/threejs-data-visualization/SKILL.md",
+      "summary": "Render WebGL-accelerated data visualizations with Three.js, raw WebGL, deck.gl, luma.gl, PixiJS, Sigma.js, Plotly WebGL traces, ECharts GL, CesiumJS, Babylon.js, or related GPU lib"
+    },
+    {
+      "topic": "typescript-data-visualization-engineering",
+      "path": "build-web-data-visualization/skills/typescript-data-visualization-engineering/SKILL.md",
+      "summary": "Build typed data visualizations in TypeScript. Use when the user wants TypeScript visualization code, typed data models, browser visualization components, UML-like diagram models, "
+    },
+    {
+      "topic": "uml-and-software-architecture-visualization",
+      "path": "build-web-data-visualization/skills/uml-and-software-architecture-visualization/SKILL.md",
+      "summary": "Design, critique, read, write, render, and implement UML and UML-like software diagrams. Use when the user mentions UML, sequence diagrams, class diagrams, activity diagrams, state"
+    },
+    {
+      "topic": "visualization-strategy-and-critique",
+      "path": "build-web-data-visualization/skills/visualization-strategy-and-critique/SKILL.md",
+      "summary": "Choose, lay out, critique, and explain data visualizations. Use when the user asks what visualization fits a dataset or goal, how a chart, dashboard, operational workspace, UML-lik"
+    }
+  ],
+  "archive": "source-archive/sources.zip",
+  "reader": "scripts/read-source.ps1"
+}

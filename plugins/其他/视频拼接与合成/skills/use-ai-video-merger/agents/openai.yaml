@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频拼接与合成"
+  short_description: "设计视频拼接流程、生成本地或浏览器合成代码，并核对输入顺序和输出文件。"
+  default_prompt: "使用 $extra-ai-video-merger:use-ai-video-merger 按我的实际要求完成任务，核对结果与限制。"

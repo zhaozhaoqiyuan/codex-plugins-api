@@ -1,0 +1,731 @@
+{
+  "sources": [
+    {
+      "source": "crowdstrike-falcon-fusion",
+      "files": [
+        {
+          "path": ".gitignore",
+          "sha256": "35d83f46d78888d2bc0001621d9ec4606a7a978da49067d0e5b278e490d32699"
+        },
+        {
+          "path": ".markdownlint.json",
+          "sha256": "f87ee0d92ece42aa692a2d85ff5c318d100df8db905f1d65e47a4ddc045a2eca"
+        },
+        {
+          "path": ".pylintrc",
+          "sha256": "87ad4df9458baf7f23a00520b1add592db5c7750df274d56a2a0b5eaecb9147a"
+        },
+        {
+          "path": "AGENTS.md",
+          "sha256": "455937ba3b3a7d00b5c6a46d6994c8777a0b01b6cb8d96ebbe30b7dff517b4d8"
+        },
+        {
+          "path": "CHANGELOG.md",
+          "sha256": "79a863b8a983d7fa3d9d0e0add0e9f3dc82e3480f93af92402144fd63b6339c7"
+        },
+        {
+          "path": "CITATION.cff",
+          "sha256": "e56c0bd012271b38b5c5c6272f1bddee50a9deced200207fbc8091be8a4c84ca"
+        },
+        {
+          "path": "CLAUDE.md",
+          "sha256": "5ace63f09a9652629b5a4857ac1c7c31caa5a5ffa9ad404f4d3e2a66d6525b21"
+        },
+        {
+          "path": "CODE_OF_CONDUCT.md",
+          "sha256": "2505a709a07b1b152716fd9b9e41aa96b00a9ca4de999364cd60ae360dafe177"
+        },
+        {
+          "path": "CONTRIBUTING.md",
+          "sha256": "df8ede062417c470aa1d754e6a39f7551bf00293665f2c74d805eded57276ba8"
+        },
+        {
+          "path": "GEMINI.md",
+          "sha256": "7d961ce837fbb80f45b060c20d06ec526a9903b754d8df05b2889599f45fbe0a"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "1bde1040fa40cabf8bd1b7d9a27f5668a2bcc5a45a307c9c4e930594a1c65537"
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "70c6cec105f2b770c941471bd0897d6210e7b9ba0514b3cea6243f6eb095b1df"
+        },
+        {
+          "path": "pyproject.toml",
+          "sha256": "8e1d45b2ea0a0f524fb3b69d0311971241ef811b8dfe0537adb065430890436c"
+        },
+        {
+          "path": "README.md",
+          "sha256": "524621e051a425c49626960e67dc8f30809640afafb212986ef4b82ab89a0866"
+        },
+        {
+          "path": "release.sh",
+          "sha256": "b44bba7bec77c4b1e5de161954c66b21bac21b6bf4637e57384fb23549a58055"
+        },
+        {
+          "path": "requirements-test.txt",
+          "sha256": "12edd667fb3eedb4eb3100d352e785c3d62d2f2796c26d9ccf4c683f68058796"
+        },
+        {
+          "path": "requirements.txt",
+          "sha256": "06a234536ea8b3fdc53352f43a4a2d94e8e7987f1ed65cb9e1b6d53fa95c1378"
+        },
+        {
+          "path": "run-ab-test.sh",
+          "sha256": "b5da18fe19f119e9d4cede7426ff96f32d144fa177cf8b24c01675bb5cabcf23"
+        },
+        {
+          "path": "SECURITY.md",
+          "sha256": "1f82c2a5c2a33a513091bd344adfca01b88f5003f39896f0f56c047e9cd0dc4b"
+        },
+        {
+          "path": "SUPPORT.md",
+          "sha256": "ab5c48782de1c8bd3da0d1d88b1aa4dd3e3e234be4b153cdc10996be5b5f44c5"
+        },
+        {
+          "path": "tail-test.sh",
+          "sha256": "82482cb5b470101ec8cd335afc3e6056bbdd31d5f17aad4c285b115c406258f2"
+        },
+        {
+          "path": "test-agy-plugin-swap.sh",
+          "sha256": "29c53dd3f2836683fb256c944f1434c3b5b77c2ec83ea315d365fc9abd621813"
+        },
+        {
+          "path": "test-assistants.sh",
+          "sha256": "7bc99fb740f32763152fdc8e948b6f484bba9a1c93e1b23bcd9f3b3ad29233e2"
+        },
+        {
+          "path": "test-bootstrap-symlink.sh",
+          "sha256": "5e962ed06f6c588c67d0d0cf076e63718961b5bc095c14434216e348d441f424"
+        },
+        {
+          "path": "test-cursor-plugin-stash.sh",
+          "sha256": "baa76399c2fc3bf5be5817ead5a2493466bb289525dd8eb1c78192ac5bedffda"
+        },
+        {
+          "path": "test-hooks.sh",
+          "sha256": "e55ec29adbe10f287ca417d8cf94a3f46ae5b72cd2f204c161bba67016a9f493"
+        },
+        {
+          "path": "test-python-wrapper.sh",
+          "sha256": "2dc505da781fe0b1484824c7c0f02ca6b001255b084b702ffa3414731be8d316"
+        },
+        {
+          "path": "test-result-schema.json",
+          "sha256": "b49e8eb3cf933b6bf8078f0cbf1a6c1a22564d551fcc10340c1da3cd44dfd105"
+        },
+        {
+          "path": "test-scorecard-parser.sh",
+          "sha256": "5b4a7383049029b4fe19335292fab9a720f01e1f4f2224560e6547b3fffc6558"
+        },
+        {
+          "path": "test-skill-isolation.sh",
+          "sha256": "682aa49fd5e1869312b330f5e8847aef35462d2cfeac3271f19f476533cf241d"
+        },
+        {
+          "path": "test-skill-scorecard.sh",
+          "sha256": "a0976922adb611785da99009201e6213bb06e0a0992828d8a030b34102799f86"
+        },
+        {
+          "path": "test-skill.sh",
+          "sha256": "88498b3622ba12fdfe6e2c52b80d280bd5571d939f885a0ae3ba7f817438a8c6"
+        },
+        {
+          "path": "test-validate.sh",
+          "sha256": "bc456fc2ebfb0275a2151b17b98cb35755a165b81745b256f54ccadef905dd40"
+        },
+        {
+          "path": "test-verdict-parser.sh",
+          "sha256": "e99337d9243e95c54ce6bc91f60c794caf0745365c2c32ad897f2ae62e2a3b8c"
+        },
+        {
+          "path": "verify-result-schema.json",
+          "sha256": "f52b6ce09022cd88592497c8bcc82639f8cbafb22df2b97e56f209de0aa88d59"
+        },
+        {
+          "path": "verify-workflows.sh",
+          "sha256": "49dd09f3b219026407c0d8b04d7e5ae5a83fbb057e6939f43e04a78a2dfd596f"
+        },
+        {
+          "path": ".agents/plugins/marketplace.json",
+          "sha256": "d5c7cef7a8d7ac066bb33795301e3cc324048d6ceff1108c456e0e386dac8ec4"
+        },
+        {
+          "path": ".claude-plugin/marketplace.json",
+          "sha256": "83e1e72349898b930e2c6a704182523eef5bf3c4d00821a60ca4f175e891d87a"
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "sha256": "fa6fadb82ef71187ae150c4ad5d5435516ca1a9687b38595c9154c84a2b5a0d2"
+        },
+        {
+          "path": ".codex-plugin/plugin.json",
+          "sha256": "303275f0954040069e3a560c762c31004f2c575cdd51c81cd9a0763b9bf9c927"
+        },
+        {
+          "path": ".cursor-plugin/plugin.json",
+          "sha256": "1983e1369cc43209cfb3ad1c3814ad1436008b5352720c1a54d73fc512178650"
+        },
+        {
+          "path": ".github/copilot-instructions.md",
+          "sha256": "9353125f2e60484a5cc8d5dd6f930c2a1f5ed161fa9c464fdac595e94f5839d8"
+        },
+        {
+          "path": ".github/dependabot.yml",
+          "sha256": "85173cdeacfbff6c6a9ef8bcc0c1c239f6d2af69cd18839f1810c47204d93522"
+        },
+        {
+          "path": ".github/workflows/main.yml",
+          "sha256": "391e76aded06e4b82f2f4555967b67c054b1463426aec9f8113de23ef31c9f33"
+        },
+        {
+          "path": "assets/crowdstrike-logo.png",
+          "sha256": "5132bd5af60a22182bd531e1e9e3f0f11784038b0ef2ef611459af7b80cb6ff9"
+        },
+        {
+          "path": "common/scripts/auth.py",
+          "sha256": "54461ddf436bcc1196a6b9fdf85cdd6c71176b304cf0599fcf4db07b2277cf98"
+        },
+        {
+          "path": "common/scripts/_bootstrap.py",
+          "sha256": "7f269cf67efef820612d3b4f8256734d4b75bf91259f3534f49c60a778598424"
+        },
+        {
+          "path": "hooks/bootstrap.sh",
+          "sha256": "e1f639d8ffa471900d2d62b5e51a73a9bc22ad3647e73a9b7ebcdf7f533f9ff0"
+        },
+        {
+          "path": "hooks/fusion-foundry-bridge.sh",
+          "sha256": "8cd0853cbafc2fc4e6dd73d9c0c69d1c8c139e220c7e0dce5a89b131785b5606"
+        },
+        {
+          "path": "hooks/fusion-skill-router.sh",
+          "sha256": "744402575e4948ea0954733f39d2fb0bb288a1bd58af2a3cbaa0797a35e72e39"
+        },
+        {
+          "path": "hooks/hooks-cursor.json",
+          "sha256": "f043d808a88746c625f67c2ef3f678bb20d616a44fe99370c981ca898bb70ee7"
+        },
+        {
+          "path": "hooks/hooks.json",
+          "sha256": "fb07f4cd785080100a4c2475faac1e36cb204293d5cd564fb439d92c44ed7ba2"
+        },
+        {
+          "path": "hooks/host-output.sh",
+          "sha256": "dc41f402b522d087f6018b4ba39696c7bc3dfef1bc1f34ac9e17aa7c1265ca6e"
+        },
+        {
+          "path": "hooks/state-dir.sh",
+          "sha256": "255618d8f445bf523fc864e4c0db0650f46f8f6ff8aeac9c9c07ea477dfd4a3b"
+        },
+        {
+          "path": "images/alliance-team.png",
+          "sha256": "eff8eeff2d447aa0bfd5b5ccac6a565ed5ed42894db58a5c136a2ca82e503dc0"
+        },
+        {
+          "path": "images/cs-logo-footer.png",
+          "sha256": "77f33b2dc2eae6fb655c257bfa1d8a13f5d945c1c1e8cba358e93274c673c523"
+        },
+        {
+          "path": "images/cs-logo.png",
+          "sha256": "61f4d2f3d6ec66f6fc081e554339de247cf2cda4f7192cb26fe24e2ef3bce45b"
+        },
+        {
+          "path": "scripts/agy-plugin-swap.sh",
+          "sha256": "247a0fcd26b609ccfcabaf6f7aad8daa39529acf2da3a6ad75a7340149f3a57e"
+        },
+        {
+          "path": "scripts/cleanup_workflows.py",
+          "sha256": "4a12fd5755dd28776cb91526f092b32f2c940adea0fd15801bba25dca9979ea9"
+        },
+        {
+          "path": "scripts/convert_catalog_to_yaml.py",
+          "sha256": "3ec6f994a617c0660d82a6fa83d5859f3492b8335b163bfb24c80bbc2d6b2a56"
+        },
+        {
+          "path": "scripts/cursor-plugin-stash.sh",
+          "sha256": "8ddbf655c5046fd6cb325d80c4cc6d36558f6fbe365919170818fb434871b89d"
+        },
+        {
+          "path": "scripts/export-trigger-yaml.sh",
+          "sha256": "925fe216af8843907a140a52d8d3e3193d3c9ef9b2b9605756267329dc886fb0"
+        },
+        {
+          "path": "scripts/python-detect.sh",
+          "sha256": "86a7ac6a297337329eeec20043c5b4cba8cd57409197c0b7ccf16baa4db951b2"
+        },
+        {
+          "path": "scripts/python.sh",
+          "sha256": "9da5374d36729b2879e0ddadd166d59a4dc7f1cfda915fdf199939848edf4136"
+        },
+        {
+          "path": "scripts/setup-python-venv.sh",
+          "sha256": "8856f934ffb00a2115f11e3da4d19024c4fd964b8358f6ce1b71b056f941caee"
+        },
+        {
+          "path": "scripts/skill-isolation.sh",
+          "sha256": "7aaee3f751ecbfc2d681fc6477fea2718a7101dcbb6cc571c67f1d6327de07d7"
+        },
+        {
+          "path": "skills/authoring/SKILL.md",
+          "sha256": "64b8b0fb5f2e39e88dbf6ad84f4a0ba27d10611c5a54eef2795abff51388e27c"
+        },
+        {
+          "path": "skills/authoring/assets/conditional.yaml",
+          "sha256": "ac4e02045e3bcdd62cc13e13edb6e5dc3efc95ed5f6669f04caaf1decd92e99c"
+        },
+        {
+          "path": "skills/authoring/assets/loop-conditional.yaml",
+          "sha256": "487ac6a50b9915db9317119d72d4288392f7e69bd89033200c2950489db03204"
+        },
+        {
+          "path": "skills/authoring/assets/loop.yaml",
+          "sha256": "5e90b732c93ef4fbb98ee40e32583fc64ca400a4ff71df3304b3bb7bba94735f"
+        },
+        {
+          "path": "skills/authoring/assets/single-action.yaml",
+          "sha256": "be07edeb25d059a139694bd4e0f70d1fef0ef01230c80ca7e92431b70fdd6919"
+        },
+        {
+          "path": "skills/authoring/examples/README.md",
+          "sha256": "444f0e04ffb1ab2156bfc6beb57647ee0d593fe8ac338efa834b6216bf66e492"
+        },
+        {
+          "path": "skills/authoring/examples/identity-response/email-phishing-playbook-itp.yaml",
+          "sha256": "5ef3d32e7765bccd36ff77815ca737b0223477ec4e6fc82f88b3df02df2066df"
+        },
+        {
+          "path": "skills/authoring/examples/identity-response/identity-detection-auto-resolution.yaml",
+          "sha256": "b36110f03430f1ec2fa16e91d2c19fdd97a6191ab27ca6c34669349a1e67f328"
+        },
+        {
+          "path": "skills/authoring/examples/ngsiem/close-duplicate-detections.yaml",
+          "sha256": "677a04912c54cd4399f789f402e442607119b0182e84152080bf595ec827e92f"
+        },
+        {
+          "path": "skills/authoring/examples/notifications/network-contain-endpoint-on-detection.yaml",
+          "sha256": "b9615f090d2dd6536c5d5853d119f84f7cb0dcb86f2c05a563840af4c2f1859e"
+        },
+        {
+          "path": "skills/authoring/examples/notifications/slack-send-message-to-channel.yaml",
+          "sha256": "e3a9ce47fb22e7edfe7503591c26c4d5efdf27f9f943f947e891bb9c5679cb3f"
+        },
+        {
+          "path": "skills/authoring/examples/response-actions/pan-ngfw-allowlist-edl-exception.yaml",
+          "sha256": "3d10ae0ad906f8691a1e359954dff7f37236488ecea813103c326c29d1ee47ae"
+        },
+        {
+          "path": "skills/authoring/examples/response-actions/pan-ngfw-blocklist-edl-force-refresh.yaml",
+          "sha256": "73f8865b0b7aa4a413850351598a48d4f3df10ace89a213a08a66426ccb66fa3"
+        },
+        {
+          "path": "skills/authoring/examples/response-actions/pan-ngfw-get-all-edls.yaml",
+          "sha256": "7ad8fbc8dbb5f32b62e7088b7fa43de3bdf3b350935e61cd9f0f0752198e9e4c"
+        },
+        {
+          "path": "skills/authoring/examples/response-actions/pan-ngfw-monitor-dag-members.yaml",
+          "sha256": "f74231f85644cb4e207e3b0cae512a84d9ceed46e8428df20bc6c6f9e47ef510"
+        },
+        {
+          "path": "skills/authoring/examples/response-actions/pan-ngfw-register-ip-tag-dag.yaml",
+          "sha256": "a953272f51efd5b4f02014571ef5b8997d784ad20cad3280decb1ec8f7790206"
+        },
+        {
+          "path": "skills/authoring/examples/response-actions/pan-ngfw-unregister-ip-from-tag-dag.yaml",
+          "sha256": "fe6e1a045710a013403054e2010d9067c039ee85ff38598c2ab2bf3958c6208e"
+        },
+        {
+          "path": "skills/authoring/examples/threat-intel/analyze-enrich-epp-detection-llm.yaml",
+          "sha256": "5410dd71201aab2d3ac1ca60a743bf89f41b008a3efdd8bd266d0d32627aebe1"
+        },
+        {
+          "path": "skills/authoring/examples/threat-intel/domain-enrichment-pulsedive.yaml",
+          "sha256": "10b3703b975f200bd6357fbd7547369aa523861cac2bfc288870dea72b2c53fb"
+        },
+        {
+          "path": "skills/authoring/examples/threat-intel/domain-enrichment-virustotal.yaml",
+          "sha256": "d8bb21eb0b5a9e1ae67afbe58abce3dc4f7a5ba4538a9599902fdf5a4755c40d"
+        },
+        {
+          "path": "skills/authoring/examples/threat-intel/enrich-ip-virustotal-llm-email.yaml",
+          "sha256": "601def494c887d1d4c19ceae18f10b78f586a534fb762761c04526eb830541e6"
+        },
+        {
+          "path": "skills/authoring/examples/threat-intel/enrich-url-virustotal-zscaler-blocklist.yaml",
+          "sha256": "720d0a2907aa7b536292d88c3046ee85197e30928b47bff75e311e6a7cbccf93"
+        },
+        {
+          "path": "skills/authoring/examples/threat-intel/ip-address-enrichment-abuseipdb.yaml",
+          "sha256": "a1caa7e5176b9fa33c48166a33dcb9aa6a8b6f750c86f3ff6b834fe9628e08e9"
+        },
+        {
+          "path": "skills/authoring/examples/tutorials/crowdstrike-http-request-falcon-api.yaml",
+          "sha256": "b3cf4b7fe5c3812857e6b79ca88556d52276e74f962449f86907e006c0ae84d2"
+        },
+        {
+          "path": "skills/authoring/examples/tutorials/intro-cases-add-event.yaml",
+          "sha256": "c90a7d57921ca4e310a2f1edcce73cd1741f13d471e5fc06c63500b41d946ebe"
+        },
+        {
+          "path": "skills/authoring/examples/tutorials/intro-data-transforms-ternary.yaml",
+          "sha256": "8fbc360f92ec7fd8520a8e0665e835b8b7da45df56ceff889ca615acf427f0b0"
+        },
+        {
+          "path": "skills/authoring/examples/tutorials/intro-deduplicate-third-party-detections.yaml",
+          "sha256": "b669becea5c58f1524b6c3b08fe7a3d1e605e7aa2a15fd46d951a8941f96d6f2"
+        },
+        {
+          "path": "skills/authoring/examples/tutorials/intro-error-handling.yaml",
+          "sha256": "0adf1cd6ac1bf336f106a8f7e8b49dd87818fbd1f948deb3d1a0b4d1d2541cf2"
+        },
+        {
+          "path": "skills/authoring/examples/tutorials/intro-lookup-file-actions.yaml",
+          "sha256": "38bf3e212f5cdb75f5261b0b5a2370739ab81282ba15381d0116179cbabf25b9"
+        },
+        {
+          "path": "skills/authoring/examples/tutorials/intro-python-sslbl-lookup.yaml",
+          "sha256": "ba09cb2a22972f00289268193e1e33054b62ffa7e1c7baa8fa1dbb120f556460"
+        },
+        {
+          "path": "skills/authoring/examples/tutorials/intro-receive-email-trigger.yaml",
+          "sha256": "9e0d6ada9928fd7ff75d094802f7b62234d54d4956d0a4cecaeb902d8e606dcc"
+        },
+        {
+          "path": "skills/authoring/examples/tutorials/intro-variables-append-array.yaml",
+          "sha256": "b548ac8074558a747835121b62b1da9d04e1db17bde8e9fc81307f44c16c93c8"
+        },
+        {
+          "path": "skills/authoring/references/best-practices.md",
+          "sha256": "557a1e0aab8251151a03ae72a7ffb49768d409343473fd2be12d7d4b9ece1935"
+        },
+        {
+          "path": "skills/authoring/references/cel-expressions.md",
+          "sha256": "1d9770f6581d7ecba3b87bb119db44a6a8720739004d855004e575a1f6dc44c8"
+        },
+        {
+          "path": "skills/authoring/references/charlotte-ai-action.md",
+          "sha256": "0572166bebf5ed390e53d23447bf6fa5ae254acb2a7489d2457e5a05d4d2a993"
+        },
+        {
+          "path": "skills/authoring/references/deduplicate-ratelimit.md",
+          "sha256": "04f94a1131ba25a3251d71e89358c38c55cc39dc4ee11c2489d1df58facde614"
+        },
+        {
+          "path": "skills/authoring/references/event-query-action.md",
+          "sha256": "86aade99e0a8765627e99d9f122482cfd631cf15d83519720757d9f66f9ce0f7"
+        },
+        {
+          "path": "skills/authoring/references/event-query-vs-api.md",
+          "sha256": "a095ac6aba3b2e0deaa764f93c42409563e4f65c2ed5ea6c6a0ea405e908c446"
+        },
+        {
+          "path": "skills/authoring/references/http-actions.md",
+          "sha256": "aa9b30555cc9007bad817e8d33612661f1304fa2c28d21c51ec0a6f6c0c50863"
+        },
+        {
+          "path": "skills/authoring/references/inline-python-action.md",
+          "sha256": "1f714dedc5369cca86f0e71b2e0381c37889955018e27c0483044f5244728b89"
+        },
+        {
+          "path": "skills/authoring/references/json-structure.md",
+          "sha256": "15c334bf28cd7aeec72d8230e4575bcfad293bc399803cebeb67eff4334f528e"
+        },
+        {
+          "path": "skills/authoring/references/trigger-types.md",
+          "sha256": "ff1da0af955f4c3967cd559c3569c8e5542af744fd9460db41267eb7bc944d2b"
+        },
+        {
+          "path": "skills/authoring/references/yaml-schema.md",
+          "sha256": "7e0079db0e6e2d7eba7daf8d247d45bec8a7a20ec077dd32a9fb5d4a8cbcc6e1"
+        },
+        {
+          "path": "skills/authoring/scripts/action_search.py",
+          "sha256": "ba0ef2fbcebbaba597dbb163e042e7116bdea6ea0740bc2fdfae938246d7324a"
+        },
+        {
+          "path": "skills/authoring/scripts/trigger_search.py",
+          "sha256": "00c8535195180546e0ffa6687f91200a5fea02638af19cfe97cae84454bbcd85"
+        },
+        {
+          "path": "skills/authoring/scripts/validate.py",
+          "sha256": "be1fbb08a6ba978759540bf91e844a58add71da6179fc453834f9b1881554639"
+        },
+        {
+          "path": "skills/authoring/workflows/ngsiem-detection-ti-enrichment.yaml",
+          "sha256": "f14f333917ac5a7f3604c953c45a174fa89cf4c850336043d8c7fd6970f2094c"
+        },
+        {
+          "path": "skills/deployment/SKILL.md",
+          "sha256": "7af75c77625c52102fabae636363c71ad4bc151bc5fb31d5fd867531326e8ee7"
+        },
+        {
+          "path": "skills/deployment/references/console-verification.md",
+          "sha256": "86f151b36f283604e58aa6cb2395e999f585f8286af7ea3d5af84197b69fd24a"
+        },
+        {
+          "path": "skills/deployment/scripts/delete_workflow.py",
+          "sha256": "127431d68b88621d5fae6eea3048b711be75851f6a3d1de4c1faef1fa6d6b95a"
+        },
+        {
+          "path": "skills/deployment/scripts/export_workflow.py",
+          "sha256": "f19a6f84326600f55fc31d03523e114199644607d3cb7b2cd1810ef72890a9e8"
+        },
+        {
+          "path": "skills/deployment/scripts/import_workflows.py",
+          "sha256": "58f1272d683e01337823511e49419f863c7997a207f698bfb17f53caff7f9cfd"
+        },
+        {
+          "path": "skills/deployment/scripts/query_workflows.py",
+          "sha256": "f938f0c243770d71d622bd92376a56e100c4947c1d7a672b7695b21b0fe3bb5c"
+        },
+        {
+          "path": "skills/deployment/scripts/release_workflow.py",
+          "sha256": "51c558525c935cfc5fea5dfa00a0e11dbbb25fe7ffa09ae25b35f6e654790fa7"
+        },
+        {
+          "path": "skills/execution/SKILL.md",
+          "sha256": "b5973967e0e2fb6fae139c67ea76788032da293cfa6a6c044576e32113fc7013"
+        },
+        {
+          "path": "skills/execution/references/execution-log-queries.md",
+          "sha256": "7579cc3d97c8d1a407553da8f09cc4bd31530a1c7ff4a4e20d01a670b2342e73"
+        },
+        {
+          "path": "skills/execution/references/throttling.md",
+          "sha256": "1ac65bac41e671be6df328b575d6921b589d79fb229ad157929ebcdc772fd2b9"
+        },
+        {
+          "path": "skills/execution/scripts/get_execution_results.py",
+          "sha256": "0dad9d46d65dbcb06ea96429bc48de5f175cd9bbc5e852aa5fd3cc5f14e08d4b"
+        },
+        {
+          "path": "skills/execution/scripts/monitor_execution.py",
+          "sha256": "76789cc3c78c7d13a7ae097f0aa1b901f63b6e5b87f7f6a4a2168728ca819b69"
+        },
+        {
+          "path": "skills/execution/scripts/trigger_workflow.py",
+          "sha256": "2b6fd86dde37f544758f7ae74983636888e425a939f3b61ac1d7d9ff9c208e7b"
+        },
+        {
+          "path": "skills/foundry-redirect/SKILL.md",
+          "sha256": "f22c9ca1b55f3c45f9d5ba77153096e974d2ebb4854c89abd900f8b8f92e1509"
+        },
+        {
+          "path": "skills/lookup-files/SKILL.md",
+          "sha256": "d51b686761278b3f6d551af21711e335303ced365a09264703262c701486e93c"
+        },
+        {
+          "path": "skills/lookup-files/assets/example-ip-blocklist.csv",
+          "sha256": "ef8d4e20d97c2a52a1877ae4c279326ade110a83dc35b62cced5dee8392e5927"
+        },
+        {
+          "path": "skills/lookup-files/assets/example-user-risk.csv",
+          "sha256": "8173c5c528cda2b5edb32aa1d7dfae13116322ae68500003af2ddaa27233bc47"
+        },
+        {
+          "path": "skills/lookup-files/references/cql-match-function.md",
+          "sha256": "ecef4bb55fa7ecfce55a06c0cfcb7e06c67d720cb48c77e578dda1114fd3f88c"
+        },
+        {
+          "path": "skills/lookup-files/references/lookup-file-formats.md",
+          "sha256": "c5e2b1b0898c82a9177870cc41d4e03678819df678759f6d5dc8872e0fb2c2c2"
+        },
+        {
+          "path": "skills/lookup-files/scripts/create_lookup.py",
+          "sha256": "dffbb9a8c4548ccf6c9b9e177fa0f3af5280a1c496359a83451650e52e4608ff"
+        },
+        {
+          "path": "skills/lookup-files/scripts/delete_lookup.py",
+          "sha256": "a2030af8450ec2030210b216ea1bb143001e6efb54976884e17fe0d1064d6253"
+        },
+        {
+          "path": "skills/lookup-files/scripts/get_lookup.py",
+          "sha256": "d1bfe9e9fe5ff084c453953002d0f3eb851e5f624e1a338549ad1ad6dfc2ed39"
+        },
+        {
+          "path": "skills/lookup-files/scripts/list_lookups.py",
+          "sha256": "90357cf114137defd4defaf8704fc858db0cc2ed440fb8d44845d3f738eb1b53"
+        },
+        {
+          "path": "skills/lookup-files/scripts/update_lookup.py",
+          "sha256": "a92f2e367c5bedfe68399c986244049eb3ba20e360950a8c6a7eb94475030eb9"
+        },
+        {
+          "path": "skills/lookup-files/scripts/verify_lookup.py",
+          "sha256": "aa42f03acdda1c660b18f22a2d244dc54b52510755c573f85090e02ac1561677"
+        },
+        {
+          "path": "skills/setup/SKILL.md",
+          "sha256": "e35340590252287b8cdf15b425759ced6869dad1a6f5f47fa7f5497cb164c254"
+        },
+        {
+          "path": "skills/workflows/SKILL.md",
+          "sha256": "2f90ee5ace6cf9a3e36452ad5056d7f79c6b5f1015cf283178e95e285686dcac"
+        },
+        {
+          "path": "tests/conftest.py",
+          "sha256": "c303682ebfe14be01e837342659b2907d25590dcfb0afdf0f23a4e5ec83bd62e"
+        },
+        {
+          "path": "tests/test_action_search.py",
+          "sha256": "af15ddee6bf940a9556b5eafaf11d69dbb5beb47f79637dd2440038c8d19ac7d"
+        },
+        {
+          "path": "tests/test_auth.py",
+          "sha256": "3ef6a352b3946f40f082320d4419d151a8ec2b901bab26f4afa5820b7a2141cf"
+        },
+        {
+          "path": "tests/test_bootstrap.py",
+          "sha256": "6029a8f495a2ea1fd517d6fc4e2a542a5fa9de12324a26527cd3aba62f7d2fd5"
+        },
+        {
+          "path": "tests/test_cleanup_workflows.py",
+          "sha256": "6d5333deacd2d922d53157a6c4b315a7857d0d94bc5136e33686a21c80a26b3d"
+        },
+        {
+          "path": "tests/test_convert_catalog_to_yaml.py",
+          "sha256": "d1b8260022b6b38ee2ec9c9ebfe1af5e31051376ec111b6d290d5a42cf77c124"
+        },
+        {
+          "path": "tests/test_create_lookup.py",
+          "sha256": "95a7e27934912078e44806cf526b781e95f5ce211c280588b25e5917d2a1642d"
+        },
+        {
+          "path": "tests/test_delete_lookup.py",
+          "sha256": "d1b2a8a8756e534aa5d444072c762b878ea58317033cbf04dde1d782c7e231b8"
+        },
+        {
+          "path": "tests/test_delete_workflow.py",
+          "sha256": "149b9ec92cd38c5d8c231f0a1f8af9cc8a4c81c572a6db4c9cb9ec00e1916f36"
+        },
+        {
+          "path": "tests/test_export_workflow.py",
+          "sha256": "d26e524ddf35d929d8ca8e991a25f503b222af4608a8cb9c4cb34c9b0ab6ad7f"
+        },
+        {
+          "path": "tests/test_get_execution_results.py",
+          "sha256": "378a5c26468101544155782f86b633d318f16842099d715d7942b29d5518b8c4"
+        },
+        {
+          "path": "tests/test_get_lookup.py",
+          "sha256": "008a582abebb45858a126e75e91f82cfeffa31f2d8b1d5e64b8a0eeecd056ca1"
+        },
+        {
+          "path": "tests/test_import_workflows.py",
+          "sha256": "f687fa102fe0f85985462533a3cee61a53d132412a3e9769c7f6ca26004e0b64"
+        },
+        {
+          "path": "tests/test_list_lookups.py",
+          "sha256": "f1453e3da12bcef48b94cfbd30c12c32b424be15cacf9b7d9ba42af7e1c9c4db"
+        },
+        {
+          "path": "tests/test_monitor_execution.py",
+          "sha256": "11247685070cf73d26e2c645b74a9b262143be86338a404b50f2998a8d5b4bba"
+        },
+        {
+          "path": "tests/test_query_workflows.py",
+          "sha256": "dfc90f5fd4c4f7f74fdb692f6b4a21d76c2f0df1fb27d0963ac2eebeffa3b02c"
+        },
+        {
+          "path": "tests/test_release_bundle.py",
+          "sha256": "7ae5c8c26b28bb853793534b5f1342549c34742bc23fceacc94c72d8b5fc6ff3"
+        },
+        {
+          "path": "tests/test_release_workflow.py",
+          "sha256": "ab4ab6537c0b1aa2069b9af6614ca340141d9e9e4996406a7e19bb04b7a1a8fa"
+        },
+        {
+          "path": "tests/test_skill_links.py",
+          "sha256": "8f5cdc2858053285605fe2380b4221be249a35e73e282b98f88658ff7d078d80"
+        },
+        {
+          "path": "tests/test_trigger_search.py",
+          "sha256": "52d5871a4a383ae15276496490f90d81427fe5253f8f80316272e63643a4c5ec"
+        },
+        {
+          "path": "tests/test_trigger_workflow.py",
+          "sha256": "72f76cc7045357e3cb87a4d22a2c27c5896788e91a30350b1196e7c6b54612fc"
+        },
+        {
+          "path": "tests/test_update_lookup.py",
+          "sha256": "145ed4fea3985503e1399f6170d9b291251b914f71c9132d03fd3e8b21b07d5f"
+        },
+        {
+          "path": "tests/test_validate.py",
+          "sha256": "aba1e5fa19536847b7a3b7132eee73e8b87c8b0cd9c13b2ce77684c9c5711337"
+        },
+        {
+          "path": "tests/test_verify_lookup.py",
+          "sha256": "a521a221d6f163628f7509397542d3ce8088134cd3c09800529371eef3886b06"
+        },
+        {
+          "path": "use-cases/api-pagination.md",
+          "sha256": "321aa27eb545e886bfa59d16a9accb754c3b99a563571efb0461dd9400110229"
+        },
+        {
+          "path": "use-cases/case-management.md",
+          "sha256": "2be7c23bf4440914965e11524e1d6b99d1e8d4b1f04f996fa26847fda5c94336"
+        },
+        {
+          "path": "use-cases/charlotte-agent-invocation.md",
+          "sha256": "86e391c09ca102761edcaa4e31b6a5b394fd0731f11f40c8ae1ee0b673013e1f"
+        },
+        {
+          "path": "use-cases/custom-soar-actions.md",
+          "sha256": "a2555544da185443f4989f78199a09e4fe9b38c433d910f01483a8f81edf8c9d"
+        },
+        {
+          "path": "use-cases/detection-deduplication.md",
+          "sha256": "342bc90c7340d63aa6a31c2de9c38c6358d4183236b729b6310408dbdacf6793"
+        },
+        {
+          "path": "use-cases/detection-enrichment.md",
+          "sha256": "1d0169034c4646132060503aa080f631fcf7b68fb0105cd360c84a9d6ebdc0fc"
+        },
+        {
+          "path": "use-cases/event-queries.md",
+          "sha256": "1b976598772d30625ed59b610841cf2bb7d07f89222d87ab1474945754e19070"
+        },
+        {
+          "path": "use-cases/export-query-results-csv.md",
+          "sha256": "22e1a5ed780b8d205cbc909c6b374dd9f07588c12388c739a3651bfa414daef7"
+        },
+        {
+          "path": "use-cases/http-actions.md",
+          "sha256": "1cfd45af0b81bcccf81b0cf4998f8e787cfd0bbd26614439160e82d911336359"
+        },
+        {
+          "path": "use-cases/human-in-the-loop-containment.md",
+          "sha256": "6b3aefc9ddf51fef9f79067558557ce38f74a0e805623afeca1b5d1b33bd244a"
+        },
+        {
+          "path": "use-cases/identity-detection-response.md",
+          "sha256": "a827cb014c336347f4017896f796c0815a6e047e663552438b2942104b72916a"
+        },
+        {
+          "path": "use-cases/lookup-enrichment.md",
+          "sha256": "430023dfc4c549c149bbb4f45a9349a729d935075cc0f7d520a2dd9a38499bb4"
+        },
+        {
+          "path": "use-cases/lookup-file-management.md",
+          "sha256": "081ff4b50afcfe350474f3f38a2f700f3994c978c77511d4e065dc11485e314e"
+        },
+        {
+          "path": "use-cases/ngsiem-detection-response.md",
+          "sha256": "3eece6a33c17f6bbfc23e3c589ce96ea02dd3204055986c565cd368d0efea89a"
+        },
+        {
+          "path": "use-cases/notifications.md",
+          "sha256": "fcf18f1a17dc463b77cb6ea4828a0558d8ed8a5911ef1bbd6e7a5c06a88c0ee6"
+        },
+        {
+          "path": "use-cases/README.md",
+          "sha256": "929a3acd50d6d0df87251a2c32cdb4d06863b15a72133e33cd18725718080a71"
+        }
+      ],
+      "archive": "sources.zip"
+    }
+  ],
+  "storage": "zip-original-paths-v1"
+}

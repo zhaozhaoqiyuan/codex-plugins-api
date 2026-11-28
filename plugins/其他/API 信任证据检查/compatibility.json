@@ -1,0 +1,16 @@
+{
+  "codex_api_mode": true,
+  "edition": "api-skill-adaptation",
+  "source_kind": "cached",
+  "source_plugin": "eczid-api-trust",
+  "source_version": "0.1.1",
+  "required_at_plugin_start": [],
+  "optional_commands_on_use": [
+    "node"
+  ],
+  "service_or_platform_requirements": "本地 review.mjs 仅读取文件名和路径；不包含 ECZ-ID 远端验证服务。",
+  "managed_apps_enabled": false,
+  "upstream_mcp_autostart": false,
+  "upstream_hooks_enabled": false,
+  "validation_scope": "Package structure, immutable source hashes, real Codex install and skills discovery. Service operations require their own runtime and credentials."
+}

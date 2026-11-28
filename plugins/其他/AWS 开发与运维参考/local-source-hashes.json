@@ -1,0 +1,2579 @@
+{
+  "sources": [
+    {
+      "source": "aws-core",
+      "files": [
+        {
+          "path": ".mcp.json",
+          "sha256": "6a4ff8588618e13f12406322ebb48c47b04a2536691fd79b35fc995adc50162a"
+        },
+        {
+          "path": "mcp.json",
+          "sha256": "ba722e9f788f97b1e129dfa319ef710e299b3287e8f457249f77b46975777ff8"
+        },
+        {
+          "path": "plugin.json",
+          "sha256": "475531140c31c2cd7d844c08046035321adbcced65590e165204791139373e03"
+        },
+        {
+          "path": "README.md",
+          "sha256": "16e3392cad27e93b6130a7bf8a3d2cbae5ba6d80e3042f41a2e725325c071ab0"
+        },
+        {
+          "path": ".claude-plugin/plugin.json",
+          "sha256": "be477f7db8c6e021e0c7932011203a0197d4e2147c58ea8ba9ab657298cac1f6"
+        },
+        {
+          "path": ".codex-plugin/plugin.json",
+          "sha256": "76e4e392c65a9ce6463d4e6069f8a74e47cd754393344ad9025a3076afc07797"
+        },
+        {
+          "path": ".cursor-plugin/plugin.json",
+          "sha256": "c5168e88b88b6e3e427ce3b5a34c6aecfe8f5820f0a0847d939cd08412192048"
+        },
+        {
+          "path": ".devin-plugin/plugin.json",
+          "sha256": "700c5700237ea805944c893e4e8d3372940c3f49bedbf96f3939d3c43b233df9"
+        },
+        {
+          "path": "com.anthropic.claude-code/hooks/hooks.json",
+          "sha256": "6ea833e7f6a982d07166e1275bf5f32bab6d77dc7063e2380b1b90610e45812a"
+        },
+        {
+          "path": "com.anthropic.claude-code/hooks/secret-safety.py",
+          "sha256": "0bfb6ce040cb51e472b808a813a73bba15120ff569257bbc3a20ddd6d4a24668"
+        },
+        {
+          "path": "skills/amazon-bedrock/SKILL.md",
+          "sha256": "18bae5638c6817596e372abcc02e6e3b608dad458587d933d5c43d4a8b2c4b22"
+        },
+        {
+          "path": "skills/amazon-bedrock/assets/kb_shim.py.tmpl",
+          "sha256": "0712c90fd40a28b483112c128eb7c42ee8015eb784beced9a2589b19e31a1d48"
+        },
+        {
+          "path": "skills/amazon-bedrock/assets/lambda_shim.py.tmpl",
+          "sha256": "b490b5de8b1a5b40d830cfd952fb2408676a75813c04f09dfaa3c3e0a7f0a859"
+        },
+        {
+          "path": "skills/amazon-bedrock/assets/tool_schema.json.tmpl",
+          "sha256": "e5685388ea17d85f64cc2f955c892a1cd49b54422d06f45f3d40794ff291d5b5"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/agentcore-credentials-and-security.md",
+          "sha256": "8d0e35d72d352be2a5da740c4f0e5679b5dfa18e4898db022859e80785cd9762"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/agentcore-gateway.md",
+          "sha256": "28686b477616278fde55e6e22f45e8f82619f861d7f77f7476eaa6f8d02b06ee"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/agentcore-harness.md",
+          "sha256": "fa9a9b191cc19a59477621fe3013376d9198bb867ab93ade7b3c26def8e04a4c"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/agentcore-memory-observability.md",
+          "sha256": "488f3e1e7ab074f62aad91c2de835841955115513e5089054bb657af54f73d6e"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/agentcore-payments-setup-script.md",
+          "sha256": "3253833c2ba2b97427653b7c3051a7c98b1195901d893865b6f54328b1b65867"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/agentcore-payments-wiring.md",
+          "sha256": "083fb5cc9c463e22b7eca407d8780ccc58d221139ca2954082f8ac1b62017afc"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/agentcore-payments.md",
+          "sha256": "6b7282d83c8b6ca06a7095241c12d277a4b1145d1cd074e7e05a36a745e3fb1f"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/agentcore-registry-evaluations.md",
+          "sha256": "ae1c7a6a120d15f7a699506148c83815fbe5275dfcc8a556e2d8589378115de7"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/agentcore-runtime-container-build.md",
+          "sha256": "adb5a44ac60f8a9adf5024ab413857a0a2c4d770a73b132a55ff592f823a7a43"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/agentcore-runtime.md",
+          "sha256": "54721fa2908b90303a70186bbf7812cec02a8e6a5674acdca02904c189dea75e"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/agents-and-action-groups.md",
+          "sha256": "f4b0796c8b9de140ccba9b76ce1c65e332dd500c8744b271f143bf080afb940b"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/cost-tracking.md",
+          "sha256": "3e277cff35491443983c0af4907739f5c6e3b8fe4615ff89b319402d4509577f"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/guardrails.md",
+          "sha256": "649b0d11c18f7afc9ce8ddfcf9365e7a85496d51d34e2c30aaf7bb3c85894d5a"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/knowledge-bases-decision-guide.md",
+          "sha256": "43cd340d4bc3245e9ee2922d35b7fecdd7a9b13fd0737006cf5a27d572a2581e"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/knowledge-bases-retrieval.md",
+          "sha256": "183603942a37a79b803b1f30d475b944c8c6947af955919291328567974281c7"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/knowledge-bases-setup.md",
+          "sha256": "8461a9accaeeca431f05ea043d62e92b08685b73548b434d56813e274d81b322"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/managed-knowledge-bases-retrieval.md",
+          "sha256": "d05ee3a24f2139b341f12bea877014b9eb103348501736f729e65334feed5e31"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/managed-knowledge-bases-setup.md",
+          "sha256": "f34196c2d46f23b93a3eb8fca3e0e289e12a8accb0f8ba7aee22e000178bb579"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/migrate-bedrock-agents-to-agentcore-harness.md",
+          "sha256": "836c4e68c7832cf56a5f3b1b23db4e3a307754147f37a0f65e1932e42de2b0ef"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/migrate-knowledge-base-to-managed.md",
+          "sha256": "8020e4e3135e73f2dfccc8d0ed2aa623aa2737596521f8b1a23108c752c4abdc"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/model-invocation.md",
+          "sha256": "fa207901b97941063ffc0a627c08eb697c2ec0240dada2a5b1eade154eb82b5a"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/model-migration.md",
+          "sha256": "7aa2aff2fd25e2582e0f855698ef3a0f71701e7298076e210096b4d5100feb0c"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/model-selection-guide.md",
+          "sha256": "97d1cb5127310d25e7011be46b59abcde78848598dd42612b2c2783a5051d8b5"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/prompt-caching.md",
+          "sha256": "b36402a78c0d7da2a0ab797b2656e68ecfa2bf023f33c34b131350a49c65a66f"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/prompt-engineering-by-model.md",
+          "sha256": "3cabe91494dff688cbd8c90b35be1da0fa72398cf26d075bbcdae509540b611a"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/quota-health.md",
+          "sha256": "6d9dc035cdc1b96a909b0755f0d5a443d4c4baf1e4c304ea8314a162f7762c14"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/sdk-converse-api-python.md",
+          "sha256": "a67da531bdda6a7e814ab15bf20ed2992a14b4c51d0eac743e9b6d22bcab8935"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/sdk-converse-api-typescript.md",
+          "sha256": "fbbea147ab80d2af04f03a9f44f2b506ea5b34a30368ce96724536676457025a"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/bedrock-agents-to-agentcore-harness/cli.md",
+          "sha256": "8f25b582fb6c8ccbf5a65826f0bf2dc4a626b793566128836ae00bb39dc64935"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/bedrock-agents-to-agentcore-harness/deploy.md",
+          "sha256": "c5f286a488f3280a56c6e1937446ffdbf3a3b25276b99c5ca3ccfd8942f34c49"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/bedrock-agents-to-agentcore-harness/discovery.md",
+          "sha256": "b831d69438e766b34f23462b575a049526dd10ccfd09f6623ef52ea76e3d3dab"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/bedrock-agents-to-agentcore-harness/eligibility.md",
+          "sha256": "44aee0831bf8933fdc494f1593c827eab3cd9e29b100f768d7dae3f798970d3f"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/bedrock-agents-to-agentcore-harness/mapping.md",
+          "sha256": "d1857417854a95f21226271306c5998c5ad5053cbfc3305300dc1669bbdafca3"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/bedrock-kb-migration/cost-analysis.md",
+          "sha256": "06d5aaa3891a7269de0cefc36a86bf7ee1f8f531d06b9f97770f9426d15c9e17"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/bedrock-kb-migration/discovery.md",
+          "sha256": "47b62d2662a3e0b898d58f2e4877eaf57cdd4582664ed86dd990e48e2c33208c"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/bedrock-kb-migration/handoff.md",
+          "sha256": "bd05e8ea568360c85ee70a6392ec49c70cc46d5f25f1925f587b5c9169f5956f"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/bedrock-kb-migration/iac-schema.md",
+          "sha256": "7fec1322b758f21643d2c79342f9dd42f342a16156e50fc80b0d81885f85d063"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/bedrock-kb-migration/implement-iac.md",
+          "sha256": "bca5b09c86f101b738c04c0b6b9f012b8aa49f4aa2c7fc5ffea1b74268ad47f0"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/bedrock-kb-migration/implement-kb.md",
+          "sha256": "96e601892e9362039781719ebc7d5f29fc086091b6a07bd8cff3ce5ddfa70198"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/bedrock-kb-migration/managed-kb-api.md",
+          "sha256": "21241609e7a5ed08c225fead6ef829fb22411aa95da0b4bf443a1a2958d98f4a"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/bedrock-kb-migration/mapping.md",
+          "sha256": "0a590dd64db6d37cb0e5ff420a113f1e0ca6c98a8a06f04b10bbd4d667ee2aa9"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/bedrock-kb-migration/plan.md",
+          "sha256": "1f9703133e03921c6f2b883b41dcfad3a416d55750609bd5d2c04885d1ce9bd5"
+        },
+        {
+          "path": "skills/amazon-bedrock/references/bedrock-kb-migration/safety-and-iam.md",
+          "sha256": "7e6ce59eccc6e0c0c3ba84afa96b0f72e0b230dce7ac60a6596958226717c93f"
+        },
+        {
+          "path": "skills/amazon-bedrock/scripts/fetch_bedrock_agent.py",
+          "sha256": "2490882961680aef40e4e4ca0730051d40b6b5ab2c6207e7cd0c273e3b926aba"
+        },
+        {
+          "path": "skills/aws-ai-ml/SKILL.md",
+          "sha256": "4366f8adbabc560384c2184a912ce0273798018b47c416421039556e47dc1bfd"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/kv-cache-handoff.md",
+          "sha256": "ae2d1fd3e54dfa9cfc3f4ee69b63ee7d0654ae98bab29143f6d615d683e96695"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/overview.md",
+          "sha256": "edba3a2f44d3b6f9084a22f35d8dbe33a29119f23fc8594d3ca38da78fd043c6"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/code_templates/adopt_pick.py",
+          "sha256": "059136012585aa3e23c7e8004dcb7f894eb4a2841459e8e24788e5239b9e3c20"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/code_templates/hub_ops.py",
+          "sha256": "f2f5f667fed78174fbd1cab9bdb8bff921a2668806bf9049fd783c0fe6d16464"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/code_templates/induce_spec.py",
+          "sha256": "7b570fd893dbff5829dee043602ce62faba972564d72b9e4e51d7e064f748c38"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/code_templates/inspect_inputs.py",
+          "sha256": "68987ee8da841a00b717eefbd852d0ba483e376baa0b84d91e7d52a9dde1157a"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/code_templates/labeling_round.py",
+          "sha256": "1e1273d7377e1f397ee5c818d41deb3d9cc6490d662ffdc65325786417884337"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/code_templates/run_report.py",
+          "sha256": "6ad717806c1c84f0703fde38159fdf77bc1f631cfe8c78be288b51e568e8a26c"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/code_templates/score_and_select.py",
+          "sha256": "612c7ee3200cc207bc04a5530e5f56a6ad5b2fce21e685b1882e009fed8e366f"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/code_templates/seed_bootstrap.py",
+          "sha256": "e7fa973b0eef1e7e7c9265b4028c2cb52957b582a73c6920ca0155fdfebd8bb9"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/code_templates/seed_folds.py",
+          "sha256": "cf73460f36e3c72c9b00ab847b40782a95c78f4ff1b4007e58f39e1f1ff298ba"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/code_templates/split_freeze.py",
+          "sha256": "2212b9839774e16070a867d552780b5133489e98ca4a6f097df8ceebcf5872bd"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/references/apply-and-confidence.md",
+          "sha256": "e72d3af8c49902f238555ebe38011c7963e5c77f924ab616b355cd693ff6654e"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/references/approval-summary.md",
+          "sha256": "5d943b34c1d87b96cabd2f2518cf7c02363be5b27ae3aa4796caee90404e861e"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/references/cold-start.md",
+          "sha256": "1de7876a2ea8b0bbc90e5a76e234d933e029e237e98e2ff9f1e5679d08d72b95"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/references/demo-modes.md",
+          "sha256": "fe977e57ddf746e815f4568513f3c6e75210cdb3f4ef1e6620fd3f8b5c44d079"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/references/full-loop-delivery.md",
+          "sha256": "67cfdd80373a53f6e5b31ebb5f4f931fbcbf7cfc2c4df3837f347ea2295041d7"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/references/full-loop-review.md",
+          "sha256": "37ebd8579029a65b09204d9be5621b5e9f4201db03c865f4dcd8e6028b5d91ce"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/references/full-loop.md",
+          "sha256": "3e1c8e76bf2831cffdf95555f038c640ca2c5952764144dff1d3b5e90cee87fa"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/references/input-output-contract.md",
+          "sha256": "b92a70964ed5dcbf68b5526a3f9d7d6f3637c6c27ab0c125f3d4a662cbd68ba6"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/references/label-review.md",
+          "sha256": "c79ca753c948ba0aad53f81e45cab6cc5567f6936497ff465596fd90e6483992"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/references/labeling-spec-template.md",
+          "sha256": "764613fef96e39820218a802e0abe71dcd685917da0f060e24e9e17909e8b9f1"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/references/offer-options.md",
+          "sha256": "b01bfab25804af191562c15fe10f1ea9231c132d56d3d82ab4017fbd519c3e63"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/references/refinement-routing.md",
+          "sha256": "c16e296e8c9eb3e641c99b95611c8df20acd6f4269717dde480bdced91c04dc7"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/references/sample-labeling-spec-classification.md",
+          "sha256": "5f0decd80bce8a0ef787676896d164421f5c89536ec76ba19f6f17c0b018500c"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/references/sdg-indexed-backend.md",
+          "sha256": "866f2af59a82bf2f3e83ac7a85f3b6f3c9b3c641c0f742c2390d9159c3cd0ecc"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/references/spec-authoring.md",
+          "sha256": "273072c46a03e5b329cf4818e8a27f338186c9f5048d365fe6ded968071a9840"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/references/spec-induction.md",
+          "sha256": "0f63ca7eefcbcabdcbe763e999391c96342fed7581cbaf3745280352366699c9"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/references/spec-refinement.md",
+          "sha256": "0a04a5045b80ba4126417c19f4d7efffd69ea05e43e120838e1474ebcaf6b545"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/references/task-types.md",
+          "sha256": "75f025b9627608d8ad2cbbff255852dcbbd32bf75b24ebcbdfb2ad9f97c7de94"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/references/taxonomy-guidance.md",
+          "sha256": "0863126ca0733d75f42ab2c4cf8c445ddfd0c92920e78bf8b30f5f3967b81413"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/references/troubleshooting.md",
+          "sha256": "8d527428288105266798a4bc8ae793ef4337f21594c731b4388086b32cf9fd4d"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/scripts/apply_label_decisions.py",
+          "sha256": "0675f947a78828c8cbd3dbfead059bcedf9871b0f1f6c7edcda99b2085e5d367"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/scripts/emit_delivery.py",
+          "sha256": "0cafc9d04c02ac64333bfc3b237a7af981de1426b86b7a1a3830069577d4d7c2"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/scripts/fold_review.py",
+          "sha256": "eee10dd8fc81294611086807fe11b907e29e800841bf84af6985a522b129e9d6"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/scripts/golden_review.py",
+          "sha256": "2824d702d29f847b1a7eb6937a071070b91c9d76d2a594659fa874ec9a02492a"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/scripts/hil_handoff.py",
+          "sha256": "f4ddb6bc4dfeb2163bfcdf39e0e5116247a5d1e8ac176ca53cddea1909094006"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/scripts/io_utils.py",
+          "sha256": "419c0e3d2ce25d67e3a4b32ea99253118d60d573e2f258f49d5e5310e90055dc"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/scripts/review_labels.py",
+          "sha256": "648c972026709dbf53b046e1d6030a88f3a864d6861ee6f776b6a97bbfa74c88"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/scripts/labelcheck/lc_decide.py",
+          "sha256": "47a6e391cedd9bca0c73f0903fc0f5e50a0c0f25fa3a97dc83861bd1d16b18da"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/auto-labeling/scripts/labelcheck/__init__.py",
+          "sha256": "5e18db8e2dad94aff85bac09b7836f658e34ef7dc966186c672ad81f786cef95"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/overview.md",
+          "sha256": "8416f884a5487a6645edab1eebfb3401e4553a423934c4df0b3f1591568ea184"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/code_templates/byo_spec_job.py",
+          "sha256": "d4e5c4ec48031ab31ecfc6c5eae88df721a97f7fd5395b0ee0bec607defbbbdb"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/code_templates/notebook_cells.py",
+          "sha256": "cd8a79ba6bcbb40eddf634fdf897725fb7568a64875195d2c21c1ef1dce34e47"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/bring-your-own-spec.md",
+          "sha256": "da18f6b72a0c3bfcd89e9e345a64535d244ec5d71363aaeb6b854f95e34e2f68"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/custom-scorer-evaluation-dataset-formats.md",
+          "sha256": "f5e9b9d7ad58e47276b814e48f202d9cf463bc4ed50c71e91ddf8f7ff0bf6a87"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/dataset-import.md",
+          "sha256": "ee3c4d41fea47b1504296f716f919f92db2c4aae02f0aaab0dc7310c93705854"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/dataset-service-api.md",
+          "sha256": "9cd973f8de48f418e6eb5dd0612311d5694c08e5fba8ee40b80bf37a7b3fbdf9"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/drill-down.md",
+          "sha256": "bce5f675e7fa606e53b896739abf4f7572527acff234f8810fab1cee0a8a1dcf"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/exploratory-analysis.md",
+          "sha256": "110397626ec426a41de3e08d0523c88a0fa62993310c1a8b1506427915dc7ef6"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/format-check.md",
+          "sha256": "df5fad98ee83c0044f5fd4a83570220abde072d9a7ca9fd7c69d4a560fa07b91"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/format-metric-mapping.md",
+          "sha256": "b62950c5af037d381e0af395f8cefc7d9d4ae4226639fe8af96a2213e135be6c"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/on-request-metrics.md",
+          "sha256": "2745739f119d7544e7b3a32bf5b46c49a89dd4e3bb49c79d49e974317f8d0c51"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/output-schema.md",
+          "sha256": "60185081b32ba3e8a81565fa7d542fa63c91026c6f975f16dcc59ae5c306a8f1"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/progress-check.md",
+          "sha256": "a0589998460014c493209613dc8f5747bb16b985962776c04819369c0646babf"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/quality-job-submit.md",
+          "sha256": "09a1d786381ad0eb05fd3d0aa57fda20259226f4b865a3ba9a1b98e24ba957bc"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/quality-job.md",
+          "sha256": "0d5c879cebf536bdf8024b7e911ceff97a00d68d89052aa6b6ff0539eba83e4e"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/report-optional-sections.md",
+          "sha256": "d5848974f939dcfe0cbbaec0c22b9136c5e11f7a765141f30c54c9909037a4bb"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/report-template.md",
+          "sha256": "c3b590278bac060e03c1ce7d4eeb272f9ea3e2a66fc7b007f6b8e5f8b471b638"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/report-visualization.md",
+          "sha256": "64ccabdc1aa9e1078e042e18f54f74f712550fd33f39c1ebdfbf047212fbbba6"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/result-interpretation.md",
+          "sha256": "1f6c98b4078b2be2c639c4746623eabba3b875730fb1e7add96e19bfb2e7e257"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/results-and-report.md",
+          "sha256": "6842c5a942a761c6aa82df4d3eaa84791a208c622542df6b2dddc672464ae8df"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/spec-authoring.md",
+          "sha256": "537bc3ad649934b04565b45ebf0871eb046aea27760900d0027471a3ca148d50"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/spec-examples.md",
+          "sha256": "3b86946335d31da6bf7df37ba2f3a58d708a2f34d290c76d96342e4bf4ab14f6"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/strategy_data_requirements.md",
+          "sha256": "e416f01b6b85c66c05b5f0622c1d7fb878130ecd215590d1be406e563f33bf84"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/structured-spec.md",
+          "sha256": "31bfbce614f4867a53b2fecd8da92de15556c98a431ca233836f6376b84963ee"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/supported-formats.md",
+          "sha256": "fc9da72fd38fc078540cfba6ff1b5d98527ef7ddbe3cc0036d303af5cda646b6"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/supported-metrics.md",
+          "sha256": "a1816a44d94d6e9e93cc0b59497df8a78baec6584a89227a6515d47ac659ede6"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/training-volume-requirements.md",
+          "sha256": "b97c788d5fbeb2aa610c2408f79b7bf81bd1b8ede0e93b13f1d8ee43d032703b"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/troubleshooting.md",
+          "sha256": "1df9a3fa652027ff674b7d92c5578b48d1e9f878dde92e8cac3c806eae6227f3"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/deduplication/overview.md",
+          "sha256": "8c9759a9939bbce805a480dc931a2c98eedb8862cd36e90cea9b60dd38658867"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/deduplication/code_templates/deduplication.py",
+          "sha256": "3a764f7240a45a2aa4497146e6d326f389f60eba0cf5244eb1a693f22ae0dee5"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/deduplication/references/operators.md",
+          "sha256": "b13d0814449f5d4a933a8c2042fec83932df14fe86a0aa9a29c7f6d9f4cfe747"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/deduplication/references/result-interpretation.md",
+          "sha256": "4a76187f3ebeb2b67e4d802250b28c89243574307a040fd003b4313396669e59"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/deduplication/scripts/dedup_decisions.py",
+          "sha256": "d5eaa54ee7e86ac44928b5d5e897276c992bc2608cd93213726b0764b5f3f22c"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/spec-examples/answer-correctness.md",
+          "sha256": "8400d7a790d4994f452bd6d4b91cc030a1f723c988713cd3c46df8d69ed516de"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/spec-examples/keep-drop.md",
+          "sha256": "f446c33e3dcc1f0c323e0158ff38468e5ae18c824ac2959c6670a3572fd8a6c8"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/spec-examples/measurements-and-inventory.md",
+          "sha256": "92681edced49f555fc6e60cfd3229b2dd79fdbc2a7ead8e44ff848cfee391492"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/taxonomy/overview.md",
+          "sha256": "adc3b39202488feea4aa474c72885e52539c040758a4a0ab06cac83489cbefd9"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/taxonomy/code_templates/taxonomy.py",
+          "sha256": "84b84af97650851f92d463b2af894de91d2141d25bf87b11721065c39bb73a4e"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/taxonomy/references/operator.md",
+          "sha256": "f18a4efecccade28e8493960703440a960fcdd7aed05acb169505b3bdeb61130"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/taxonomy/references/result-interpretation.md",
+          "sha256": "07f011c5d39cf6cd3d8bddfa4a90d1e003d7a82902bc24444d4d723656d30f48"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/references/taxonomy/scripts/taxonomy_summary.py",
+          "sha256": "b8ec2299628ac5b9673708ccdf58831ead4d303ca70d3dbec7e9b1ab50a6d24c"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/scripts/dq_job_output.py",
+          "sha256": "c08781f17ca2409f0c39679ba804d39ba2210ceba1f44013587a39cb4a23d0d6"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/scripts/drill_down_rows.py",
+          "sha256": "f9a3852b12f5ebc8240d9982f5c4c595c15d232aedfa8259b2bc49e2d7fe51c4"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/scripts/format_detector.py",
+          "sha256": "e281d1199a52fdeae4c749f05547a9fe5731ee4dee0b5181aa8f3cded20a9987"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/scripts/other_aggregate_fields.py",
+          "sha256": "61838d57cc08f820be153741d40d3160525af372780a0df0c41475dfbf138538"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/scripts/stream_measurements.py",
+          "sha256": "1993494e4be9969b7b822faeb4d47f5eb27b92edaaa8f44becf33d66250c4cfe"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/scripts/sagemaker_dataset_format_detector/detector.py",
+          "sha256": "989149ec6faceeabfa43441dc5b478c653f76e6be1be4f867d170b6a9c2fda34"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/scripts/sagemaker_dataset_format_detector/errors.py",
+          "sha256": "f62209c400772d29d57baeeedd869cf3bf8f7a28caea9dfefe0d804724bb80b4"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-quality/scripts/sagemaker_dataset_format_detector/file_format.py",
+          "sha256": "0cd8b273a428fed6a05f49a1d69bbbde0359a38f84b1ad853639681a4a09f427"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/overview.md",
+          "sha256": "3f116ebf1e7b78db3046291153caaa722ae002211d34f3a296f3af1b24836fec"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/code_templates/api_byoc.py",
+          "sha256": "60a56663910f1ef7dc19478557de7d8ad55f4927145ed01764e0d1ed6b6c8a83"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/code_templates/api_codegen_execute.py",
+          "sha256": "383e906290cec49067e46c31eac04fff5a1388a5bbc73f3a9e42c9510f1e1d09"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/code_templates/api_codegen_generate.py",
+          "sha256": "91bff979fcc937a7bd41c42ba46f87027e35bef0ced7e046fd602f0b06fe373a"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/code_templates/api_transformation.py",
+          "sha256": "9b63f047cab758f176efd798e1064e55fde218c9fa6923d3457a4a9bbac6280f"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/code_templates/byoc_transformer.py",
+          "sha256": "7050f6daa1fb4eae23d166f329ed1e573758c21e946459d88cb9dd7cd91edc69"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/code_templates/clean_fn.py",
+          "sha256": "2085df36dd9f7aa083ee45fc5c4db6a61253295af0b8257c6ae4b89d0eca75b2"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/code_templates/filter_fn.py",
+          "sha256": "194f56ec037012325771f3e8475933c6536e9db17576040550d28c8088af2239"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/code_templates/ingest_fn.py",
+          "sha256": "97e729aa8dd00044b882ec6ad37a7b8fa96b0b018edd63ca09dd143024826464"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/code_templates/merge_fn.py",
+          "sha256": "f7d15865fee2d7020acc0f45ab79ed5c04985235b64351641b085d2ab3502ce1"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/code_templates/schema_transform_fn.py",
+          "sha256": "4d9aa05cee025d4538dc2da38d7fc05509042793914b6a09c45700781c6d57ca"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/code_templates/transformation.py",
+          "sha256": "875882b1ec9102fd81ecda6aa45325f6ba60d8205fa7968d7d24a8bdacfd437e"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/references/api-execution-flow.md",
+          "sha256": "698b3f4648c5a7693173b8b86f0b8776dad501c3083734ab70e4898d0993ced7"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/references/api-operator-configs.md",
+          "sha256": "7f1ed7a01907800aeddd43d1011ed3996fcd8a9915f783340a665c57e8caf40d"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/references/code_output_guide.md",
+          "sha256": "fd04686c51d960acb8f320f9f4e1a94bb927859bca43dfcdbae670436d5ecd79"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/references/dependencies.md",
+          "sha256": "71164f8806acb5c233e255fc6b5055611c5c845dfc3ff95323804f27a30a10f9"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/references/notebook_delivery.md",
+          "sha256": "25f6d4df885247271a2f7d23ab48070c00a313fe194185b62add9110155d28db"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/references/notebook_prebuilt_ops.md",
+          "sha256": "9c2c9902ce63ba68352b3289643b415443b2e045a7ddb1c5eb6e79271c9b208c"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/references/notebook_run_lifecycle.md",
+          "sha256": "eed32613140bd9ce6712a562dff6c50b5054a5d334a65f1f2a5c0b20b0a572c8"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/references/notebook_structure.md",
+          "sha256": "eea9a9d7ee983d0a1dbff368dabdf8220c4eb2bcfbc8152b61fe27a910d6022b"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/references/operator-name-mapping.md",
+          "sha256": "01562d713d40f4690505b57fd2cd2e263b9ad08dea76dfccad36274623f75bea"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/references/op_clean.md",
+          "sha256": "0b452b9427132788fc76517c7746f554fe8bb8f5daf5616bb94369cf2af57cc9"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/references/op_dedup.md",
+          "sha256": "a18d94367f7a6f11c968e4570aab4a7aaa80b4372c655a159b84b794a556e461"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/references/op_filter.md",
+          "sha256": "889bdc7d964ed205a022d83707a53bd51c693e1cce6f95d979f01fcb846338ba"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/references/op_ingest.md",
+          "sha256": "47475bd129a51e3587537822bcc11384db27edd9d3e0dd3e313b814be23dce9c"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/references/op_merge.md",
+          "sha256": "ced14f18691478f201d857206410b56c6137989fce2dce44d96b7cce8e4ee93a"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/references/op_schema_transform.md",
+          "sha256": "db0d45b56b7fd17ecefc37da60dc7876e4b80d56aae9dbbccaae43ba67fd2dd7"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/references/op_split.md",
+          "sha256": "f53398e64dcf4e0577a6d8abde87863ad6fb583cbc395880f8bda92c0fec0268"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/references/op_split_sdg_loop.md",
+          "sha256": "8ded61eeffb37e12d7473e32114a0a62198cd8f1b0faf012a9927c18201ef575"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/references/project_layout.md",
+          "sha256": "456a24fc6ad84aac65685417d07a7f4c164babc1478073094d27b807c822c413"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/references/routing-and-guardrails.md",
+          "sha256": "e4532780d8edc0c244d82ad5444edb516c7276abf5032dc56408354dffe5b0af"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/references/sagemaker_dataset_formats.md",
+          "sha256": "84d87398d86c7488f8fe5c8b89e781cabc0e18a9bdd7e50bae240a538178a157"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/references/spec_creation_flow.md",
+          "sha256": "49e62bd270842ced5bf5eba8a5331079f6992ce572913f75e3eef8901a115d44"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/references/spec_execution_flow.md",
+          "sha256": "f98d8b2d00cac562af42be0268cdfcf410e0173c97f08cddb8fc3dedd3159e50"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/references/target_format_resolution.md",
+          "sha256": "d26d04ca203bfcd2a843b9d5f0910bedf7f1bdf03c35da3541e319e2dc6807b7"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/references/transformation_spec_schema.md",
+          "sha256": "139f29f28378ebc30c225ef89460f2ce7eca8dc3524fd22c8cb3dc041c949ffa"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/scripts/build_training_set.py",
+          "sha256": "68785e901ce9440254e24cd61ab2978d9e3d8c28ab44615497547b24e5397973"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/scripts/cluster_split.py",
+          "sha256": "9212ed64273db74b59b66a3fda1e70c8c5e363013d604af54acb167eaf4abbb8"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/scripts/dataset_split.py",
+          "sha256": "560cd77ab5829e7280e0a2ec48c00ba3b5175adbdb6160594e255a205aaa312f"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/scripts/dedup_filter.py",
+          "sha256": "b9675eb36db56588da60d355b3231565ef1f863c5cabe0eda1080a7d2ca2a2d7"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/scripts/manifest_writer.py",
+          "sha256": "76b3067e404eba22056058b68a56173c518625a4519762d074755de39939f8cb"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/dataset-transformation/scripts/transform_helpers.py",
+          "sha256": "ce2b09e0472e021a1d7903c553bf9d0fab2b71a53e4a431fa57c2ee67f0cb517"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/directory-management/overview.md",
+          "sha256": "f6b5aeb949cd69789bee5908e3080d5e310097f317b9619345fff444e0a241dd"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/directory-management/scripts/run_log.py",
+          "sha256": "0da7bb03f9a116cce87e03fce6d0c7689f9cabf86344830c055ea22892909423"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/endpoint-diagnostics/overview.md",
+          "sha256": "9406e65e6169af649f7bd7128208eebbdfeebe546c12041a81426a2612b923b0"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/endpoint-diagnostics/references/minimum_iam_policy.md",
+          "sha256": "50a2a2d8c9eea14430ad422f8ed62671c6803f905733989981cce76afeb7183b"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/endpoint-diagnostics/scripts/collect_diagnostics.py",
+          "sha256": "9d7494fd258e2810b877c0b19704025b4fa2ab4ad8362ac0d4757e0b4e1adbb3"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/finetuning/overview.md",
+          "sha256": "da3045e01b3f28479c441b09700bea105e18b72d53c008978da322afe5e0120b"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/finetuning/code_templates/dpo.py",
+          "sha256": "f6087e5df5df30b242e90457605b3a98c519ad64fa5d10db7c702a39dfaa30dc"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/finetuning/code_templates/rlaif_builtin.py",
+          "sha256": "b7ce387a5f3d713c8f1a5212db09caf74afea8ff8ed9376322267f014c336d27"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/finetuning/code_templates/rlaif_custom_prompt.py",
+          "sha256": "9f35d37e19fb3957bded21acdcbad2a1a584c855bb277f1c756e8b869fa65e4f"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/finetuning/code_templates/rlvr.py",
+          "sha256": "b1cd93712e3598a0dbc6e405353c5844b18462550415f525f68fb63a14c276c5"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/finetuning/code_templates/sft.py",
+          "sha256": "ceb77002382c11ff2bac4fc2d3fed18b124a732aab3f48805f80f50af82c4e8b"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/finetuning/references/code_output_guide.md",
+          "sha256": "275bcae43c4675d75fc1f42b8fc0c7e70aedcfa37859f12f874da2df1297a3bd"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/finetuning/references/continuous_customization.md",
+          "sha256": "6a65ca3541448f4bc3d88b354a649e07a868153088bc882bc443ae435f2948d7"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/finetuning/references/eula_links.md",
+          "sha256": "78316354888a311c33507b5cec0f08ca1aec43cbd917e7d51949495cd89dc287"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/finetuning/references/rlaif_guide.md",
+          "sha256": "7309d731ae5fd1ef8e21b4c8f3f58e726e09f156cc19eb6eb6c6ae9334ef539e"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/finetuning/references/rlvr_reward_function.md",
+          "sha256": "22e8cd981675dc4e42cb89400074b1f96d02fff8d8c7897afa8f0ea20283e20b"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/finetuning/scripts/mlflow_reference.py",
+          "sha256": "c7bcfc8b57740c91481dbeef3e4e9db0974a54d507e3c8f81a38861c178495af"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/finetuning/templates/nova_rlvr_reward_function_source_template.py",
+          "sha256": "d3e574fa30f58474c7351f7800d2336141a8ac12f960246e1c55f9d1c991cd0a"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/finetuning/templates/rlvr_reward_function_source_template.py",
+          "sha256": "fbd5d19e0c34fd6f5f6f29183fa85c8694268dd01bec5b7550e846d541586053"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/finetuning-technique/overview.md",
+          "sha256": "a19ea9806e345f35e69940d866392bb211927dbd29818cc478e952bc2a368f93"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/finetuning-technique/references/finetune_technique_selection_guide.md",
+          "sha256": "52cb461af47814f3bdbc162cd3fb2357d0d03391072088c7e19c8825c99eae20"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/finetuning-technique/scripts/get_recipes.py",
+          "sha256": "050543178254f33923f16ef1da644d9d06e9517d7ab0a12b71863ea7ee27748c"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/human-in-the-loop/overview.md",
+          "sha256": "65888fab5bad1fa0b06ab12558db4fbadbb3973f8909e908f8fdba6801cde9be"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/human-in-the-loop/code_templates/label-configs/direct-correction.xml",
+          "sha256": "915772ec3010665c32eb19b05ac351a900f750066ad33707c807452a7a6c9284"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/human-in-the-loop/code_templates/label-configs/document-summarization-grading.xml",
+          "sha256": "d89131136aa4cd6b82151b341fee1ffdcea178e0271c664ab1fb38b52a746554"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/human-in-the-loop/code_templates/label-configs/extractive-question-answering.xml",
+          "sha256": "c087d00539326ecc3597a410effa9f9d449bf8bdc2c3f442b8d161a79fd04efc"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/human-in-the-loop/code_templates/label-configs/llm-as-judge-validation.xml",
+          "sha256": "bb8b48719f2f9038eafd5c026571ea0467edd3589a2ee00de6b344923334a9cb"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/human-in-the-loop/code_templates/label-configs/multi-turn-dialogue-evaluation.xml",
+          "sha256": "04c1b308e2421d19bf82958ee89e2e9ca155586b508fb00be19c6c98832e02bb"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/human-in-the-loop/code_templates/label-configs/named-entity-recognition.xml",
+          "sha256": "f66ed2cfffc8fefddff61ab6dd64348f591a2bd323bfbd5868a24c7adef828c7"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/human-in-the-loop/code_templates/label-configs/numeric-score.xml",
+          "sha256": "6b151ed5e021f4ccf74db41b0b9fcf1eb55bfc8f35999097f039aaea80b37eb6"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/human-in-the-loop/code_templates/label-configs/pairwise-preference-for-rlhf.xml",
+          "sha256": "e384fd7fbcf33a811f1ca7b1f0c502052cc84a2f671a1b72be5e61b37d435310"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/human-in-the-loop/code_templates/label-configs/rag-retrieval-evaluation.xml",
+          "sha256": "aa3b16234ab84f9d5390d3d54ff9696bc83f55a328eec1a7ea64e23e4f5ada17"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/human-in-the-loop/code_templates/label-configs/response-moderation.xml",
+          "sha256": "9e410faf073a469e5940be139a3dc767058af1f54b8130190f215e4a12b56aa2"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/human-in-the-loop/code_templates/label-configs/summary-authoring.xml",
+          "sha256": "60a8b1bf84247f6f528f252a65670985f5fa7a81df9fac06240b1955c9b09e66"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/human-in-the-loop/code_templates/label-configs/supervised-fine-tuning.xml",
+          "sha256": "69043f68db4e10e81c8233dfca68434fe2ae69f0b9b5417cd175fa0501c27b48"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/human-in-the-loop/code_templates/label-configs/text-classification.xml",
+          "sha256": "77f2b99c548e94110c20623b50d17bfc53e37374c61a5900790335889551cf45"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/human-in-the-loop/references/annotation-question-guide.md",
+          "sha256": "5edc00d8978c5a9c410f4c2308fde2404082c7a2a3c44fefa508bded88e4ec24"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/human-in-the-loop/references/annotation-spec-template.md",
+          "sha256": "d8b3ba58621dd8b31eaf22e33956e9d39c02dbafcabb7135e4cedd19d14226d8"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/human-in-the-loop/references/annotation-summary-guide.md",
+          "sha256": "731285ae87566c962628b5932d649b80b61d74030a09c24ce7a1332152b57a0a"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/human-in-the-loop/references/annotation_summary.json",
+          "sha256": "237d37170ab081c6d681c0bba37a8c5095674a2d4939ff014c2d67986fb854fd"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/human-in-the-loop/references/auto-labeling-input.md",
+          "sha256": "ac96aae3e16fba9a679bb313d9859483168b9e980d487f4b0f14b78be77f6722"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/human-in-the-loop/references/label-config-templates.md",
+          "sha256": "0a9c2e6988be2013324a00d130df4d8b0851a41edfbae7a1d299bde07266f8e6"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/human-in-the-loop/references/label-studio-space.md",
+          "sha256": "d77be444b0afeccfc76754747c0e48282ae8991138611e6d5b5c125238d64033"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/human-in-the-loop/references/local-review-guide.md",
+          "sha256": "767e2d7cc79cf9b39b52fb2cfbd3feeba00902502e0782184505048bf0f9e01e"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/human-in-the-loop/references/post-hil-metrics.md",
+          "sha256": "2be65c392d6ca68fcb60e5c6d13bf0517e13f3c056f57def37ffd843f16f048a"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/human-in-the-loop/references/setup-example.md",
+          "sha256": "ef4971c1a779103476ba85a1c6372f1c743464c204e76dcf9a37f08ec764e2b1"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/human-in-the-loop/references/supported-workflows.md",
+          "sha256": "63d018bec781eb1eddbfe6b24a335c0973b7db9ce139ca9bd73d7a00fd8cd814"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/human-in-the-loop/scripts/data_helpers.py",
+          "sha256": "cdf212b2de58c6f364cc753648d902ca3c01fa1008230f0c887f49cb2c2aa401"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/human-in-the-loop/scripts/hil_log.py",
+          "sha256": "8e47f0c42621fb317e7f71ebb0ce47ee4d517ffeb2746340974272abe06a5d53"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/human-in-the-loop/scripts/label-studio-images.json",
+          "sha256": "c59141a92d1ac2531f617adfb834b32e530f9e7a352a20a998ad5252fdb36c1a"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/human-in-the-loop/scripts/ls_space_client.py",
+          "sha256": "53d15a0e99a3fee95b90e91f5758118f9d5b5e75ed2306b4426df6512c00446e"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/human-in-the-loop/scripts/record_ids.py",
+          "sha256": "5ea1068f036d1378280e62e270c174680724c995c3afa3af935f97a5d7080a7f"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/human-in-the-loop/scripts/review_cycle.py",
+          "sha256": "3b377d57108a5604b8224526057574ffb4e575962e6d0074dca71e9777f81275"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/manage-mlflow/overview.md",
+          "sha256": "612732700e16b22f5046dd6615617ec09864c9ca9c8586189a025f87294b99b4"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/manage-mlflow/references/app-creation-workflow.md",
+          "sha256": "4437be7a72b37678b6bc13912504baa8b966387d9bce43e2158b3542bac6c1d5"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/manage-mlflow/references/app-deletion-workflow.md",
+          "sha256": "f9441be1cf1dc018f647c618cd3c48773812273ef887c2568dd69cf02589fe53"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/manage-mlflow/references/app-discovery-workflow.md",
+          "sha256": "3685ec152b6748fff2cd587ea80816968e416af6d3f3726227be876527f285e9"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/manage-mlflow/references/app-update-workflow.md",
+          "sha256": "af9f16267fdff8ca4b6e1179efaeca079e4c96bddcb70702ba56c461a12ca7e3"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/manage-mlflow/references/sm-mlflow-guide.md",
+          "sha256": "c48e3f2a97acca5dd28d9d46da7fb18b6cbfaffdbab32d57fa9369e120c189a3"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-deployment/overview.md",
+          "sha256": "e759e843d4241ca03773d25d61c6b88cd652a49c0d3d5e289f4e754c73ced354"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-deployment/code_templates/deploy-jumpstart-sagemaker.py",
+          "sha256": "c4cb3f8ddd47b0056a0dbf642dcbca9c6104f609a06b59654dba3f17d9dccf5e"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-deployment/code_templates/deploy-nova-bedrock.py",
+          "sha256": "01b10c6ffac4e5d1eef7c8a6bed2dee487fb92ffe16508181fed0fef880e7bc3"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-deployment/code_templates/deploy-nova-sagemaker.py",
+          "sha256": "7c2c2244c969acc4a4aa293c5a59fb7a15fadf9d112ae446d101fa7ce8bc31d7"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-deployment/code_templates/deploy-oss-bedrock.py",
+          "sha256": "d0350cca8acd8cd9f18ef68c2a03499eb39552d767557bd106ac070356081bff"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-deployment/code_templates/deploy-oss-sagemaker.py",
+          "sha256": "15d76a88ab03e49e9d3410df73e0234405b1e36e9112c251e58b583c5462b1d9"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-deployment/code_templates/optimize-benchmark.py",
+          "sha256": "831c68720c37c14f79691ea8821dabaf6eb83b617bcd931d86c8a5f9172ce3e1"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-deployment/code_templates/optimize-huggingface-to-s3.py",
+          "sha256": "e34bec86255e1609f20803cd408dfb100ec1a9871dfeeb0ed36c9a5ec7d160d9"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-deployment/code_templates/optimize-recommendation.py",
+          "sha256": "807637e32c1064e1d756b8f3d063c1fd6fbbc94f27d93083edf356667b4943ba"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-deployment/references/code_output_guide.md",
+          "sha256": "a7b07583740e2202505d8e5fd59e4fe774d484200856664b5c757450e637b15b"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-deployment/references/deploy-jumpstart-sagemaker.md",
+          "sha256": "0fd712c530aa417f0baa9aedb8d299a4777a516e1d655108ecb31e833743890b"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-deployment/references/deploy-nova-bedrock.md",
+          "sha256": "a78411ca70c2266b46935f642c71b6a6b455987981f140560e9bebf35e1f2869"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-deployment/references/deploy-nova-sagemaker.md",
+          "sha256": "86e42432d674767bb4ac018277489354b675b5874460dcd8828d5c3e417ce30e"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-deployment/references/deploy-oss-bedrock.md",
+          "sha256": "5472a00595868158dd885fe3b1b40ae8ba204a8d195c41face8d13eab4e22245"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-deployment/references/deploy-oss-sagemaker.md",
+          "sha256": "99def893380b32d6e49709331d957bc79125bd12cd0a1395e6298aec94262348"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-deployment/references/model-licenses.md",
+          "sha256": "66891d435be9f30d9afc47bfa26616184ab501d7de8cbcecb00bc97d0ea18f90"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-deployment/references/optimization/benchmark-workflow.md",
+          "sha256": "7891a6de94775f32ad17bcca4810a97ba045f2c148dd5b776cefa9828e26a8db"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-deployment/references/optimization/benchmarking-guidance.md",
+          "sha256": "053ff2dd67496b617329d391235aeb5bc5d259cfaeea2b27077e366cf023934b"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-deployment/references/optimization/huggingface-to-s3.md",
+          "sha256": "3cfba1e0bf904a49932c33e8d7abe417bc552236ec56f9ffc8d13eba19cb3639"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-deployment/references/optimization/interpreting-results.md",
+          "sha256": "06e9cfd9e2ac59b55325f71bc087afe4e22bca84c607f232852cf4e3378e3978"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-deployment/references/optimization/recommendation-deploy.md",
+          "sha256": "7dfe5aa0dc47526bfdeed0ef45396d6ee635d7d28718af86ac8dbbfa6b8c0e04"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-deployment/references/optimization/recommendation-options.md",
+          "sha256": "a46c39b153014a35efd22339f7c221cad09a03a4475c964a377e56f884f75081"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-deployment/references/optimization/recommendation-workflow.md",
+          "sha256": "edd36d506379af15d6b791ef02b9cf9cc2106992cdb7a61d7c1ac874be39ec52"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-deployment/references/optimization/workload-from-endpoint.md",
+          "sha256": "165afd115389ac5820fdc23b51d0ea3c280ca2f23f08fdb7d7b44142b3efc384"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-evaluation/overview.md",
+          "sha256": "b0dea48196d39dd9c8e618201687f2fac671566f00b6ee01122729b1273170cb"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-evaluation/code_templates/custom_scorer_evaluator.py",
+          "sha256": "851d5942f0ad6a5dc2f779b4e9801cf4ab3632585985919f80826ed633905fe8"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-evaluation/code_templates/llmaaj_evaluator.py",
+          "sha256": "6afc77cf64f379a89123e368a8d571146f98e472818a441b9a673f5d8de9361b"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-evaluation/references/code_output_guide.md",
+          "sha256": "b162cd404b6fa75fca6a4add30b05b5a48eb0791248ae172299d460e1194d0c2"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-evaluation/references/create-reward-function.md",
+          "sha256": "a59cdcf12f69e28db4a5d171b168e6a9b8b63f364b37936d0c133a0f256016fe"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-evaluation/references/custom-lambda-scorer.md",
+          "sha256": "cd34a780923b5905b84f119daa337492ec26a513ee6d859e67091881caf31afe"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-evaluation/references/custom-scorer-evaluation.md",
+          "sha256": "a2f68ca514ba7640390c2bab3e861848858b9733e141b403bfc14d414cea7649"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-evaluation/references/evaluation-type-guide.md",
+          "sha256": "207107703648ebefe2a90023cdd996745035b2ac7dadfbca9a1bbf973120dc47"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-evaluation/references/llmaaj-builtin-evaluation.md",
+          "sha256": "e6db6dc5e71b29f6f044bf967c79ca6d211e6dff8607360a4f5a1d5c6783bcbe"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-evaluation/references/llmaaj-custom-evaluation.md",
+          "sha256": "99800806cd6ee408534b1be6b302ae199f4ccdfaff63e95ed693008a593cbbe8"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-evaluation/references/llmaaj-evaluation.md",
+          "sha256": "220c41e03dba9ffd4772421c84c19c018f527f907a3b1fb9b02d068460bf4985"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-evaluation/references/supported-judge-models.md",
+          "sha256": "749f1d09f114f6fbda22ac2c5ef131349864bc3ddad37a893ec14203f78f78f4"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-evaluation/scripts/nova_reward_function_source_template.py",
+          "sha256": "95d8b617851c1688f4f410d440c9d6bbbaa26d28941334e86f5d4fd745b76c24"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-evaluation/scripts/reward_function_source_template.py",
+          "sha256": "7018aaddd64c20322747e35ecc22a8b939fb3ce2cbbf5976ea1017d0bada4dab"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-evaluation/scripts/validate_custom_metrics.py",
+          "sha256": "7a4feb4d6242595b0961052ffd4953d58e4febf0f31d55a40f7f0007d2f90821"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-selection/overview.md",
+          "sha256": "97c5dd012e3877add21e5089a804122f36028347dbb1450557ed32e338b9d60c"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-selection/references/model-licenses.md",
+          "sha256": "25a2d6cf17cb457502062f302e5ad0025382a47168b6df7561234688ca8849c0"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-selection/references/model-selection.md",
+          "sha256": "0d8129f4a55c0a0cfb7bbc45c032d646339c42759ef968711bf9598a516c7209"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-selection/references/select-for-deployment.md",
+          "sha256": "d73b8a1f6a1e0a2bee558f4aef5cda7c03f21880488cd5bdd80b287de0b9ca76"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-selection/references/benchmarks/agentic-index.md",
+          "sha256": "d74bb0a697435c5217eb11172db3f99fc985508b2d59701a5bdad89bcd4a515b"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-selection/references/benchmarks/coding-index.md",
+          "sha256": "aeb7993328921be7b6a49b7274c9e7948e37a1b62b6d9cc647cc15c47a47e08c"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-selection/references/benchmarks/gpqa.md",
+          "sha256": "41776b0091646f1b007f9fda5ce1c8e30521563aa21ea501e2d3d76fb0ec48ef"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-selection/references/benchmarks/hle.md",
+          "sha256": "0fbc6034dfd2659bf7596ba413a1088351f32aee0a34effdd114274d9f57f6fe"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-selection/references/benchmarks/ifbench.md",
+          "sha256": "dfac108d60df978b86c0eebc1940ace8f6de2ed68bc3267530349ab1cce8a6ca"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-selection/references/benchmarks/intelligence-index.md",
+          "sha256": "1d5553ae27859e0bf0b11bd9a5311a7fa684542f71bb94570e02c023d96a9bb7"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-selection/references/benchmarks/mmmu-pro.md",
+          "sha256": "3adb227fdb599c593eb68d604a589acad53d763002f56bdd307fa2106089b844"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-selection/references/benchmarks/tau2.md",
+          "sha256": "0d5f407dc7e35abdcb89c91d91c4c8e182ca8aa9263d9c5b5cefa4da78c51e48"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-selection/scripts/filter_deployable_models.py",
+          "sha256": "2f7b5b39849dab4306c10c63f41b010bc7c6c333cfc18b639fe7233776458b6d"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-selection/scripts/get_deployable_models.py",
+          "sha256": "77af0fc1c732b1198a050b28cdfbf69b84c7c336a256030a8ab99ee8a375ddf7"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-selection/scripts/get_model_names.py",
+          "sha256": "7c27e96887730620fd7a42a3db35fe477928dc959ae4a4d82d61c09a9a4f2dde"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/model-selection/scripts/search_deployable_models.py",
+          "sha256": "578a2fabe410f63e84e815fae247de47e1620b4aac2ae81f2e763a2e6ba5fb9b"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/planning/overview.md",
+          "sha256": "e7b90146cbc76cd4943de8aeea7fef2198d84049aca0298ca788c6adcf7e7622"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/planning/references/auto-labeling-plan.md",
+          "sha256": "270032a8f4691a2b1c87a7443d5a8835567a45d79621d667b98643c02fc97f36"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/planning/references/dataset-composition-plan.md",
+          "sha256": "5e2485ed38f5b150ab8b16ec5f0f99e0e78047a6c34bad2ffc5afbe784f93d52"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/planning/references/deploy-base-model-plan.md",
+          "sha256": "6f6747c4ba0f3ddbb89cddc636cd229e96ea838da92946bb63f27e624e7c1d52"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/planning/references/evaluate-first-plan.md",
+          "sha256": "c4d5673b75146d483f9a0be02bcef8a97198e69dd8a988a72b2677b0ead939f5"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/planning/references/input-output-contracts.md",
+          "sha256": "7016df40a0a53a618d26daf89f446cf28e7695ab4e8d92f1a4d3c8b963d53177"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/planning/references/model-customization-plan.md",
+          "sha256": "ac41a365a671963f151a4e709975290bede5d4a9118ec9ecc9396ff4eaf837fc"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/planning/references/region-availability.md",
+          "sha256": "fd1ba0ad6b0fe4f23f08a9e7367115c5c78e56d37c5607a72a162680df0c205f"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/planning/references/skill-routing-constraints.md",
+          "sha256": "ebc95725f1e43ba75dd82e467b45d7ad23c29b6fa371b0f4e5c4fced857be497"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/processing-jobs/overview.md",
+          "sha256": "8deb726c86abd4e2d04660306d367b9323af4186c33ecfd332de7451d2b6b681"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/processing-jobs/code_templates/dataset_definition_processing.py",
+          "sha256": "13d440cecf771a378699169ce69a42a30b5aec0689ce440aa75b074f60685678"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/processing-jobs/code_templates/framework_processing.py",
+          "sha256": "c5ccd48765b752a4efc809763a6c1191590e881739aac7378e890fbed3675142"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/processing-jobs/code_templates/script_processing.py",
+          "sha256": "72f0e5c7ebc41d7429fb404a858d37eb3c46aa99ee9ccd4c0b79f04f01b08822"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/processing-jobs/code_templates/spark_processing.py",
+          "sha256": "f81050608c0e21ec5263b1a712fd11f85dcc2bfaebd302bb3cda654e2f8489a7"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/processing-jobs/references/configuration.md",
+          "sha256": "a9808af9fba596cec9a17cdf9d1eb564cdb2756363ada513abf8039ae2290927"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/processing-jobs/references/troubleshooting.md",
+          "sha256": "acd369ca33fed16523135159814598593b6c7a49bbe70c972b9e7249bc4076e0"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/sdk-getting-started/overview.md",
+          "sha256": "5f763a75226e213e7fa1ab4afb31423f076a06fb4431856e6550126ede025baf"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/sdk-getting-started/references/execution-role-setup.md",
+          "sha256": "377e33f72c64a65f940bf5e602cee32c8a4157b1a95558e641d6369b1bef36ed"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/sdk-getting-started/references/sagemaker-python-sdk-setup.md",
+          "sha256": "3e97d85f930cb4e4c51d5b5b2c93bd26c92d32450340992b46086d2369df23bb"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/synthetic-dataset-generation/overview.md",
+          "sha256": "b82ab4a8089a59e16cca3fda7425f8ff25e705ab01d8d332bbe9499a04d67b51"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/synthetic-dataset-generation/code_templates/synthetic_generation.py",
+          "sha256": "e658aba14cad5953c094af1f3a8f5d4239fdec6eb4fe5c519882950c56a7428e"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/synthetic-dataset-generation/code_templates/synthetic_generation_adhoc.py",
+          "sha256": "07f2417a9d33b447213af7aa2131e38fc6f07bea083e08f5301112040206436e"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/synthetic-dataset-generation/references/api-reference.md",
+          "sha256": "09cd928d03c854388d94d6fe7c1f41651916871d7ff15afee70c192bd32f15a5"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/synthetic-dataset-generation/references/execution-environment.md",
+          "sha256": "b8794e72326a57b2e6108c0193281e903d9047be2215605485faf415de9bf3d1"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/synthetic-dataset-generation/references/large-dataset-requests.md",
+          "sha256": "f11c4a895071cb6718605ebb0eece531fd31e9a759103a34884cbc1d934976e4"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/synthetic-dataset-generation/references/mlflow-config-requirements.md",
+          "sha256": "7d950e9de137af50272b356479c1540f4227dc4b9046ef7666fe93305ca95437"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/synthetic-dataset-generation/references/progress-check.md",
+          "sha256": "eadb350b6ea8d96378eeb345ce53fb561964e2a904a1218cc57e392be8c818f0"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/synthetic-dataset-generation/references/reading-synthetic-dataset-generation-job-logs.md",
+          "sha256": "b53b1e84cfc8968f02e7a1f9d5c4319a8add5b520b826f54a63a00b6968f271e"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/synthetic-dataset-generation/references/sample-spec-restaurant-reviews.md",
+          "sha256": "0c335a0b7120c9e986fbc3d7f4ca81338524cfdebbf0153c650b2804a6390419"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/synthetic-dataset-generation/references/sample-spec-review-classification.md",
+          "sha256": "ca30cbc98e8deb440ce4f000d37a8d43fd8cdfb7275c2e499df55c63629fef42"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/synthetic-dataset-generation/references/sample-spec-tabular-augmentation.md",
+          "sha256": "c2c26149d477de42874417c7248799003ef07697903d0567b01878fe5fa5b958"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/synthetic-dataset-generation/references/spec-authoring-workflow.md",
+          "sha256": "178c2104ddb69693a6f3ec4510e8209f87c905b91647c026f4cfe9eb714c278b"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/synthetic-dataset-generation/references/spec-format-guide.md",
+          "sha256": "e315566b602ee91cb02860a340578cde4e2263b88f4f6c8e6bc25c05ed44aa45"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/synthetic-dataset-generation/references/spec-template.md",
+          "sha256": "713295507a65207a463f0e855a27a585c8cdd14206b48d02294d728021b163ed"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/synthetic-dataset-generation/references/stop-job.md",
+          "sha256": "22f25570180551c1e37aa36feaae7abf5fb9710464a56b2bfdc83c72a2a4f2a1"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/synthetic-dataset-generation/references/supported-models.md",
+          "sha256": "ba8b45a0a1ee7b429ee7555cdb9bc424c0049a012fc6626d0d7bab6a525ff1e5"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/synthetic-dataset-generation/references/supported-output-formats.md",
+          "sha256": "e51d461a86ba91c66f9f38b69a23677171acdf40385ce35ff8b814e59119bc63"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/synthetic-dataset-generation/references/tabular-authoring.md",
+          "sha256": "8d223fd6149f8247d506f692e96e309e8ed3926b8740260b231999bbd79ea0ce"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/training-jobs/overview.md",
+          "sha256": "1e7a5f34f205578c508dcd0558f46a47572ccb4316e8b3edce7e67a9d4736358"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/training-jobs/code_templates/custom_training.py",
+          "sha256": "438fc3f58869df5176887bfbe2f1aa42b3fba727c91f83ada04b1d9febc39289"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/training-jobs/code_templates/jumpstart_training.py",
+          "sha256": "19f632736208fc049e3c5fd1687fffdfc153b62ad59363e2cc968669391c7767"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/training-jobs/code_templates/recipe_training.py",
+          "sha256": "4e585a4eaa31c8a65a77d7ebd6a4d61aea06abdfb3c89e581dedcfa014622c56"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/training-jobs/references/configuration.md",
+          "sha256": "e86e0b049509641948a61a5b6a7d3f7ead00bdb2844096765db0812eddfc6ec3"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/training-jobs/references/troubleshooting.md",
+          "sha256": "611085ce3ccfcb9e1e567ffcd0fcb63fe8b654502c0b8cf80570baad7da8aaaa"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/use-case-specification/overview.md",
+          "sha256": "ddffeef449d66cca86745dd727fb8ecfa074790767ba93f7d95b4310635a19ad"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/use-case-specification/references/spec-for-deployment.md",
+          "sha256": "a8bccfb8c83d2ed3c65dd6eef4f4776e9f09cf48b0be8f3b83a81973a7950d19"
+        },
+        {
+          "path": "skills/aws-ai-ml/references/use-case-specification/references/spec-for-finetuning.md",
+          "sha256": "d9bfba341116bb018cbd7786e47e843c0c7e50a2aa68f3424ed1b607d30998e7"
+        },
+        {
+          "path": "skills/aws-auth/SKILL.md",
+          "sha256": "2325fc137968e77261ed6ccb716e629030069e35250967a15a8786d0a4b44b3a"
+        },
+        {
+          "path": "skills/aws-auth/references/api-authorization.md",
+          "sha256": "26ade8ba838495f100c417a24399b6d6b6ee9e9aeafa87089c9688fec5217312"
+        },
+        {
+          "path": "skills/aws-auth/references/identity-pools.md",
+          "sha256": "1296a6a15affa3392ee90f727a058eb1d3fe256cfdb8d83344631790b8178552"
+        },
+        {
+          "path": "skills/aws-auth/references/lambda-triggers.md",
+          "sha256": "f8d02f77b82326b6bf9da17ef77aff255ad00e939c1efee17f2bc107a32aefff"
+        },
+        {
+          "path": "skills/aws-auth/references/managed-login-oauth.md",
+          "sha256": "693e2a95e3e35e218fa834ba35a06c94f1cff72bd7dd6df8f0fd3fced95a8d7e"
+        },
+        {
+          "path": "skills/aws-auth/references/passkeys.md",
+          "sha256": "49f289c4f5494c4fe691b2fea7441b8af0f127c6f85b00c2d77b8082cca0e007"
+        },
+        {
+          "path": "skills/aws-auth/references/threat-protection.md",
+          "sha256": "fb45d9366d2c3473022942f02898c2575576b842dfbe307c671d4cd308fbb5fa"
+        },
+        {
+          "path": "skills/aws-auth/references/tokens-and-sessions.md",
+          "sha256": "0f38f12dc1bfe5d276f38e1def010cf9756f8e032d25db90a3a05d40254b27a6"
+        },
+        {
+          "path": "skills/aws-auth/references/troubleshooting.md",
+          "sha256": "0acbcdefb385ef90f394882ad9b0bcbcc5f9a485639aed050df77bae31b19f09"
+        },
+        {
+          "path": "skills/aws-auth/references/user-pools.md",
+          "sha256": "362dd26d1827f91692d2542ddec2307472b9017349db600c3192ebffcc6b5a9c"
+        },
+        {
+          "path": "skills/aws-billing-and-cost-management/SKILL.md",
+          "sha256": "cbb10c60f94ef9f28615622e8d05884e51e370bec8c80e2df568ad0cfb3bee0a"
+        },
+        {
+          "path": "skills/aws-billing-and-cost-management/references/budgets.md",
+          "sha256": "ccf78c5a3a5fe9dc160aaba58398a13a95e9b1fe582d0f87ca4e85d3d7c9e99a"
+        },
+        {
+          "path": "skills/aws-billing-and-cost-management/references/cost-audit.md",
+          "sha256": "e6dce1f418340b5c510008c055f1233425cb642a1366763be56b9f0218bcd3e3"
+        },
+        {
+          "path": "skills/aws-billing-and-cost-management/references/cost-explorer.md",
+          "sha256": "b2ee3cdf684ad46a700e2a635c032073ad0bbdcdbb10d71193eedf9ad19d758d"
+        },
+        {
+          "path": "skills/aws-billing-and-cost-management/references/cost-optimization-hub.md",
+          "sha256": "5c3270f49f169f338aaed1e07aefced4dc7d6a36502d530fdc2490e9fe5ed1ae"
+        },
+        {
+          "path": "skills/aws-billing-and-cost-management/references/cur-athena.md",
+          "sha256": "0912fe73481144b19e94c8ca6f58406599bfb4aef3959c15d484bd4dd75cb58a"
+        },
+        {
+          "path": "skills/aws-billing-and-cost-management/references/deterministic-calculations.md",
+          "sha256": "9bac229edb91c276e115562391a611fd97f17eb9cb4914d5d02b48fd3df50f16"
+        },
+        {
+          "path": "skills/aws-billing-and-cost-management/references/ebs-optimization.md",
+          "sha256": "623a2add8f35dae7c2d5d352a927cfd2ca2f2b122798c5d654eae4cfc9636a0a"
+        },
+        {
+          "path": "skills/aws-billing-and-cost-management/references/ec2-rightsizing.md",
+          "sha256": "e67552b6cb15f074157a832ead93222694c598e4a52acb400ff24bb320e9ffbe"
+        },
+        {
+          "path": "skills/aws-billing-and-cost-management/references/free-tier.md",
+          "sha256": "3c29e00126fc3970ee19b24952d3ce488709d5834549383375fb483bcb943d9f"
+        },
+        {
+          "path": "skills/aws-billing-and-cost-management/references/lambda-optimization.md",
+          "sha256": "2a5093c64539e6aac932bf6205b91889d605c409f74f47bf9026878918480df3"
+        },
+        {
+          "path": "skills/aws-billing-and-cost-management/references/pricing-lookup.md",
+          "sha256": "1acbb53d5fc6e02d2e73de3fda05d0174f6653103842c80a4507e518b4c9a293"
+        },
+        {
+          "path": "skills/aws-billing-and-cost-management/references/rds-optimization.md",
+          "sha256": "cdb4b0d924247938df6269f66afe9c6a19862b913294aed9894b42950f39f780"
+        },
+        {
+          "path": "skills/aws-billing-and-cost-management/references/reserved-instances.md",
+          "sha256": "5a96ed55e6b857d3b0461fd97aab7e9bc892a92789b89047eca7abafc26d9a66"
+        },
+        {
+          "path": "skills/aws-billing-and-cost-management/references/savings-plans.md",
+          "sha256": "b83f988307f265df67ddefe51dac6e9a36ef42257ede4be9b80dd5b53bdb6870"
+        },
+        {
+          "path": "skills/aws-billing-and-cost-management/references/service-optimization.md",
+          "sha256": "56951fe73abb12a2441b1e68d41728ec08bd30091e5a00b1990ae97cc1567ac7"
+        },
+        {
+          "path": "skills/aws-blocks/SKILL.md",
+          "sha256": "ea1c043e6e4de72a6efa09f29881881d36ff4d435b8bdbf5446e48b9463f0c6f"
+        },
+        {
+          "path": "skills/aws-cdk/SKILL.md",
+          "sha256": "2e67adbd543e0fa3d51b672b8e24e3d645eb2d56587c8194756ac134a69a2d69"
+        },
+        {
+          "path": "skills/aws-cdk/references/bootstrap-and-project-setup.md",
+          "sha256": "53d8c59ce6bd9e0e3c2e24b4bade9dbb607d3a0e502496a2cf1d6fe1c5fd1b98"
+        },
+        {
+          "path": "skills/aws-cdk/references/compliance-and-drift.md",
+          "sha256": "df2c839494d49befbca3ad0cd31e722f2297d11f2810a68197c2a34ed0087f27"
+        },
+        {
+          "path": "skills/aws-cdk/references/construct-patterns.md",
+          "sha256": "787cacea46ba168d9d2095c27a6a924cf9ba488b22b4ee37e486e09f03178622"
+        },
+        {
+          "path": "skills/aws-cdk/references/fast-deployments.md",
+          "sha256": "1dc9e8b71b1c8cc25df8233ea74333891e43aafd6f82aa357b40d508513b618e"
+        },
+        {
+          "path": "skills/aws-cdk/references/import-and-migrate.md",
+          "sha256": "b81515d0bdd2ae9c44a32161550fa60304e21c13167592746bd5252913855f4d"
+        },
+        {
+          "path": "skills/aws-cdk/references/refactor-and-prevent-replacement.md",
+          "sha256": "521bd132cabb89a27b05f030786173391aa707d3dd3c64526e49e5b272a0ec61"
+        },
+        {
+          "path": "skills/aws-cdk/references/troubleshooting-credentials.md",
+          "sha256": "af7b621c2d7b2cd5cc8fa7fa3bf24578f5216004df18b483511637517b3f66d4"
+        },
+        {
+          "path": "skills/aws-cdk/references/troubleshooting-deployment.md",
+          "sha256": "75aa2377e77c66290db2e7d5333f10262ec60fc3915106c27b90e15294ed1ab0"
+        },
+        {
+          "path": "skills/aws-cdk/references/troubleshooting-synth.md",
+          "sha256": "d4941606459614b94800621d1edf901000754caad99af83defa33afab765f5ff"
+        },
+        {
+          "path": "skills/aws-cdk/references/v1-to-v2-migration.md",
+          "sha256": "63700aa7a079fe3a37cdb3245364c1abe3821cedc7e6140e7f2982f33b923ba4"
+        },
+        {
+          "path": "skills/aws-cloudformation/SKILL.md",
+          "sha256": "27cf0b164ab61c30d67242fd8b7cc62f80648d4106381288160d8206504e921d"
+        },
+        {
+          "path": "skills/aws-cloudformation/references/author-cloudformation-best-practices.script.md",
+          "sha256": "84130303087dcf9809aa4bc31b45a1ded0dadea74fedeac9517c9e8865f1425b"
+        },
+        {
+          "path": "skills/aws-cloudformation/references/check-cloudformation-template-compliance.script.md",
+          "sha256": "1d36035d5d0b84b2b906c22e4f0caecaaff387bdb3258c91b0e2a9d1748cdf6f"
+        },
+        {
+          "path": "skills/aws-cloudformation/references/cloudformation-language-server.md",
+          "sha256": "4131b956f40e7f1256853526683693276ad46d74fb20299a37c40cfd75c17881"
+        },
+        {
+          "path": "skills/aws-cloudformation/references/cloudformation-pre-deploy-validation.script.md",
+          "sha256": "5aa58bf2b4b8e1c4eb209d718272132235cdb839a6ddbd3faaf3f7d1a0f4e49e"
+        },
+        {
+          "path": "skills/aws-cloudformation/references/deploy-with-express-mode.script.md",
+          "sha256": "5f00444a03b681d192eaac246a060d77ee44e42edcf154b8b42e660c1ef5ccd0"
+        },
+        {
+          "path": "skills/aws-cloudformation/references/lookup-resource-properties.script.md",
+          "sha256": "080aaa3960a74cc67e93b9c3a14bb76784b487060585db238954bbe9b7c3c59c"
+        },
+        {
+          "path": "skills/aws-cloudformation/references/persist-template-context.script.md",
+          "sha256": "4f6a42e403781d4c177dc7d7bd5cbf2c6aea2c81eb8228dd2148bbb664c7b4d0"
+        },
+        {
+          "path": "skills/aws-cloudformation/references/retrieve-template-context.script.md",
+          "sha256": "e4d3bc94a1b6a6faf5c70e0c327200b7bacb278084eb3a22561329ecdcdc7849"
+        },
+        {
+          "path": "skills/aws-cloudformation/references/security-considerations.md",
+          "sha256": "f554ad1f3b3a5391243af5d11a9de4457102dbea299995420aa9f8c26208dfbb"
+        },
+        {
+          "path": "skills/aws-cloudformation/references/template-safety-guidance.md",
+          "sha256": "0aee2083e7496fb64ade10edb00a57b557e0189bd568fb706dd3c75746710f02"
+        },
+        {
+          "path": "skills/aws-cloudformation/references/troubleshoot-deployment.script.md",
+          "sha256": "8ad2bafc4381ea8366158d7416d8bc7a8dec1dfea0f758e176205a84985bac6f"
+        },
+        {
+          "path": "skills/aws-cloudformation/references/troubleshoot-failed-stack.script.md",
+          "sha256": "7555c55c42d93a7dfa2738a10018fc5e776c6d1d551e01fe5e6f45d6467fddfa"
+        },
+        {
+          "path": "skills/aws-cloudformation/references/validate-with-cfn-lint.script.md",
+          "sha256": "9dea6e0e51f2863818b97c4dba82ae4186c6c5590d011b2fda3cd49020358668"
+        },
+        {
+          "path": "skills/aws-cloudformation/references/validate-with-cloudformation-validate.script.md",
+          "sha256": "0848bf1f714429a2dd6b0188806c82b3e112768e7e8319b1d9238ff33a488ca3"
+        },
+        {
+          "path": "skills/aws-cloudformation/references/validation-tool-selection.md",
+          "sha256": "acc57008541a67064d7e7924dfeddc3842cb4818c2900b224f6919c24948167b"
+        },
+        {
+          "path": "skills/aws-compute/SKILL.md",
+          "sha256": "97fd626edcf70dff258e64cdf619aad391ecbf04a75511fc1e892560fc1eef5e"
+        },
+        {
+          "path": "skills/aws-compute/references/ami-management.md",
+          "sha256": "0e952e7f92659bc394ef1f05659a61ddc2b8d749dbc2f82f72977a5298dc9703"
+        },
+        {
+          "path": "skills/aws-compute/references/auto-scaling.md",
+          "sha256": "ea46c16871939b5542b6f104d3aa1ac5dbdfbc6072301fe1a943538fdb7f5904"
+        },
+        {
+          "path": "skills/aws-compute/references/instance-selection.md",
+          "sha256": "7eef16cbdc5efd8d1ba2f9bb15b170c6c84e5045655f77541c703acd0c9159b1"
+        },
+        {
+          "path": "skills/aws-compute/references/provisioning.md",
+          "sha256": "37ebd6c272d80c75bb6f98e5e3eac398dc5cfa32a2e8cb82c5a92c7ee5b45b30"
+        },
+        {
+          "path": "skills/aws-compute/references/systems-manager.md",
+          "sha256": "891ac3f8c10f2dfebfc47bebe6957ca1c418edb5993391c4f291ec0b4e741c40"
+        },
+        {
+          "path": "skills/aws-compute/references/troubleshooting.md",
+          "sha256": "a291bc72073a4abd79b126bbd4c86109186cb9dff11491b64188ac2ced59d6c5"
+        },
+        {
+          "path": "skills/aws-containers/SKILL.md",
+          "sha256": "07fd914a42d0ec0e7c7325f17fd07e942a5a05ab4d8ec07ec35e0a7ea1dcc7ce"
+        },
+        {
+          "path": "skills/aws-containers/references/action-logs.md",
+          "sha256": "4941a4d86172105230c87111d7d7fb7cdd3d3be4f549295fc1b8e08c82c46bef"
+        },
+        {
+          "path": "skills/aws-containers/references/beanstalk-configuration.md",
+          "sha256": "b543715593e23ebfe38d33de7f3b76997b90ece14818c40568ad7f2eb45ac6e2"
+        },
+        {
+          "path": "skills/aws-containers/references/beanstalk-platforms.md",
+          "sha256": "afa032d2bd3fb7ce844e177a2aba393bb6cdefcc80b2a418011e1150e60d68c6"
+        },
+        {
+          "path": "skills/aws-containers/references/beanstalk.md",
+          "sha256": "f28289eab2eca7aad85049fd3371ce2506ca518c05298c5674080389a1a94f7c"
+        },
+        {
+          "path": "skills/aws-containers/references/ecr.md",
+          "sha256": "15327b69d71175060726c14b9bf41a023e3a9e8f348c62bf5bb93e2a68dc8cfc"
+        },
+        {
+          "path": "skills/aws-containers/references/ecs-gateway.md",
+          "sha256": "a59a21b554a77eaec7dfabed7d362b006c8860a68e103aa27a2f3f993c4c6b3d"
+        },
+        {
+          "path": "skills/aws-containers/references/ecs-gpu-sharing.md",
+          "sha256": "9787601ce2ac5c3d0aff160704763e515b56b4a608814bd1fe63a0881d58aeb9"
+        },
+        {
+          "path": "skills/aws-containers/references/ecs-isolated-tasks.md",
+          "sha256": "4e669e3e55350f6706e0720aba918ee153a461ae18064c8d26d7b439504539c8"
+        },
+        {
+          "path": "skills/aws-containers/references/ecs-managing-compute.md",
+          "sha256": "f51f4f372e2a6d0e28c6a4d2660a7accb9f630de1c9111e87f6983a1b343f6ce"
+        },
+        {
+          "path": "skills/aws-containers/references/ecs-workloads.md",
+          "sha256": "cd6cb1c62ac7255f8ac753aad5266d6f5857aade6c5e805e3c1ab88d168d2c49"
+        },
+        {
+          "path": "skills/aws-containers/references/ecs.md",
+          "sha256": "e9f6c16c8655cd518c70c6a4011cffcb09ad6b44168ba69812f87b199ea71157"
+        },
+        {
+          "path": "skills/aws-containers/references/eks-auto-mode.md",
+          "sha256": "0df4f95a90b097370b39dfaa233cfb918246fb252da393150b87927bc9ca037b"
+        },
+        {
+          "path": "skills/aws-containers/references/eks-capabilities.md",
+          "sha256": "dc97dfdf056b4f8283e57c8e1908f67c4fa4a319d085f06298c92cb1dedbf485"
+        },
+        {
+          "path": "skills/aws-containers/references/eks-control-plane.md",
+          "sha256": "96090e0e0978ab5b37c3735a7b01754c7a16cd91fa5ffcae1d7f76616c5fdb3f"
+        },
+        {
+          "path": "skills/aws-containers/references/eks-load-balancer-controller.md",
+          "sha256": "5dbf08111d745f6dd26e0ca5f426bab1fa1a8db4b041ab2a897a3f919c70c513"
+        },
+        {
+          "path": "skills/aws-containers/references/eks-managing-compute.md",
+          "sha256": "d7098d08e00df3bfdf0e7ab8356e83a5bffd9089bd4bea1c7666213c292dbd6c"
+        },
+        {
+          "path": "skills/aws-containers/references/eks-networking.md",
+          "sha256": "c70b98ed3f11d6efd98fcc411d88b6345981f9d745fea59f09748e98c9aadccf"
+        },
+        {
+          "path": "skills/aws-containers/references/eks.md",
+          "sha256": "53802de553ece0383c7ace76281acb92fb97098d2a9d9298c88838cd3afde95c"
+        },
+        {
+          "path": "skills/aws-database/SKILL.md",
+          "sha256": "31886d1fc060c5e6aadad5b27aa27d05835711737aae3ff0d44105c5c14752d2"
+        },
+        {
+          "path": "skills/aws-database/assets/aurora-dsql.md",
+          "sha256": "20f7be9281db5666dcb0cefe09a444d551d6c3063664bb6aff9be13df14a8324"
+        },
+        {
+          "path": "skills/aws-database/assets/aurora-mysql.md",
+          "sha256": "df79d3fdf17b03c97be769ac5dc77a8ebd25931cfcd26cdb31e5483ab93e31d2"
+        },
+        {
+          "path": "skills/aws-database/assets/aurora-postgresql.md",
+          "sha256": "955fdf8f8f4c3d5b344460b2aeba3d2b18d3ea69df00b797c0a8e0b9e69ad068"
+        },
+        {
+          "path": "skills/aws-database/assets/documentdb.md",
+          "sha256": "763ce73710c8ba0da24deb6888369bafeebf81e18a2bf06ffc76dba4ba25219d"
+        },
+        {
+          "path": "skills/aws-database/assets/dynamodb.md",
+          "sha256": "dd64229f1db11c4bd34e90ce2db7a2f2c1cc8891cbcfbfebad4092baf212d770"
+        },
+        {
+          "path": "skills/aws-database/assets/elasticache.md",
+          "sha256": "0f6c3d5aa32cb5ee2ca2f3e60a1d2785bf7d79b5d0f851bcb40e917d56363305"
+        },
+        {
+          "path": "skills/aws-database/assets/keyspaces.md",
+          "sha256": "c744ddc91a63345dd248dcd29f9ca827120ae44de69c507d282ba6b4ec9ac4f3"
+        },
+        {
+          "path": "skills/aws-database/assets/memorydb.md",
+          "sha256": "e573a1078e081cd2db84d2d4b9b4a2186c28f2e64b443391929fcc058bce68a0"
+        },
+        {
+          "path": "skills/aws-database/assets/neptune.md",
+          "sha256": "a79f45ab56462b14d5ca3aa7d776fb9905a63f341bce44c90ec8682d8bb3ac4a"
+        },
+        {
+          "path": "skills/aws-database/assets/odb-aws.md",
+          "sha256": "16d04a337885375aee7de965c307ed2f82a1b2848bc54375731658799e18b691"
+        },
+        {
+          "path": "skills/aws-database/assets/rds-db2.md",
+          "sha256": "9e6785cdceb44af8bc5037297ef9b492180d4e72d3e4f6e688db80338ceec7ab"
+        },
+        {
+          "path": "skills/aws-database/assets/rds-mariadb.md",
+          "sha256": "0653081f9a2ca9776cfc89c1e6b2de080a8746fb598860b7551cbafed1914ab3"
+        },
+        {
+          "path": "skills/aws-database/assets/rds-mysql.md",
+          "sha256": "1aafd5159fb9f4240eb19e57bf1433acb24d9b03b52b192d3a0cc44138ba5fb8"
+        },
+        {
+          "path": "skills/aws-database/assets/rds-oracle.md",
+          "sha256": "c0b3fb8df1db7617bd90eb935d418d4803d7d6fba22847ef9401060a7907aa1f"
+        },
+        {
+          "path": "skills/aws-database/assets/rds-postgresql.md",
+          "sha256": "632c972ad48040f4b07edf53e3b0dc3d8da5443d0b65a4a9d0f99a58efa4f4b6"
+        },
+        {
+          "path": "skills/aws-database/assets/rds-sqlserver.md",
+          "sha256": "6338b6e8b17f80b73667ba82fbe2348bf1e684e46b7493096ab355e4b4e07522"
+        },
+        {
+          "path": "skills/aws-database/assets/timestream.md",
+          "sha256": "83f14cd982aa251ff4d8823639df3570d3109e6eaf72ea03e51271dfdb0a05f5"
+        },
+        {
+          "path": "skills/aws-database/references/handoff.md",
+          "sha256": "14eb2a82ce0ac1a3fa6b17e205fb9a3d962b1067f13309fc486c6e2bc8d63a64"
+        },
+        {
+          "path": "skills/aws-database/references/report-issue.md",
+          "sha256": "3877202f3bf1a99cb8edeca89cd32ddf2c40ab8682e7cd1804ad6b749eb2f925"
+        },
+        {
+          "path": "skills/aws-database/references/select.md",
+          "sha256": "759823f7259dc86ae6ef6821c60506722e6a4aefe2187c121f478f315121df16"
+        },
+        {
+          "path": "skills/aws-deployment/SKILL.md",
+          "sha256": "a2280e9058305e4c82ac36ee6e2b2dc7cdc3ba073793acae64ee877aa70d288b"
+        },
+        {
+          "path": "skills/aws-deployment/references/codeartifact.md",
+          "sha256": "34ef1d414345406f3bdd5d648a94269081e1173bc7b30ef3e15c2d6d485fc4ae"
+        },
+        {
+          "path": "skills/aws-deployment/references/codebuild.md",
+          "sha256": "f7dbb1a0f247e959e3bab0b7c177df10dc83451ca16b9bf66c24f25cd5e11dd8"
+        },
+        {
+          "path": "skills/aws-deployment/references/codeconnections.md",
+          "sha256": "920722156716c312ae859034f708a3071e7750b2111dc815aa0478c1e15a1be6"
+        },
+        {
+          "path": "skills/aws-deployment/references/codedeploy.md",
+          "sha256": "a1cbb6460d5ae1314aa293c797e54586f8903aa6b1ac66b8d137324c08386cb2"
+        },
+        {
+          "path": "skills/aws-deployment/references/codepipeline.md",
+          "sha256": "133d2da4415fb750bba554db4629ee7aca58f8324b59ba2093927d31b4fb2491"
+        },
+        {
+          "path": "skills/aws-deployment/references/troubleshooting.md",
+          "sha256": "31c952d9671ea458682be707119987304a1642d3f63caec11c256476fb90ddd0"
+        },
+        {
+          "path": "skills/aws-emulator/SKILL.md",
+          "sha256": "f209fcb4903608dfaa8e410f7ad7b2b3f834e22e5dcb36e9cc37eb94f4ea6298"
+        },
+        {
+          "path": "skills/aws-emulator/references/compatibility-check.md",
+          "sha256": "71f3f36bb2e4532ae5d8bc59938753858f38df1ce6daf2344c025c69de976fd1"
+        },
+        {
+          "path": "skills/aws-emulator/references/compatibility-classify-traces.md",
+          "sha256": "152cec4f9596277ac43445f3cd1952a1a39e67eafc398d08c1897d5bc8a70410"
+        },
+        {
+          "path": "skills/aws-emulator/references/compatibility-find-usage.md",
+          "sha256": "c603d0d7da7e3fe55c094f440069c8994326fea28096415a6fe6af26532bb84e"
+        },
+        {
+          "path": "skills/aws-emulator/references/connect.md",
+          "sha256": "6956fec9b18125c8c3fcb6eaea26b29b01be57a6dc297a8eab183332116dbfea"
+        },
+        {
+          "path": "skills/aws-emulator/references/container.md",
+          "sha256": "ddbdecdb595f47ddca5fdcba441e5938e6d816fcbced8d4e699094ebcaccf4fe"
+        },
+        {
+          "path": "skills/aws-emulator/references/linux-package.md",
+          "sha256": "b9044b5bfa2bc8a976a3222c26545274e37b7f1e5771261057901096761e988f"
+        },
+        {
+          "path": "skills/aws-emulator/references/rust-embedded.md",
+          "sha256": "7c65792b34469fa7d1aae654da257d72ac7af6b6371a6cc5f5aa7917eb7918ce"
+        },
+        {
+          "path": "skills/aws-emulator/references/troubleshooting.md",
+          "sha256": "c7e785ca33f1b1c00f2b473620bf479e192cc2a5d20d2db18c1e02f3e9840b11"
+        },
+        {
+          "path": "skills/aws-iam/SKILL.md",
+          "sha256": "4c055f7fa181419ea2eff04fd4a832f399da420b78da60d7c87f20bd8dfe3973"
+        },
+        {
+          "path": "skills/aws-iam/references/aws-iam-policy-generation.md",
+          "sha256": "dc84b36b7fb46f7898c4064e79222269cba0305f3f2826abd375049bdfd0049d"
+        },
+        {
+          "path": "skills/aws-iam/references/aws-iam-role-management.md",
+          "sha256": "cbd86776a6e5cb9a56f70e45c83fc0c9c16011cab50843fc2e6449a825df216c"
+        },
+        {
+          "path": "skills/aws-iam/references/common-pitfalls.md",
+          "sha256": "5bb15b64c3531e62049a01d4ffec0a34debc232a6fd060eeca8e418e1cb51ffd"
+        },
+        {
+          "path": "skills/aws-iam/references/service-authorization.md",
+          "sha256": "edbf9e16ac1026f0af5fe37e0d8d6afba0d9009251b56b4c70a302cc93399131"
+        },
+        {
+          "path": "skills/aws-investigation/SKILL.md",
+          "sha256": "ffea43695026bd519551a93bb13dca7ddeea97544eeb978ed0481940515f8424"
+        },
+        {
+          "path": "skills/aws-investigation/references/completeness-and-root-cause.md",
+          "sha256": "cef034de68db1df590962e897ac51b5d9c350734e07f597a03e4e639c01e1190"
+        },
+        {
+          "path": "skills/aws-investigation/references/data-investigation.md",
+          "sha256": "1f41ef5196a02c747a018ad411031ec5b16f67caca321cfa400b35401968aca3"
+        },
+        {
+          "path": "skills/aws-investigation/references/deployed-artifacts.md",
+          "sha256": "05d937a8319fcfdd1be52c125580f2f687737ebd825801ed77e69c27b766f0e5"
+        },
+        {
+          "path": "skills/aws-investigation/references/multi-service-logs.md",
+          "sha256": "00b44cd80f42763c8adb15764308aed74be0623ef91cef52794f115a011130a5"
+        },
+        {
+          "path": "skills/aws-messaging-and-streaming/SKILL.md",
+          "sha256": "afc7aba37dc82ad7ee98188d861d84dea1595d5c75ec9671b716c48f783184fa"
+        },
+        {
+          "path": "skills/aws-networking/SKILL.md",
+          "sha256": "129f4226ac166661bea1035c2e60e960038ed1756382ea18397b7d669674df80"
+        },
+        {
+          "path": "skills/aws-observability/SKILL.md",
+          "sha256": "f21abc2cd97efcc274b7d90a122ded1c9013a54f446756ceb54d0d5cae34013e"
+        },
+        {
+          "path": "skills/aws-observability/assets/cloudwatch/alarm-template.ts",
+          "sha256": "75056982036465699201caca8dcc02ea83d04ea2d242a0a1a2889de19a180011"
+        },
+        {
+          "path": "skills/aws-observability/assets/cloudwatch/otel-config.yaml",
+          "sha256": "796087ff1fdd5d94ebf2cd9bc2dd71c44de0a6ce37bae1ea1bab0bccfe459cfa"
+        },
+        {
+          "path": "skills/aws-observability/references/cloudwatch/alarms.md",
+          "sha256": "76e243b8a1a64e4e1ad5a0cdda59c1141ffcbe7a0e9173976c6892370818b73e"
+        },
+        {
+          "path": "skills/aws-observability/references/cloudwatch/cloudtrail.md",
+          "sha256": "22b225521e17fac0f9877f9a59861d04d8161e1759990b1711213049416b8e2d"
+        },
+        {
+          "path": "skills/aws-observability/references/cloudwatch/dashboards.md",
+          "sha256": "6d8ac579b4bf2222a7e1642259395a0d58c88b54c0b64352988885bc95d93c65"
+        },
+        {
+          "path": "skills/aws-observability/references/cloudwatch/dynamic-instrumentation.md",
+          "sha256": "c97928981a5d9d646fbc8f65da6c7df173117b4ba92d2dfc8d6be33d71dc600b"
+        },
+        {
+          "path": "skills/aws-observability/references/cloudwatch/log-insights.md",
+          "sha256": "6cf71557aef84bd30deec06caae6d6fffebf2fd069de40df0eaf044a5c7cf5aa"
+        },
+        {
+          "path": "skills/aws-observability/references/cloudwatch/metrics.md",
+          "sha256": "de6c248d395d9e324ed31b65c25a39c36a4a96511d9612896dcd8e3852408f40"
+        },
+        {
+          "path": "skills/aws-observability/references/cloudwatch/otel-metrics.md",
+          "sha256": "b525d824c4146b3967f1f8ec666c7780ec085cf2e3af0010276e97386388c37d"
+        },
+        {
+          "path": "skills/aws-observability/references/cloudwatch/profiles.md",
+          "sha256": "e92b8de89b691e9bd5a81421f2aac85d5fb43d81b4b585befa08d020b92096c0"
+        },
+        {
+          "path": "skills/aws-observability/references/cloudwatch/promql.md",
+          "sha256": "6bfa8ce49734c784b39d51773667bed2bf86f863f5772deeb46ec2b815898ff4"
+        },
+        {
+          "path": "skills/aws-observability/references/cloudwatch/synthetics.md",
+          "sha256": "14a445a13e5a6296ebd374959e5aed8c554546bfd33f3df33f2ca886f5f1782b"
+        },
+        {
+          "path": "skills/aws-observability/references/cloudwatch/tracing.md",
+          "sha256": "2acaa69fa5e3ccae938b492cd4594aced595cdd3dc9c726019aec65c4ed46da7"
+        },
+        {
+          "path": "skills/aws-observability/references/cloudwatch/troubleshooting.md",
+          "sha256": "c599dd4392cb5416aa3813c121a5ae09fabdeda3e6158ed3c24780e416b1425a"
+        },
+        {
+          "path": "skills/aws-observability/references/cloudwatch/dynamic-instrumentation/breakpoint-creation.md",
+          "sha256": "2bdb7fe602264fd63ae17bcda186dd2d5cdf5f1dcdcb32308c941b5d5b8e6420"
+        },
+        {
+          "path": "skills/aws-observability/references/cloudwatch/dynamic-instrumentation/call-tree-and-directions.md",
+          "sha256": "2f4783db483178bc46636fa7fcfb8fe2cf4d949a3686faa79a8f645c875192e5"
+        },
+        {
+          "path": "skills/aws-observability/references/cloudwatch/dynamic-instrumentation/snapshot-parsing.md",
+          "sha256": "10778f2fea7d4f18717786a9a06ee960f6ad7b6f5f39856f034b519d489608de"
+        },
+        {
+          "path": "skills/aws-observability/references/cloudwatch-omni/agent-evaluation.md",
+          "sha256": "f774a136c68356d37aa92861e5ed04191da59425105a36bf20a08e3b983721d6"
+        },
+        {
+          "path": "skills/aws-observability/references/cloudwatch-omni/ai-inference-diagnosis.md",
+          "sha256": "79f6dc9ef4b1f8d596240faf6fd13b0e5227cc1c79be47c43e4aaac8cd1acf53"
+        },
+        {
+          "path": "skills/aws-observability/references/cloudwatch-omni/alerts.md",
+          "sha256": "8455847d0a429d85bf2e267e353014451c72fb84768892e4bf383bfbe9dca2d4"
+        },
+        {
+          "path": "skills/aws-observability/references/cloudwatch-omni/concepts.md",
+          "sha256": "70876c92d14d3eeb163e09c0d41da2d4d047b29058fb418cab1a5049df79928c"
+        },
+        {
+          "path": "skills/aws-observability/references/cloudwatch-omni/context-graph.md",
+          "sha256": "92ae5bfe6e97956e10b7c8df187a3f642537dfaa58bc3a84560361e7640becf4"
+        },
+        {
+          "path": "skills/aws-observability/references/cloudwatch-omni/dashboards.md",
+          "sha256": "1b9ac42cfb20b5e5cb016e0ead66745cefb55befed09257aff8f38ba2eb1a8a9"
+        },
+        {
+          "path": "skills/aws-observability/references/cloudwatch-omni/programmatic-access.md",
+          "sha256": "12a63345428fdaca06d52b9bd1910bf844237b9ce3c1bc52afc8c9eb06525fde"
+        },
+        {
+          "path": "skills/aws-observability/references/cloudwatch-omni/service-health.md",
+          "sha256": "e92c7e3d9b0325f133767b20e128980e79b4c7e60168cf9a7fdad42f3bb6917f"
+        },
+        {
+          "path": "skills/aws-observability/references/cloudwatch-omni/query/agentcore-resources.md",
+          "sha256": "77dd45c7f3b2c256a4d51c3b2f0adb1c66988eec979de3eef68bfbb927e2f79d"
+        },
+        {
+          "path": "skills/aws-observability/references/cloudwatch-omni/query/promql-metrics.md",
+          "sha256": "689f0bb500de2744312e4d775414d229bc05c98f1ddac03b5c4c56ebbfd5340e"
+        },
+        {
+          "path": "skills/aws-observability/references/cloudwatch-omni/query/sql-logs-traces.md",
+          "sha256": "9a5af25f1f71697a1633fa8418dfe5eb781ea8d31a722c95da281e0a8b86a445"
+        },
+        {
+          "path": "skills/aws-observability/references/cloudwatch-omni/query/trace-exploration.md",
+          "sha256": "ec779e19fcbed54473cb2be17411a33e2bf510b40803db0041b23f4734d63fa0"
+        },
+        {
+          "path": "skills/aws-observability/references/cloudwatch-omni/query/views.md",
+          "sha256": "e824d4c5ac786fff769dbc4e780cd094aa0ff4105bf2a589946729cf08d01bcc"
+        },
+        {
+          "path": "skills/aws-observability/scripts/cloudwatch/di_app_signals_client.py",
+          "sha256": "fe4970a1939062c200036773569873371d77d396e137cc3ca6048464f3f92057"
+        },
+        {
+          "path": "skills/aws-observability/scripts/cloudwatch/di_capture.py",
+          "sha256": "5fc785d8ef352c655a08efff3426df11a154c280191c4fc082e4590617c181d4"
+        },
+        {
+          "path": "skills/aws-observability/scripts/cloudwatch/di_constants.py",
+          "sha256": "67aa361fb1a6ba4b1c9dc137b088700b17395e080d95cfb35c5763125d183b5b"
+        },
+        {
+          "path": "skills/aws-observability/scripts/cloudwatch/di_crud_rendering.py",
+          "sha256": "0f0cfd22d9a18edeffd4a11b01d085c9fbaac61d4c1556b263661dbc14156615"
+        },
+        {
+          "path": "skills/aws-observability/scripts/cloudwatch/di_crud_tools.py",
+          "sha256": "883534ebd1a2754b2300fad63ceaeaac4e1f879918c57fc1d181293317d10784"
+        },
+        {
+          "path": "skills/aws-observability/scripts/cloudwatch/di_error_translation.py",
+          "sha256": "87ead227d4c04916731e1141b8a91cbc4f8e99d11f4fd958554f57e5b976b514"
+        },
+        {
+          "path": "skills/aws-observability/scripts/cloudwatch/di_formatting.py",
+          "sha256": "a8730592ff1c49ab8caf03aca04742213a99c48b93e67fbf5cb0f1cf025f625a"
+        },
+        {
+          "path": "skills/aws-observability/scripts/cloudwatch/di_gateway.py",
+          "sha256": "c154ba56cf546b25d7e4e485e418117f27be0a22a38089b672d2354cf4726bb7"
+        },
+        {
+          "path": "skills/aws-observability/scripts/cloudwatch/di_instrumentation.py",
+          "sha256": "f81b577af74b2fffe300bd6152f1624b26109d0b56e43d9d7ebfa0387c47d54c"
+        },
+        {
+          "path": "skills/aws-observability/scripts/cloudwatch/di_location.py",
+          "sha256": "a24b75e99221b622d8a06a596203ef97e6495934611b0bb0100c4f2302fed043"
+        },
+        {
+          "path": "skills/aws-observability/scripts/cloudwatch/di_logs_client.py",
+          "sha256": "9437c1af0a513625eda4964232fd1b2fb76db10123bcb73ca34a7423ad4b0116"
+        },
+        {
+          "path": "skills/aws-observability/scripts/cloudwatch/di_region.py",
+          "sha256": "16693a0c89c8503f47ce452a33a0d93ad18e3746f63d54f9ba8a0f231cb444f1"
+        },
+        {
+          "path": "skills/aws-observability/scripts/cloudwatch/di_result.py",
+          "sha256": "8d1db3b2bbeebd9fd4e521a027b7ca120881e87f01e5be4c697bbcd95f9aea9b"
+        },
+        {
+          "path": "skills/aws-observability/scripts/cloudwatch/di_session.py",
+          "sha256": "ae13da822e69daed0ce28764ea149de5e523eb3d1612e1ecc126d26cbe3f3640"
+        },
+        {
+          "path": "skills/aws-observability/scripts/cloudwatch/di_snapshots.py",
+          "sha256": "d306cc0070a89ae2660519c2a83f655e08f291bf78da777a82863595c59a4cae"
+        },
+        {
+          "path": "skills/aws-observability/scripts/cloudwatch/di_snapshot_parsing.py",
+          "sha256": "ffe5ffb8991abb148e60672c99a6392179d2b90bd9bfa82e023f27f403af1b9c"
+        },
+        {
+          "path": "skills/aws-observability/scripts/cloudwatch/di_snapshot_queries.py",
+          "sha256": "be03d214679d2d1be7f5749deddec923487c6f1f67a0f26cc9c1c1dd3febb822"
+        },
+        {
+          "path": "skills/aws-observability/scripts/cloudwatch/di_snapshot_rendering.py",
+          "sha256": "7f283e799efb8ee2b4ed6e30c1e54f7a65ceafcdb5bb20258d4d25331ddf1c32"
+        },
+        {
+          "path": "skills/aws-observability/scripts/cloudwatch/di_snapshot_tools.py",
+          "sha256": "ae5fdc5333acfc1e209f7b0c3d9e88719eab0bba0f1922514637df6aa4967878"
+        },
+        {
+          "path": "skills/aws-observability/scripts/cloudwatch/di_status_assessment.py",
+          "sha256": "553cacd5f39cbfd6a2abeb9b628fb63863d4b2d77bd0059514e319bdff7bf2a6"
+        },
+        {
+          "path": "skills/aws-observability/scripts/cloudwatch/di_status_rendering.py",
+          "sha256": "50e5b3e2e2c46bd885bec8150d5d9cb75ed41560c666e3e5334b3af5ce8a4422"
+        },
+        {
+          "path": "skills/aws-observability/scripts/cloudwatch/di_status_tools.py",
+          "sha256": "b265f503d58e638552c88b9b4fe825de0af6b816ecb83a3bfd3d953faf2224b3"
+        },
+        {
+          "path": "skills/aws-observability/scripts/cloudwatch/di_validation.py",
+          "sha256": "e84b6bff2184d958526b8a6af9dea20b9ebf6cdf8e680ffef99ae782b356415d"
+        },
+        {
+          "path": "skills/aws-observability/scripts/cloudwatch-omni/capture_dataset_from_traces.py",
+          "sha256": "1d4248492cd170c4ed1d9ed0e3bca8aa7c42cee7d794efff10d367ec992e8950"
+        },
+        {
+          "path": "skills/aws-observability/scripts/cloudwatch-omni/evaluate_traces.py",
+          "sha256": "e93db71ca0b18a7d75ce9a13eed28f6c88ac32b618370f45d48c4d62e79afbe2"
+        },
+        {
+          "path": "skills/aws-observability/scripts/cloudwatch-omni/test_evaluate_traces.py",
+          "sha256": "5dabd52961aa84b6f928b1cd1845d5b80787d464f0d494d019cd4c683ecb6969"
+        },
+        {
+          "path": "skills/aws-sdk-js-v3-usage/SKILL.md",
+          "sha256": "76564be017290e0b102a48f9231c94f143cdf3c570b1f4a8606602d209d823fe"
+        },
+        {
+          "path": "skills/aws-sdk-js-v3-usage/references/clients.md",
+          "sha256": "de9b687d139677003c301bc00c9a4210c2aab2b91acc5351f8955015bf971c7c"
+        },
+        {
+          "path": "skills/aws-sdk-js-v3-usage/references/credentials.md",
+          "sha256": "0396808e0b47cb0633679c28f9128c192d518528cfcc26e78d6a2d91a5d7f1de"
+        },
+        {
+          "path": "skills/aws-sdk-js-v3-usage/references/dynamodb.md",
+          "sha256": "ae9440e015b78eab47ecf6555dda49fb6db554ea7d9d90fabeb3a76ca61403b2"
+        },
+        {
+          "path": "skills/aws-sdk-js-v3-usage/references/effective-practices.md",
+          "sha256": "7196aee69fa4ddb1ea1f40a24b732f6e10c986328dfddf3884143be31dab2b01"
+        },
+        {
+          "path": "skills/aws-sdk-js-v3-usage/references/error-handling.md",
+          "sha256": "0c524334747b99bd73a88927e518f4cb3ba2f3ff0f8131aa0821167dec020a72"
+        },
+        {
+          "path": "skills/aws-sdk-js-v3-usage/references/lambda.md",
+          "sha256": "bbd19e327350f56774ee7700e4de5be5ed0613c7567d2a9e437e2af13d562010"
+        },
+        {
+          "path": "skills/aws-sdk-js-v3-usage/references/performance.md",
+          "sha256": "7807e611146bbeb478fae3b36bf4d7113daa8f448d86f9617cddaef767db9129"
+        },
+        {
+          "path": "skills/aws-sdk-js-v3-usage/references/s3.md",
+          "sha256": "7e355618225dc3cbe7ffe627a8bee54806f67526529b1bf2abccba6347ae0466"
+        },
+        {
+          "path": "skills/aws-sdk-js-v3-usage/references/schemas.md",
+          "sha256": "4ea3a69dc47b94d59e8cebfb0343bc63e7fd0f743afb3d948d25a197a60d1d5b"
+        },
+        {
+          "path": "skills/aws-sdk-js-v3-usage/references/sigv4a.md",
+          "sha256": "d591a92ce742a8bed552a8acd6cc60a7982d47e215270b8d196190e7547a0271"
+        },
+        {
+          "path": "skills/aws-sdk-js-v3-usage/references/typescript.md",
+          "sha256": "4f365d8815af670ad824c962043ed8f2376a28f66a8764c220107b767b821ef3"
+        },
+        {
+          "path": "skills/aws-sdk-python-usage/SKILL.md",
+          "sha256": "cd923292daf31a95cb016ca556a1adc50411772e5b3477b9af87f555bdfa5a8b"
+        },
+        {
+          "path": "skills/aws-sdk-python-usage/references/configuration.md",
+          "sha256": "a6e7200032309c3b081e2ffe93fb1475bcac55f07f6a2b4122886e46c885abd9"
+        },
+        {
+          "path": "skills/aws-sdk-python-usage/references/credentials.md",
+          "sha256": "37ed39bb49b82f59ead5e4a448305fb607d37663f25574ec879506cd842355e5"
+        },
+        {
+          "path": "skills/aws-sdk-python-usage/references/dynamodb.md",
+          "sha256": "f63fcd4a2a107492deab4d810fd56501f1ebc4a25f7d6ee9727b6996cf2ca8e1"
+        },
+        {
+          "path": "skills/aws-sdk-python-usage/references/error-handling.md",
+          "sha256": "fde8f9b870f39dec6cef67d296328e72825a2c6768d1900179646bb40d00cb89"
+        },
+        {
+          "path": "skills/aws-sdk-python-usage/references/pagination.md",
+          "sha256": "82e92edc2ba3fc5adbbaef7f431a2a83aee389f429217100ced4863281d00827"
+        },
+        {
+          "path": "skills/aws-sdk-python-usage/references/s3.md",
+          "sha256": "837b8aa346232e95fe9f9fab9d4e04b2ba8a4306baeee76f644cf3be63e89a9e"
+        },
+        {
+          "path": "skills/aws-sdk-python-usage/references/waiters.md",
+          "sha256": "a9adb6de862a30a319e18623ca78d6f5d3d8c9ef8d2d87a059bd3dbee0ccef8b"
+        },
+        {
+          "path": "skills/aws-sdk-swift-usage/SKILL.md",
+          "sha256": "e483d03096afc0158e4b1c1bf497957de74484b3d0471d96f67ccc66f2c2c529"
+        },
+        {
+          "path": "skills/aws-secrets-manager/SKILL.md",
+          "sha256": "bdb3b022c7a3a50ab8f8e59284e895fbcaf8b814297e3be468928b42022f3da5"
+        },
+        {
+          "path": "skills/aws-secrets-manager/references/asm-exec",
+          "sha256": "56f32ce84ee96572cd72bff098d3862978c2c00704ce2b87fe67f660cec339bf"
+        },
+        {
+          "path": "skills/aws-security/SKILL.md",
+          "sha256": "501cdc2227db6026b72fafba5a4b4f7dc3e457b80fa137bd37bedaf911cac16c"
+        },
+        {
+          "path": "skills/aws-security/references/detective-configuration.md",
+          "sha256": "3bc6655febcb774cd6faf28570c1d2001d80e4c319aeb261d19361462691fd09"
+        },
+        {
+          "path": "skills/aws-security/references/detective-investigations.md",
+          "sha256": "396eb35a27be58aa5aaf0d900c5239b0939a64f56f51441fc0dc43539dec0428"
+        },
+        {
+          "path": "skills/aws-security/references/detective.md",
+          "sha256": "035a408d2e533725dcaa07488485cacfb004fb6b0f29fca404c229802e5347eb"
+        },
+        {
+          "path": "skills/aws-security/references/guardduty-configuration.md",
+          "sha256": "0e9e98355ffccda85b6c028bbf6e831d522d65529c4f5e69ba6674a9b9bf4ca4"
+        },
+        {
+          "path": "skills/aws-security/references/guardduty-findings.md",
+          "sha256": "5769f1ab3dabcd238d94b95cebd9fb8a8aaf36da88be0ebd9a6281fc9d02738e"
+        },
+        {
+          "path": "skills/aws-security/references/guardduty.md",
+          "sha256": "d84a754f1b2f137da507c8575082e0d4a3db7134ed49512b05e0e176549fc0aa"
+        },
+        {
+          "path": "skills/aws-security/references/inspector-configuration.md",
+          "sha256": "f6ec7729400659f0aa2abd38b0e37b9ebe6523c7f4a450a9cf2e53b2de690e80"
+        },
+        {
+          "path": "skills/aws-security/references/inspector-findings.md",
+          "sha256": "7e924c4f00d6cf59256a72a4e17d5ffb5ffa650715692f1c2d3f255cbc1aff79"
+        },
+        {
+          "path": "skills/aws-security/references/inspector.md",
+          "sha256": "07fa3fd10f95d28795e0036ff81d556a5f9e266cd093a3549a5780bf7eb9b55b"
+        },
+        {
+          "path": "skills/aws-security/references/macie-configuration.md",
+          "sha256": "e9db75f5f3dfb03f49b6cae1f5d37abba41a693849d2ee25ab37c44247392acd"
+        },
+        {
+          "path": "skills/aws-security/references/macie-findings.md",
+          "sha256": "574a5eff0d4fbd8d361a0c281a7ec3e0c38540c29c73e33a093207f14839ed11"
+        },
+        {
+          "path": "skills/aws-security/references/macie.md",
+          "sha256": "cc7bef430a9f884f3d531fcad5faf0517ad6a26021b7c94b65866cdafc7036f7"
+        },
+        {
+          "path": "skills/aws-security/references/organization-policies.md",
+          "sha256": "75594a0ba14b71424ad1a64ede625b1f769f6a2af987523122f3308eca6aa25a"
+        },
+        {
+          "path": "skills/aws-security/references/security-hub-configuration.md",
+          "sha256": "b1e42023e6ebe49b43ff5b7b60af6392cb733179d4ab54e9a040978a36565fc0"
+        },
+        {
+          "path": "skills/aws-security/references/security-hub-cspm-configuration.md",
+          "sha256": "cd008738684f4ebcac0fe5e1002a1b5e6c4ff0030bbffd1eabcb458d9e58650e"
+        },
+        {
+          "path": "skills/aws-security/references/security-hub-cspm-findings.md",
+          "sha256": "0c363eace27ecd22b33497919b4f27aa256186ccd087546fa639d4e206059dfb"
+        },
+        {
+          "path": "skills/aws-security/references/security-hub-cspm.md",
+          "sha256": "8ab86b82adbcc6b330333c623be44955b1c2fbc77213c6d286fce09561689fc9"
+        },
+        {
+          "path": "skills/aws-security/references/security-hub-findings.md",
+          "sha256": "e948690597016cba0b984d6390be4a622032a09dd3393975d867c8c632e891a9"
+        },
+        {
+          "path": "skills/aws-security/references/security-hub.md",
+          "sha256": "5f05da1289124ce9956aa3554624324d6158984e69b030a528c9522d0f1c9144"
+        },
+        {
+          "path": "skills/aws-security/references/security-lake-configuration.md",
+          "sha256": "43b22a45d20b1f9926dcc83044fc55e57e34112caefb9c603fb720d242c8b09f"
+        },
+        {
+          "path": "skills/aws-security/references/security-lake-sources.md",
+          "sha256": "1ce321e9946191536e0629166a79ac69faa7971ef75e5a9cfedac33da792bb4c"
+        },
+        {
+          "path": "skills/aws-security/references/security-lake.md",
+          "sha256": "66897a084c9773e93e5a2ddb42ddd773b23f5300a3a0307e82fb88050d0fcaa7"
+        },
+        {
+          "path": "skills/aws-security/references/service-recommendations.md",
+          "sha256": "f472796763f54059db4cfb698ca2b283273e5843f9530e908efc40081cb9f585"
+        },
+        {
+          "path": "skills/aws-security/references/services-overview.md",
+          "sha256": "2c057c36e87e588b4d4db752b93652294689f62aa50c6ec938d9047e5679cd07"
+        },
+        {
+          "path": "skills/aws-security/references/service-recommendations/application-security.md",
+          "sha256": "cf7f93764c8d4cf81b71c5276b3eec3e460c8171373fa5fb3ca6920e53913556"
+        },
+        {
+          "path": "skills/aws-security/references/service-recommendations/certificates.md",
+          "sha256": "ba6287c99213c1be63108464053d2964cc0a2511b0e0b7afff79e09d4a181292"
+        },
+        {
+          "path": "skills/aws-security/references/service-recommendations/data-discovery.md",
+          "sha256": "6736b12cce223cbef2e4c3178cf799caceb8f4b9bda8ea24353ed77b0e57e498"
+        },
+        {
+          "path": "skills/aws-security/references/service-recommendations/detection-and-vulnerability.md",
+          "sha256": "7d804c7dba2b8da82987c6c1ff0013d2c5477537cbaaf276b9ed4eb8e89e9532"
+        },
+        {
+          "path": "skills/aws-security/references/service-recommendations/enablement-checks.md",
+          "sha256": "4f313f3718c2670e7c313e39703518e6a6ff1349134a6757f87b9e9c71aad2b7"
+        },
+        {
+          "path": "skills/aws-security/references/service-recommendations/iam-permissions.md",
+          "sha256": "c191372cc5a7aa800fc08ebd3f3bfec571d92bdd9403489807615b624e9e0bd0"
+        },
+        {
+          "path": "skills/aws-security/references/service-recommendations/inventory-commands.md",
+          "sha256": "378d7fd66de3dd59a31958568e992c14b81673823179a4c1178cb125499c7cf2"
+        },
+        {
+          "path": "skills/aws-security/references/service-recommendations/network-firewall.md",
+          "sha256": "fc321debf245ed1432199da38021dcca001bbfcdee80af91bf6d7ff7778cb65c"
+        },
+        {
+          "path": "skills/aws-security/references/service-recommendations/network-protection.md",
+          "sha256": "f628b5b3e0f07ef24331ae5028b3e696219585b2de0011b5d779684cec262b08"
+        },
+        {
+          "path": "skills/aws-security/references/service-recommendations/posture-and-investigation.md",
+          "sha256": "648736610f7628b978211bf858e43047f11c8159264bb03ba7c045d0ccdf9a52"
+        },
+        {
+          "path": "skills/aws-security/references/service-recommendations/recommendation-matrix.md",
+          "sha256": "bd49d711597a9c440bd147c927b7b078d6ff82db942929508024e28b5775db47"
+        },
+        {
+          "path": "skills/aws-security/references/service-recommendations/web-protection.md",
+          "sha256": "8d05ba69dcf6bfa936732fe76b16d32cc6598636e3ce9a0b24ee6d3471cf1f7f"
+        },
+        {
+          "path": "skills/aws-serverless/SKILL.md",
+          "sha256": "ac25001ba3b029567d5f46b93e4ff7050c074784dc236f280cf470860c549352"
+        },
+        {
+          "path": "skills/aws-serverless/assets/powertools-handler.py",
+          "sha256": "7d49de150d31c3d65cca2eb79410a9425763e5d4e73361691ec8866465c57af8"
+        },
+        {
+          "path": "skills/aws-serverless/references/api-gateway.md",
+          "sha256": "164bdaa30e128e3098effed3b1b589b312cfd1cc124ff5e7c99913ad2e67a6ea"
+        },
+        {
+          "path": "skills/aws-serverless/references/architecture.md",
+          "sha256": "eb959e1e0c31bd8b4f56b3759b1e2dfcca8df090fd93974a3c80347a9292dfd3"
+        },
+        {
+          "path": "skills/aws-serverless/references/compute-decision-edge-cases.md",
+          "sha256": "074db226e7396a4d9d294838cca7dbe127d11ae7eddd3b257f6634ca8f4aea04"
+        },
+        {
+          "path": "skills/aws-serverless/references/concurrency.md",
+          "sha256": "ebe4a1863d4e6392fd1420551b0a1c275f5e6261e18c9100e69b2f61e7ebdf8f"
+        },
+        {
+          "path": "skills/aws-serverless/references/deployment.md",
+          "sha256": "01cc83c2bf3d01c89bb67f923f7998dd790e9f65236d6d2743039112ae760ef6"
+        },
+        {
+          "path": "skills/aws-serverless/references/event-sources.md",
+          "sha256": "f460bb200f796574e524321e697b9cd2a44bc89081e22c1d8adcf399055358e8"
+        },
+        {
+          "path": "skills/aws-serverless/references/lambda.md",
+          "sha256": "c257b3e76eee7d158ed1c59a03fac34ddc88b860952172c8e9a9830eca49e72a"
+        },
+        {
+          "path": "skills/aws-serverless/references/orchestration.md",
+          "sha256": "6a20fead95ffef1a22f1de38ce6d5b2c2f0e41d8e9c489bc7ab3af3a22ba0f7b"
+        },
+        {
+          "path": "skills/aws-serverless/references/production.md",
+          "sha256": "291395ec5b8e3a15f0c3e0b4932b87985b380670a27484a76769e788e69f7540"
+        },
+        {
+          "path": "skills/aws-serverless/references/troubleshooting.md",
+          "sha256": "3d37bb196ee30a9a98007905df43dd430999df27e6eba9bb708e7e2cef9d8452"
+        },
+        {
+          "path": "skills/aws-storage/SKILL.md",
+          "sha256": "1671231189cf3dd023c0ba3ecaff9260c0a8bbeb3399e85b9c581de3e4b39427"
+        },
+        {
+          "path": "skills/aws-storage/references/data-movement-and-protection-knowledge.md",
+          "sha256": "1f34e8367a21e011501da39d57c09848e77b99cc001ec44c7bd9948dfbd289c9"
+        },
+        {
+          "path": "skills/aws-storage/references/ebs-knowledge.md",
+          "sha256": "0986e675e16dc61dd9bf1f43362e7dc1fed674f5e17a624c783e688f1a98d2ed"
+        },
+        {
+          "path": "skills/aws-storage/references/efs-knowledge.md",
+          "sha256": "17789416a6a8f49adfbff06a3fa305f6e0251f9272ea1cf4bc9f8838c2cbde69"
+        },
+        {
+          "path": "skills/aws-storage/references/fsx-lustre-knowledge.md",
+          "sha256": "b4f4bed513e033a03399005b8e82e2089be5eb9d68ea661d4e5070e733cf364a"
+        },
+        {
+          "path": "skills/aws-storage/references/fsx-ontap-knowledge.md",
+          "sha256": "57ad4cda60f091d01d8d7bee3b0cf5030f62add1ba4b7ad87d2e553ca5f97679"
+        },
+        {
+          "path": "skills/aws-storage/references/fsx-openzfs-knowledge.md",
+          "sha256": "26f0dd837b0a51da2ebc626b33b03b393363fd2a69c1f8c62fd0b77c92b99f6b"
+        },
+        {
+          "path": "skills/aws-storage/references/fsx-windows-knowledge.md",
+          "sha256": "97003ecee38bc04154f6cdfcbe29d01d47f7fde45f948da483872c9acde1de61"
+        },
+        {
+          "path": "skills/aws-storage/references/s3-express-knowledge.md",
+          "sha256": "f4b00d349451f761c45a969d85d020dc8f54383dc49d09cdc964013578527fae"
+        },
+        {
+          "path": "skills/aws-storage/references/s3-files-knowledge.md",
+          "sha256": "6d4ae2770da4109584b4cc80b78b6a6e35c4b5b805c6d9da9135929a95abe32f"
+        },
+        {
+          "path": "skills/aws-storage/references/s3-general-purpose-knowledge.md",
+          "sha256": "b96861d08a80a7d98334f755608f7c95b1db82fb3271f3391d905a0b9a2dfcab"
+        },
+        {
+          "path": "skills/aws-storage/references/s3-tables-knowledge.md",
+          "sha256": "c20148540513da6db2be36f7a29b1f477c83e35f136e86ad0135ffbfb36a7329"
+        },
+        {
+          "path": "skills/aws-storage/references/s3-vectors-knowledge.md",
+          "sha256": "9846074db2520478e70d0a81495b1e43fb340f39ad99e2a97d1c61a85f80d0ca"
+        },
+        {
+          "path": "skills/aws-well-architected-review/SKILL.md",
+          "sha256": "1a8db5f2b766339843c08cfc1083466849e4785476b0fa1eb1a8ce617f9414a1"
+        },
+        {
+          "path": "skills/aws-well-architected-review/assets/report-template.md",
+          "sha256": "274c608ea9e86f02ed6648e291fb0afc387c9acfbd8afe44055a91fa97549881"
+        },
+        {
+          "path": "skills/aws-well-architected-review/references/discovery-procedure.md",
+          "sha256": "758a27f040c9f48973c07140807b6e331f7363117df3722449509c858e8558cf"
+        },
+        {
+          "path": "skills/aws-well-architected-review/references/evaluation-procedure.md",
+          "sha256": "6e95c47063004d980190092ade0773f9ac812141f3d817d2926e58915a741104"
+        },
+        {
+          "path": "skills/aws-well-architected-review/references/lens-guidance.md",
+          "sha256": "dbc7eeb0b19164cf16c95169c90dbe05ac115055a58efabc494c7431c2ffede6"
+        },
+        {
+          "path": "skills/aws-well-architected-review/references/phase-live-inventory.md",
+          "sha256": "8a501f188c3cee6c0655ee1b9f7804de0bcdf68efc89dff7b6abe62e8d64db05"
+        },
+        {
+          "path": "skills/aws-well-architected-review/references/review-modes.md",
+          "sha256": "87af69dd921c08e06487f5117f27762623180fb9ee40bda5a87b647e7a1c8ac7"
+        },
+        {
+          "path": "skills/aws-well-architected-review/references/risk-assessment.md",
+          "sha256": "54e815e2d0c94c484cbd53b9564ca8c88ff9399b1bfb10893efa7a5a49d97b91"
+        },
+        {
+          "path": "skills/aws-well-architected-review/references/security-considerations.md",
+          "sha256": "5df9ea22203c3192994bab75ce8cadcfea65fdf8301f8aac6f7fa4c265539bf1"
+        },
+        {
+          "path": "skills/launch-with-aws/SKILL.md",
+          "sha256": "a047a65816e14fcbdac4e5f7cfe9e955ab63a5121c4a3bb9a3902e92c28473e9"
+        },
+        {
+          "path": "skills/launch-with-aws/references/launchwithaws-2026-06-15.json",
+          "sha256": "1d2ea886f1ecf986843f76da6794b22055fb3efbc7929e9a889729aa5e9a4406"
+        },
+        {
+          "path": "skills/launch-with-aws/scripts/archive.py",
+          "sha256": "fdeb7bd0257822722ee46fe13cbeebc190a2ecd8dbe422bab9e135aa9ada9bb4"
+        },
+        {
+          "path": "skills/launch-with-aws/scripts/auth.py",
+          "sha256": "7571ce9a70d42503001b1d34935710bac65bb06d424a130520e80f5c9187eb1e"
+        },
+        {
+          "path": "skills/launch-with-aws/scripts/auth_callback_server.py",
+          "sha256": "b7d5620eb80a895b05d362bc58e938d17e6e038783767b839cd83618d7f2e6b3"
+        },
+        {
+          "path": "skills/launch-with-aws/scripts/launch_api_client.py",
+          "sha256": "f5957aeb96c7c18036a8a1cba94f14d7a8b52f0e9721c4d92b7972bdddb37a27"
+        },
+        {
+          "path": "skills/launch-with-aws/scripts/launch_config.py",
+          "sha256": "7628544456a57200dc4bc10c4ee586f9682e2d2ae194eb3a36ba803b9c71b916"
+        },
+        {
+          "path": "skills/launch-with-aws/scripts/launch_with_aws.py",
+          "sha256": "8500409e0006177af0ec542db19e281b3285dc176a3b25bba150de40c935b4fb"
+        },
+        {
+          "path": "skills/signing-in-to-aws/SKILL.md",
+          "sha256": "01878398d72da1dc4da0f91d2f145ce9527a0ad0fa0dddf669b4700b996bcfe6"
+        }
+      ],
+      "archive": "sources.zip"
+    }
+  ],
+  "storage": "zip-original-paths-v1"
+}

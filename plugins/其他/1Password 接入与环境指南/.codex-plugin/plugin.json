@@ -1,0 +1,15 @@
+{
+  "name": "extra-1password",
+  "version": "1.0.0",
+  "description": "指导 API 模式连接本地 1Password 服务，核对平台支持与环境变量的授权范围。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "1Password 接入与环境指南",
+    "shortDescription": "指导 API 模式连接本地 1Password 服务，核对平台支持与环境变量的授权范围。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

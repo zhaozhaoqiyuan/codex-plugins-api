@@ -1,0 +1,15 @@
+{
+  "name": "extra-minimax-docx",
+  "version": "1.0.0",
+  "description": "结合已下载的 OpenXML 示例创建或修改 Word 文档，按现有运行环境检查输出。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "OpenXML 文档开发与模板",
+    "shortDescription": "结合已下载的 OpenXML 示例创建或修改 Word 文档，按现有运行环境检查输出。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,12 @@
+{
+  "source": "sentry",
+  "topics": [
+    {
+      "topic": "sentry",
+      "path": "sentry/skills/sentry/SKILL.md",
+      "summary": "Use when the user asks to inspect Sentry issues or events, summarize recent production errors, or pull basic Sentry health data via the Sentry API; perform read-only queries with t"
+    }
+  ],
+  "archive": "source-archive/sources.zip",
+  "reader": "scripts/read-source.ps1"
+}

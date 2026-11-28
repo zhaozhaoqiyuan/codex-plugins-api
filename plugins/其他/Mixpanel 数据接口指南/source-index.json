@@ -1,0 +1,27 @@
+{
+  "source": "mixpanel-headless",
+  "topics": [
+    {
+      "topic": "dashboard-expert",
+      "path": "mixpanel-headless/skills/dashboard-expert/SKILL.md",
+      "summary": "-"
+    },
+    {
+      "topic": "mixpanel-auth",
+      "path": "mixpanel-headless/skills/mixpanel-auth/SKILL.md",
+      "summary": "Manage Mixpanel Headless authentication: check session state, list/add/use accounts, run OAuth login, switch projects/workspaces, manage targets, and check bridge credentials."
+    },
+    {
+      "topic": "mixpanelyst",
+      "path": "mixpanel-headless/skills/mixpanelyst/SKILL.md",
+      "summary": "This skill should be used when the user asks about Mixpanel product analytics, event data, funnel analysis, retention curves, cohort analysis, segmentation queries, user behavior, "
+    },
+    {
+      "topic": "setup",
+      "path": "mixpanel-headless/skills/setup/SKILL.md",
+      "summary": "This skill installs mixpanel_headless, pandas, numpy, matplotlib, seaborn, networkx, anytree, scipy (and pyarrow on Python 3.11+), then verifies Mixpanel credentials. It should be "
+    }
+  ],
+  "archive": "source-archive/sources.zip",
+  "reader": "scripts/read-source.ps1"
+}

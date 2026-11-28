@@ -1,0 +1,4 @@
+interface:
+  display_name: "API 信任证据检查"
+  short_description: "运行已下载的本地路径证据检查脚本，区分文件存在、内容质量与真实安全结论。"
+  default_prompt: "使用 $extra-eczid-api-trust:use-eczid-api-trust 按我的实际要求完成任务，核对结果与限制。"

@@ -1,0 +1,87 @@
+{
+  "sources": [
+    {
+      "source": "circleci",
+      "files": [
+        {
+          "path": ".codex-plugin/plugin.json",
+          "sha256": "59b9e88011f6d20ebe1f90873c0774185e0d145755fdca6838fe0c2700e2f0af"
+        },
+        {
+          "path": "assets/composer-icon.svg",
+          "sha256": "f6f1e503cc44ad969e50c1c0f762ebc92dc4dd08f18514fbafae0159377a9248"
+        },
+        {
+          "path": "assets/logo-dark.png",
+          "sha256": "90c627e6cd18e245e0337d9ed5e33b543bfa8e697f13be35c6c7e89b69922396"
+        },
+        {
+          "path": "assets/logo.png",
+          "sha256": "2cfb69f15521888cedce9adf3c6554976f2b8d780b48414068c25b3da57d5d6c"
+        },
+        {
+          "path": "skills/builds/SKILL.md",
+          "sha256": "cc46ce138f51555c68c6dbe326e8abd79bcc9bb5b881e105c1c8399e75f88830"
+        },
+        {
+          "path": "skills/builds/agents/openai.yaml",
+          "sha256": "60278043ee84e7ece65450798c5e552b4fdba6c1f3057c416007f306078866a7"
+        },
+        {
+          "path": "skills/builds/references/transient-vs-deterministic.md",
+          "sha256": "46ac76cdc76d4ae1b098e894f1c19d0293185e55f90100020b871a43b629e8c1"
+        },
+        {
+          "path": "skills/chunk/SKILL.md",
+          "sha256": "acd704689598c91bdced93867a00a16322bbd870541abfebc88b8e0d666f9aad"
+        },
+        {
+          "path": "skills/chunk/agents/openai.yaml",
+          "sha256": "fd6bfdf3501fcfb346c02238702bc5651ab02b3bf4afd498a026fa42452b9807"
+        },
+        {
+          "path": "skills/chunk/references/chunk-cli.md",
+          "sha256": "3ca1bbacf2ee668f1d4f2cb4491d87c7ee2927df19bd4a47aace6040080bc992"
+        },
+        {
+          "path": "skills/chunk/references/chunk-ui.md",
+          "sha256": "22c977b83f516fe06282032c1a1c062c836b2c68f85572897da9cae82aa7c6fc"
+        },
+        {
+          "path": "skills/cli/SKILL.md",
+          "sha256": "a30a850365b8fb271cdfacd86bd8c9052f681e5a67bd9aa7a88d9bfa6569cbed"
+        },
+        {
+          "path": "skills/cli/agents/openai.yaml",
+          "sha256": "cfc8769708f8f136cff30dc900f6dbe247e718185d6c776eb12345728b28924e"
+        },
+        {
+          "path": "skills/config/SKILL.md",
+          "sha256": "9714e2de8552c5c0bf7600b2678482e829c363df035331f199ad4535f0679def"
+        },
+        {
+          "path": "skills/config/agents/openai.yaml",
+          "sha256": "6989543d6cc75df552cc1e29ead9ffbb771dbef95241b6d55e9d4df99f2737ac"
+        },
+        {
+          "path": "skills/config/references/cache-optimization.md",
+          "sha256": "d71c0edde43cf305e0765a2b942e8c33f8738f03889fd40842df71959a706230"
+        },
+        {
+          "path": "skills/config/references/patterns.md",
+          "sha256": "552b9febaa14cc92b7fcddd5e19cafb0d65b7ed1829436894cb2c25507a54106"
+        },
+        {
+          "path": "skills/config/references/persisting-data.md",
+          "sha256": "e29323b9e0ba6d9bc5469e5f0b890a54c69d6c9f5ec5588366aecf5ce4ff2cde"
+        },
+        {
+          "path": "skills/config/references/test-results-and-splitting.md",
+          "sha256": "d7c1651f554d9d36d788206fdc57a2b374ed605f8abad75ea409c01cc9f007d3"
+        }
+      ],
+      "archive": "sources.zip"
+    }
+  ],
+  "storage": "zip-original-paths-v1"
+}

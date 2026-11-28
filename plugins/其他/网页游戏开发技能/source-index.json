@@ -1,0 +1,52 @@
+{
+  "source": "game-studio",
+  "topics": [
+    {
+      "topic": "game-playtest",
+      "path": "game-studio/skills/game-playtest/SKILL.md",
+      "summary": "Run browser-game playtests and frontend QA. Use when the user asks for smoke tests, screenshot-based verification, browser automation, HUD or overlay review, or structured issue-fi"
+    },
+    {
+      "topic": "game-studio",
+      "path": "game-studio/skills/game-studio/SKILL.md",
+      "summary": "Route early browser-game work. Use when the user needs stack selection and workflow planning across design, implementation, assets, and playtesting before moving to a specialist sk"
+    },
+    {
+      "topic": "game-ui-frontend",
+      "path": "game-studio/skills/game-ui-frontend/SKILL.md",
+      "summary": "Design UI surfaces for browser games. Use when the user asks for HUDs, menus, overlays, responsive layouts, or visual direction that must protect the playfield."
+    },
+    {
+      "topic": "phaser-2d-game",
+      "path": "game-studio/skills/phaser-2d-game/SKILL.md",
+      "summary": "Implement 2D browser games with Phaser. Use when the user wants a Phaser, TypeScript, and Vite stack for scenes, gameplay systems, cameras, sprite animation, and DOM-overlay HUD pa"
+    },
+    {
+      "topic": "react-three-fiber-game",
+      "path": "game-studio/skills/react-three-fiber-game/SKILL.md",
+      "summary": "Build React-hosted 3D browser games with React Three Fiber. Use when the user wants pmndrs-based scene composition, shared React state, and 3D HUD integration inside a React app."
+    },
+    {
+      "topic": "sprite-pipeline",
+      "path": "game-studio/skills/sprite-pipeline/SKILL.md",
+      "summary": "Generate and normalize 2D sprite animations. Use when the user asks for full-strip generation from approved source frames, consistent anchor and scale normalization, or preview ass"
+    },
+    {
+      "topic": "three-webgl-game",
+      "path": "game-studio/skills/three-webgl-game/SKILL.md",
+      "summary": "Implement browser-game runtimes with plain Three.js. Use when the user wants imperative scene control in TypeScript or Vite with GLB assets, loaders, physics, and low-level WebGL d"
+    },
+    {
+      "topic": "web-3d-asset-pipeline",
+      "path": "game-studio/skills/web-3d-asset-pipeline/SKILL.md",
+      "summary": "Prepare and optimize browser-game 3D assets. Use when the user asks for GLB or glTF shipping work, including Blender cleanup and export, collision or LOD setup, compression, textur"
+    },
+    {
+      "topic": "web-game-foundations",
+      "path": "game-studio/skills/web-game-foundations/SKILL.md",
+      "summary": "Set browser-game architecture before implementation. Use when the user needs engine choice, simulation and render boundaries, input model, asset organization, or save/debug/perform"
+    }
+  ],
+  "archive": "source-archive/sources.zip",
+  "reader": "scripts/read-source.ps1"
+}

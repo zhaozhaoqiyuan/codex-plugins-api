@@ -1,0 +1,52 @@
+{
+  "source": "cloudflare",
+  "topics": [
+    {
+      "topic": "agents-sdk",
+      "path": "cloudflare/skills/agents-sdk/SKILL.md",
+      "summary": "Build AI agents on Cloudflare Workers using the Agents SDK. Load when creating stateful agents, durable workflows, real-time WebSocket apps, scheduled tasks, MCP servers, or chat a"
+    },
+    {
+      "topic": "building-ai-agent-on-cloudflare",
+      "path": "cloudflare/skills/building-ai-agent-on-cloudflare/SKILL.md",
+      "summary": ""
+    },
+    {
+      "topic": "building-mcp-server-on-cloudflare",
+      "path": "cloudflare/skills/building-mcp-server-on-cloudflare/SKILL.md",
+      "summary": ""
+    },
+    {
+      "topic": "cloudflare",
+      "path": "cloudflare/skills/cloudflare/SKILL.md",
+      "summary": "Comprehensive Cloudflare platform skill covering Workers, Pages, storage (KV, D1, R2), AI (Workers AI, Vectorize, Agents SDK), networking (Tunnel, Spectrum), security (WAF, DDoS), "
+    },
+    {
+      "topic": "durable-objects",
+      "path": "cloudflare/skills/durable-objects/SKILL.md",
+      "summary": "Create and review Cloudflare Durable Objects. Use when building stateful coordination (chat rooms, multiplayer games, booking systems), implementing RPC methods, SQLite storage, al"
+    },
+    {
+      "topic": "sandbox-sdk",
+      "path": "cloudflare/skills/sandbox-sdk/SKILL.md",
+      "summary": "Build sandboxed applications for secure code execution. Load when building AI code execution, code interpreters, CI/CD systems, interactive dev environments, or executing untrusted"
+    },
+    {
+      "topic": "web-perf",
+      "path": "cloudflare/skills/web-perf/SKILL.md",
+      "summary": "Analyzes web performance using Chrome DevTools MCP. Measures Core Web Vitals (FCP, LCP, TBT, CLS, Speed Index), identifies render-blocking resources, network dependency chains, lay"
+    },
+    {
+      "topic": "workers-best-practices",
+      "path": "cloudflare/skills/workers-best-practices/SKILL.md",
+      "summary": "Reviews and authors Cloudflare Workers code against production best practices. Load when writing new Workers, reviewing Worker code, configuring wrangler.jsonc, or checking for com"
+    },
+    {
+      "topic": "wrangler",
+      "path": "cloudflare/skills/wrangler/SKILL.md",
+      "summary": "Cloudflare Workers CLI for deploying, developing, and managing Workers, KV, R2, D1, Vectorize, Hyperdrive, Workers AI, Containers, Queues, Workflows, Pipelines, and Secrets Store. "
+    }
+  ],
+  "archive": "source-archive/sources.zip",
+  "reader": "scripts/read-source.ps1"
+}

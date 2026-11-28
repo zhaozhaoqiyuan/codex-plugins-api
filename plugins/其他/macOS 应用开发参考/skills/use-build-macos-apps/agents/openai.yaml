@@ -1,0 +1,4 @@
+interface:
+  display_name: "macOS 应用开发参考"
+  short_description: "参考 AppKit 与 SwiftUI 原有资料编写桌面应用代码，核对构建环境和平台要求。"
+  default_prompt: "使用 $extra-build-macos-apps:use-build-macos-apps 按我的实际要求完成任务，核对结果与限制。"

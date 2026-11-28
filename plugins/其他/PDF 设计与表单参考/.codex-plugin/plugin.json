@@ -1,0 +1,15 @@
+{
+  "name": "extra-minimax-pdf",
+  "version": "1.0.0",
+  "description": "使用本机已有 PDF 设计原稿处理报告排版、表单字段与输出检查，明确实际依赖。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "PDF 设计与表单参考",
+    "shortDescription": "使用本机已有 PDF 设计原稿处理报告排版、表单字段与输出检查，明确实际依赖。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

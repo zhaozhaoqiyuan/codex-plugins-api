@@ -1,0 +1,4 @@
+interface:
+  display_name: "Temporal 工作流开发参考"
+  short_description: "使用已有 Temporal 资料编写和检查持久化工作流，核对重试、确定性与实际运行状态。"
+  default_prompt: "使用 $extra-temporal:use-temporal 按我的实际要求完成任务，核对结果与限制。"

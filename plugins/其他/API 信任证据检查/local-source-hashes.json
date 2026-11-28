@@ -1,0 +1,47 @@
+{
+  "sources": [
+    {
+      "source": "eczid-api-trust",
+      "files": [
+        {
+          "path": ".codex-plugin/plugin.json",
+          "sha256": "52494bdafe8058931f2e93f59ea658061badccbf17ff32e4c72a609a86d486e9"
+        },
+        {
+          "path": ".codex-plugin/assets/composer-icon.png",
+          "sha256": "3e8f3632cee62d41f38e4df48c441aaadc52367a0bf1cb661b951d896693520c"
+        },
+        {
+          "path": ".codex-plugin/assets/logo.png",
+          "sha256": "3e8f3632cee62d41f38e4df48c441aaadc52367a0bf1cb661b951d896693520c"
+        },
+        {
+          "path": "assets/logo.png",
+          "sha256": "3e8f3632cee62d41f38e4df48c441aaadc52367a0bf1cb661b951d896693520c"
+        },
+        {
+          "path": "skills/api-trust-review/SKILL.md",
+          "sha256": "5bcfa0bb7534471ff5742d321defd7729aafabfa9ca8fe83edf107b12cf70a01"
+        },
+        {
+          "path": "skills/api-trust-review/agents/openai.yaml",
+          "sha256": "1b17bd8aff593db94f6ed6a2208a0d1a7da2fe5cef0419afe06069ed734e119d"
+        },
+        {
+          "path": "skills/api-trust-review/assets/logo.png",
+          "sha256": "3e8f3632cee62d41f38e4df48c441aaadc52367a0bf1cb661b951d896693520c"
+        },
+        {
+          "path": "skills/api-trust-review/references/evidence-classes.json",
+          "sha256": "869e29567e08319c6f7be7a29bf1e1cb6e9c97854899e1699f5aea0e2e4dce85"
+        },
+        {
+          "path": "skills/api-trust-review/scripts/review.mjs",
+          "sha256": "2d067d1aef7533eb33b90aba33e382f3d49368f5db9d59db27948962a4727ba0"
+        }
+      ],
+      "archive": "sources.zip"
+    }
+  ],
+  "storage": "zip-original-paths-v1"
+}

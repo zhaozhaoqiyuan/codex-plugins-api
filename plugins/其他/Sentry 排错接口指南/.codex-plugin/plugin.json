@@ -1,0 +1,15 @@
+{
+  "name": "extra-sentry",
+  "version": "1.0.0",
+  "description": "根据已有 Sentry 资料定位错误线索并编写查询，区分真实事件、代码推断和待确认项。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Sentry 排错接口指南",
+    "shortDescription": "根据已有 Sentry 资料定位错误线索并编写查询，区分真实事件、代码推断和待确认项。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

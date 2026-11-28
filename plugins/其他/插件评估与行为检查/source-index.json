@@ -1,0 +1,52 @@
+{
+  "source": "plugin-eval",
+  "topics": [
+    {
+      "topic": "minimal-plugin-skill",
+      "path": "plugin-eval/fixtures/minimal-plugin/skills/minimal-plugin-skill/SKILL.md",
+      "summary": "Minimal plugin skill fixture. Use when a test needs a valid plugin skill."
+    },
+    {
+      "topic": "minimal-skill",
+      "path": "plugin-eval/fixtures/minimal-skill/SKILL.md",
+      "summary": "Minimal example skill for plugin-eval tests. Use when the user wants a compact demonstration of a well-structured skill."
+    },
+    {
+      "topic": "alpha",
+      "path": "plugin-eval/fixtures/multi-skill-plugin/skills/alpha/SKILL.md",
+      "summary": "Alpha fixture skill. Use when plugin-eval tests need one of two bundled skills."
+    },
+    {
+      "topic": "beta",
+      "path": "plugin-eval/fixtures/multi-skill-plugin/skills/beta/SKILL.md",
+      "summary": "Beta fixture skill. Use when plugin-eval tests need the second bundled skill."
+    },
+    {
+      "topic": "evaluate-plugin",
+      "path": "plugin-eval/skills/evaluate-plugin/SKILL.md",
+      "summary": "Evaluate a local Codex plugin in engineer-friendly language. Use when the user says \"evaluate this plugin\", \"audit this plugin\", \"why did this score that way\", \"what should I fix f"
+    },
+    {
+      "topic": "evaluate-skill",
+      "path": "plugin-eval/skills/evaluate-skill/SKILL.md",
+      "summary": "Evaluate a local Codex skill in engineer-friendly terms. Use when the user says \"evaluate this skill\", \"give me an analysis of the game dev skill\", \"audit this skill\", \"why did thi"
+    },
+    {
+      "topic": "improve-skill",
+      "path": "plugin-eval/skills/improve-skill/SKILL.md",
+      "summary": "Turn plugin-eval findings into a concrete rewrite brief for a Codex skill. Use when the user already evaluated a skill and now wants Codex to improve it, especially after asking wh"
+    },
+    {
+      "topic": "metric-pack-designer",
+      "path": "plugin-eval/skills/metric-pack-designer/SKILL.md",
+      "summary": "Design custom metric packs for plugin-eval so teams can add local evaluation rubrics that emit schema-compatible checks and metrics. Use when the user wants their own evaluation cr"
+    },
+    {
+      "topic": "plugin-eval",
+      "path": "plugin-eval/skills/plugin-eval/SKILL.md",
+      "summary": "Help engineers evaluate a local skill or plugin, explain why it scored that way, show what to fix first, measure real token usage, benchmark starter scenarios, or decide what to ru"
+    }
+  ],
+  "archive": "source-archive/sources.zip",
+  "reader": "scripts/read-source.ps1"
+}

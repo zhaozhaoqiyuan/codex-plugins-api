@@ -1,0 +1,4 @@
+interface:
+  display_name: "Falcon Fusion 工作流参考"
+  short_description: "参考原有 Fusion 文档编写和检查工作流，区分配置草稿、部署与真实执行结果。"
+  default_prompt: "使用 $extra-crowdstrike-falcon-fusion:use-crowdstrike-falcon-fusion 按我的实际要求完成任务，核对结果与限制。"

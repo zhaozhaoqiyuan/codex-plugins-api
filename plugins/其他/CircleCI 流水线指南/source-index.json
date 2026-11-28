@@ -1,0 +1,27 @@
+{
+  "source": "circleci",
+  "topics": [
+    {
+      "topic": "builds",
+      "path": "circleci/skills/builds/SKILL.md",
+      "summary": "Diagnose and fix failing CircleCI builds quickly and safely. Use when users ask to investigate failed CircleCI jobs, triage flaky pipelines, identify root causes from logs, and imp"
+    },
+    {
+      "topic": "chunk",
+      "path": "circleci/skills/chunk/SKILL.md",
+      "summary": "Use CircleCI Chunk for AI-assisted CI/CD work through either the Chunk web UI or the chunk-cli. Trigger this skill when users ask to set up Chunk, troubleshoot or fix failing build"
+    },
+    {
+      "topic": "cli",
+      "path": "circleci/skills/cli/SKILL.md",
+      "summary": "Operate and troubleshoot CircleCI using the CircleCI CLI. Use when users ask to authenticate CLI access, inspect pipeline/workflow/job status, validate configuration locally, rerun"
+    },
+    {
+      "topic": "config",
+      "path": "circleci/skills/config/SKILL.md",
+      "summary": "Optimize CircleCI configuration for speed, reliability, and maintainability. Use when users ask to improve `.circleci/config.yml`, reduce CI runtime, tune caching/workspaces/parall"
+    }
+  ],
+  "archive": "source-archive/sources.zip",
+  "reader": "scripts/read-source.ps1"
+}

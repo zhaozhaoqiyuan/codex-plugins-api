@@ -1,0 +1,14 @@
+{
+  "codex_api_mode": true,
+  "edition": "api-skill-adaptation",
+  "source_kind": "cached",
+  "source_plugin": "qodo",
+  "source_version": "2.3.2",
+  "required_at_plugin_start": [],
+  "optional_commands_on_use": [],
+  "service_or_platform_requirements": "使用 Qodo 在线能力需用户自己的服务授权；没有该后端时不冒称完成 Qodo 审查。",
+  "managed_apps_enabled": false,
+  "upstream_mcp_autostart": false,
+  "upstream_hooks_enabled": false,
+  "validation_scope": "Package structure, immutable source hashes, real Codex install and skills discovery. Service operations require their own runtime and credentials."
+}

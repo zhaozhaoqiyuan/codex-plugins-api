@@ -1,0 +1,15 @@
+{
+  "name": "extra-native-documents",
+  "version": "1.0.0",
+  "description": "收录原生文档技能的本地文件工作流，按 API 环境处理 Word 文档与排版检查。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "原生 Word 文档技能适配",
+    "shortDescription": "收录原生文档技能的本地文件工作流，按 API 环境处理 Word 文档与排版检查。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

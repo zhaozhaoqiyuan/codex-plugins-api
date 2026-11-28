@@ -1,0 +1,471 @@
+{
+  "sources": [
+    {
+      "source": "twilio-developer-kit",
+      "files": [
+        {
+          "path": ".codex-plugin/plugin.json",
+          "sha256": "07334a49a6357cdc0548a9c7faefa9bc650455c7f8190ea08ba6b98be6a9461e"
+        },
+        {
+          "path": "assets/logo.svg",
+          "sha256": "bf7334b5a3d8ff2a15f7a8e7bd07457bac16deb37195646c6b2141412d723ba7"
+        },
+        {
+          "path": "skills/README.md",
+          "sha256": "108fa96a2a954430b8fc68228d47e3b0eac9a8158bc73ab244e4ae5d64db1006"
+        },
+        {
+          "path": "skills/twilio-account-setup/SKILL.md",
+          "sha256": "e52a985e3d052e7d16c28e1ce56e68041fbe46e161a9298e5ff5ce6fa88eb1b8"
+        },
+        {
+          "path": "skills/twilio-account-setup/agents/openai.yaml",
+          "sha256": "074a75a08aaafd5e1666c78143d55d92ca7a81ca49d13631b7020d405438864b"
+        },
+        {
+          "path": "skills/twilio-agent-augmentation-architect/SKILL.md",
+          "sha256": "2989a3cfacc98b7637c12b6ca140a4d602b3cb34a63a22645e5fb0dc395eed96"
+        },
+        {
+          "path": "skills/twilio-agent-augmentation-architect/agents/openai.yaml",
+          "sha256": "9955253232f5402e4c9b97f74adb7906c9dce1f8294efd47f2dc7bf37355ceea"
+        },
+        {
+          "path": "skills/twilio-agent-connect/SKILL.md",
+          "sha256": "92c52901c246e500aa9822d749630b3f8bc30494299c95558e4d4713c500e729"
+        },
+        {
+          "path": "skills/twilio-agent-connect/agents/openai.yaml",
+          "sha256": "675eebea7c15a72561071350aa4264227e7b63d735161e24764e234b2df3c3e4"
+        },
+        {
+          "path": "skills/twilio-ai-agent-architect/SKILL.md",
+          "sha256": "9b16eb9fc7f853f6cf7d85bdeeb232504555dd45d286267d88d8ec50e73a5749"
+        },
+        {
+          "path": "skills/twilio-ai-agent-architect/agents/openai.yaml",
+          "sha256": "86da11431e00f49a42d50f2f516b55505f90357ea7d1e088ab3af64eff415634"
+        },
+        {
+          "path": "skills/twilio-ai-agent-architect/assets/icon-large.png",
+          "sha256": "0ba822e011727cfc40dfc7207e5d99fed81c78a7ff8a4389d128352714390839"
+        },
+        {
+          "path": "skills/twilio-ai-agent-architect/assets/icon-small.png",
+          "sha256": "400e3f49b6c125888f25a05c414d6d2a83ab3a14cbf0ec1784211d18350b99ba"
+        },
+        {
+          "path": "skills/twilio-call-recordings/SKILL.md",
+          "sha256": "b28ac7f3e4fb01af892c5d645ea0ba688933ced02fb59c49cc94c79d11e76a8a"
+        },
+        {
+          "path": "skills/twilio-call-recordings/agents/openai.yaml",
+          "sha256": "f50ad89feaebabd1f650e3c69014446ba734b029514b1398515720dfc3520381"
+        },
+        {
+          "path": "skills/twilio-cli-reference/SKILL.md",
+          "sha256": "c16543910ee3893bcd53ed3d6b3888bb9232b2e1ef6434a50b342353be2142dc"
+        },
+        {
+          "path": "skills/twilio-cli-reference/agents/openai.yaml",
+          "sha256": "70e94a4a87c0cb8df90c4ec27823eabaebc222d1748aea050485f4bdf558b746"
+        },
+        {
+          "path": "skills/twilio-compliance-onboarding/SKILL.md",
+          "sha256": "e7c001794fc6de67f33c7a2be555473ad4027e206841419bf69a93f20fb26762"
+        },
+        {
+          "path": "skills/twilio-compliance-onboarding/agents/openai.yaml",
+          "sha256": "0c9789fc1f03d229a7f982eac1bccba1664bc42b2704080acfa30a182583b21f"
+        },
+        {
+          "path": "skills/twilio-compliance-traffic/SKILL.md",
+          "sha256": "9b6b5789abbdcd3b1f9f46bd2fe103138ddb4cf8452fa99bc0440c606c34bfa8"
+        },
+        {
+          "path": "skills/twilio-compliance-traffic/agents/openai.yaml",
+          "sha256": "e85e11459040728372e41815eb4a6225375e08e1b89216fd7eea9ab5f0b3b8f4"
+        },
+        {
+          "path": "skills/twilio-conference-calls/SKILL.md",
+          "sha256": "e1ca152391ea1eaa1a883be185c89376d275d2340579344d3f5419f76fe58f3e"
+        },
+        {
+          "path": "skills/twilio-conference-calls/agents/openai.yaml",
+          "sha256": "52c50dbe37e32beccb2fef654b1d82b2771b2df8172303c36f24c3b0d759b713"
+        },
+        {
+          "path": "skills/twilio-content-template-builder/SKILL.md",
+          "sha256": "6fdefa277e821f0fc2abf2e29ad1e2e45ce504d606196e47ccccd83fb27e8c29"
+        },
+        {
+          "path": "skills/twilio-content-template-builder/agents/openai.yaml",
+          "sha256": "32d07690da087dbc3b830d775b79d883fb32c51481b8dbfc0d6417a2ee0f318c"
+        },
+        {
+          "path": "skills/twilio-conversation-intelligence/SKILL.md",
+          "sha256": "1e1d7b877a617d068ef8cc0986a912ebbbc6e002f4b3bc3a564603f7c6aef105"
+        },
+        {
+          "path": "skills/twilio-conversation-intelligence/agents/openai.yaml",
+          "sha256": "e7c377d051ad951933a0d00c6bdbe53c6083babe408a691c4e0c093155e47394"
+        },
+        {
+          "path": "skills/twilio-conversation-orchestrator/SKILL.md",
+          "sha256": "3eef11766010d07bb0ce9d2b8c27a5e200e3f1a6a892033499e090324aef0add"
+        },
+        {
+          "path": "skills/twilio-conversation-orchestrator/agents/openai.yaml",
+          "sha256": "a9c68227a5af0ee4f6dbf77fa72c75569d53daa393a32ac50a146a354eaabbf6"
+        },
+        {
+          "path": "skills/twilio-conversations-classic-api/SKILL.md",
+          "sha256": "8f793162402dd6a26cfa597e77b83cf021aff22d8aaeadcd5360acd90960d4d4"
+        },
+        {
+          "path": "skills/twilio-conversations-classic-api/agents/openai.yaml",
+          "sha256": "7f42df9bb5a2738e572264b9330f3ad82f221156a6ed61078f9373cc5fb9de4f"
+        },
+        {
+          "path": "skills/twilio-customer-memory/SKILL.md",
+          "sha256": "e68811caa835042a53a32c199f8119a872ea07df9c922fbda5e3d1110be065a1"
+        },
+        {
+          "path": "skills/twilio-customer-memory/agents/openai.yaml",
+          "sha256": "18b1c939807f5a8a9a219a63efe813e9536dcf435165eb8a2d6ec5f8c3cbbf4e"
+        },
+        {
+          "path": "skills/twilio-customer-support-architect/SKILL.md",
+          "sha256": "577e4c6a524ccfdb526b6ac81706a87c19dc5a5bb2ec5e0ad21ed5bd2ac27b67"
+        },
+        {
+          "path": "skills/twilio-customer-support-architect/agents/openai.yaml",
+          "sha256": "b193745d15290c16f289322bee1504aee304606e27d992dfa08a25491d3e38fa"
+        },
+        {
+          "path": "skills/twilio-debugging-observability/SKILL.md",
+          "sha256": "d952cadae46dd7e95cec24347a2db04607113aeb28055c88ada2b8505d2e4fdc"
+        },
+        {
+          "path": "skills/twilio-debugging-observability/agents/openai.yaml",
+          "sha256": "31a4964d2ce4fe97637ae9fb2ae6f74b857ff48377424254caabc35b5df14766"
+        },
+        {
+          "path": "skills/twilio-email-deliverability-advisor/SKILL.md",
+          "sha256": "c5dd0746175e946d0132db514795412ed84402f9a7f1ee339e4fb86c6e8adf4c"
+        },
+        {
+          "path": "skills/twilio-email-deliverability-advisor/agents/openai.yaml",
+          "sha256": "6ece60e0e6606bacdb52fe858494db5308c5f014ccb12cc71101df99e2ae575a"
+        },
+        {
+          "path": "skills/twilio-email-send/SKILL.md",
+          "sha256": "8aa92d66301d73d9ec9a12396f9f4f0b6d626826ca8e639f7253022d93b61468"
+        },
+        {
+          "path": "skills/twilio-email-send/agents/openai.yaml",
+          "sha256": "ba65ce455289a833823a67ed2d1227e34639252eaa7ad6f8d1b99632bb7d5ac1"
+        },
+        {
+          "path": "skills/twilio-enterprise-knowledge/SKILL.md",
+          "sha256": "f4aa10b08b29c3ad1d92ba6cc5afce9ef69d2e8214ae2f3a7e71112ee1b2a0e7"
+        },
+        {
+          "path": "skills/twilio-enterprise-knowledge/agents/openai.yaml",
+          "sha256": "9598fdd34f7239f06bc637d0eb42732a107aedc94aa163b5821d647d7f8552e3"
+        },
+        {
+          "path": "skills/twilio-iam-auth-setup/SKILL.md",
+          "sha256": "76639649f7563496b0b102f9f21fd000b47ec061eb9b0d64704532fc2f0a804a"
+        },
+        {
+          "path": "skills/twilio-iam-auth-setup/agents/openai.yaml",
+          "sha256": "41d53ec279d8ab9e3b640a4522913d886caf718a82600fad5ace5c7a68b8fd4b"
+        },
+        {
+          "path": "skills/twilio-identity-verification-advisor/SKILL.md",
+          "sha256": "789f1a6c35d038b929705d44f8e3685be9e40764a043710aa46d063a60fd4118"
+        },
+        {
+          "path": "skills/twilio-identity-verification-advisor/agents/openai.yaml",
+          "sha256": "905ff0476c3106325be638c1e42f8116a3c91b4e82cf2442d77073d7aba62b7a"
+        },
+        {
+          "path": "skills/twilio-lookup-phone-intelligence/SKILL.md",
+          "sha256": "08f7feb10ae096b497d1d282a5b247fd3a1d6613ef7f97ad42cc48c85c7ed7bd"
+        },
+        {
+          "path": "skills/twilio-lookup-phone-intelligence/agents/openai.yaml",
+          "sha256": "5fd23cf0099157ece64d48b1d88d936f20f7f29a7dccdd44f25b17f616085c48"
+        },
+        {
+          "path": "skills/twilio-marketing-promotions-advisor/SKILL.md",
+          "sha256": "be296103f4ec948b57422baf1c004314c52d9c6a38d79aa6a8b7b6c6ff22332e"
+        },
+        {
+          "path": "skills/twilio-marketing-promotions-advisor/agents/openai.yaml",
+          "sha256": "13652b755f1a01e2618d373983c7dff2b970109e2309458c4c4bffd8f942a403"
+        },
+        {
+          "path": "skills/twilio-messaging-channel-advisor/SKILL.md",
+          "sha256": "7f477b14b94a36fbfb21c7eac2083fd68c3b09de195b481ba36b404afaa395af"
+        },
+        {
+          "path": "skills/twilio-messaging-channel-advisor/agents/openai.yaml",
+          "sha256": "92e427f9b4b166f96d0756987189773cf59d8732ea67bfc09a7aca7f485d277c"
+        },
+        {
+          "path": "skills/twilio-messaging-overview/SKILL.md",
+          "sha256": "369760f189f938e33142c1ca11b3cef352b3933eee7213ba1d155c8f2027d3cf"
+        },
+        {
+          "path": "skills/twilio-messaging-overview/agents/openai.yaml",
+          "sha256": "24f9764bca1acd2d1cce452ca1842e4e991d5ebb1ce1c14809b7dc413cd19f2b"
+        },
+        {
+          "path": "skills/twilio-messaging-services/SKILL.md",
+          "sha256": "a97ec167553e1d1832e8a8a13d29ad40fcbcab65ef56f873d1f659937dda67a0"
+        },
+        {
+          "path": "skills/twilio-messaging-services/agents/openai.yaml",
+          "sha256": "aa14c0b137e765e8413253d05582f6c25e57790e6c0366661d9951ed3c497e96"
+        },
+        {
+          "path": "skills/twilio-messaging-webhooks/SKILL.md",
+          "sha256": "2d7abf91c32ef205f9653f1fe859e15cd4cc355b204e271e27f7e4d1dcddff2a"
+        },
+        {
+          "path": "skills/twilio-messaging-webhooks/agents/openai.yaml",
+          "sha256": "f09bb888752b66183175981fa75efc7eb72f6f1bfe9cb2035aff9559dbd2a7fa"
+        },
+        {
+          "path": "skills/twilio-notifications-alerts-advisor/SKILL.md",
+          "sha256": "7a36d20421ecaf5fd28eb24ba5235703440b713020b0e73decf810435c30cb5e"
+        },
+        {
+          "path": "skills/twilio-notifications-alerts-advisor/agents/openai.yaml",
+          "sha256": "f08c8cc365d0f58c3e5fb60d4aaea1c2718927a567902126f2691d0d6b571b2e"
+        },
+        {
+          "path": "skills/twilio-numbers-senders/SKILL.md",
+          "sha256": "de7b4c12d3e686509a0e21d3567dd5afe7d72e5ee6803b96632407859ad7b1de"
+        },
+        {
+          "path": "skills/twilio-numbers-senders/agents/openai.yaml",
+          "sha256": "7e8a8fefab16ae8442db41ceafcbf72f415272c1390f5fecf00a3d387118bda8"
+        },
+        {
+          "path": "skills/twilio-organizations-setup/SKILL.md",
+          "sha256": "6358ae1d05ccebb8cf48c736e0e68133602372a7aa1e5a1527a757912faff5b3"
+        },
+        {
+          "path": "skills/twilio-organizations-setup/agents/openai.yaml",
+          "sha256": "df0bf8eaff12549cb8de090627be8b3ffcfbacab181537a6ea475a1c388a7aa7"
+        },
+        {
+          "path": "skills/twilio-rcs-messaging/SKILL.md",
+          "sha256": "9754a2b3c332e9f852793270e9c22e5ff3321bed828ff616d23f02889fcdb76a"
+        },
+        {
+          "path": "skills/twilio-rcs-messaging/agents/openai.yaml",
+          "sha256": "7847ce5acd5355c0c704f22eeaf797780d506ec076798cd4ab4516d9ec2f8e65"
+        },
+        {
+          "path": "skills/twilio-regulatory-compliance-bundles/SKILL.md",
+          "sha256": "c5877b728fb7353611ad7b78d33211ee7084a178a5ac58668f952e6e70f19251"
+        },
+        {
+          "path": "skills/twilio-regulatory-compliance-bundles/agents/openai.yaml",
+          "sha256": "07c112dab7b13cfcd43b4439827008ae7557f9b73b62740fca3949b4b2527ba5"
+        },
+        {
+          "path": "skills/twilio-reliability-patterns/SKILL.md",
+          "sha256": "0ca7d88af0b2b04d369c770ec6f39125b488ec0083cad56ed975d7356be635d6"
+        },
+        {
+          "path": "skills/twilio-reliability-patterns/agents/openai.yaml",
+          "sha256": "efab1a4e64a59d276c01375aeb4787eaba25f273a7225bd8ad628fa2485e9284"
+        },
+        {
+          "path": "skills/twilio-security-api-auth/SKILL.md",
+          "sha256": "aed227459cddfd9e58a354dec6db3bb9c85590ed9576e9de4ad992998078b43d"
+        },
+        {
+          "path": "skills/twilio-security-api-auth/agents/openai.yaml",
+          "sha256": "eb1f8d4c72d65d1912d0fcf336689bfd8a64295b5223d84a317e41c0eb8ee9de"
+        },
+        {
+          "path": "skills/twilio-security-compliance-hipaa/SKILL.md",
+          "sha256": "7e5ec753e5e7ce8ff43e069f2514c7136385b88d23aabb05ca86db250187802f"
+        },
+        {
+          "path": "skills/twilio-security-compliance-hipaa/agents/openai.yaml",
+          "sha256": "bdac721b5eb66a5ce39ef569f23b878a1263052f480a0c4a3295148253530a0c"
+        },
+        {
+          "path": "skills/twilio-security-hardening/SKILL.md",
+          "sha256": "987053d26a580f16ad924dfee113c7d12f4ce8a2833f66420afbf6a79c3e147f"
+        },
+        {
+          "path": "skills/twilio-security-hardening/agents/openai.yaml",
+          "sha256": "d8a47063cc07adcf3a9cb95c96b588dd7b4bb01a57b75002038cfdce6d1106bc"
+        },
+        {
+          "path": "skills/twilio-send-message/SKILL.md",
+          "sha256": "cb2605eb20f6c4f37a5ab3d1137d2cf19f4ba21634d24ca4b125dfcfe15add93"
+        },
+        {
+          "path": "skills/twilio-send-message/agents/openai.yaml",
+          "sha256": "eeed0ef10acba88d11e6223cf12b7cb6df2deeb1bd72aa38a9c0d790779c1cee"
+        },
+        {
+          "path": "skills/twilio-sendgrid-account-setup/SKILL.md",
+          "sha256": "de1599908000a8fb6035e1a973ca39fd48c268a56c76bc45136e6999f7252299"
+        },
+        {
+          "path": "skills/twilio-sendgrid-account-setup/agents/openai.yaml",
+          "sha256": "e053cffdf7d882616c13f7b7d557fbbd5031338ded69f64756daf9c207b19990"
+        },
+        {
+          "path": "skills/twilio-sendgrid-deliverability-advisor/SKILL.md",
+          "sha256": "de2ef4b32f7dc8aa207533e3e52ca1ea6540c9a72d4f8f00b6e8522a4c207262"
+        },
+        {
+          "path": "skills/twilio-sendgrid-deliverability-advisor/agents/openai.yaml",
+          "sha256": "ffd2f21b69cebced87f3de77d771a77f758b693a5c987a1139404cd54bc8e6ff"
+        },
+        {
+          "path": "skills/twilio-sendgrid-email-send/SKILL.md",
+          "sha256": "009f20484c8ea8ac7d24c9c99db32dd1cedea9265941f2c48ad63d08f2e96ebc"
+        },
+        {
+          "path": "skills/twilio-sendgrid-email-send/agents/openai.yaml",
+          "sha256": "9b508f2819b55d8a7f21199f9c3ff61904db8218b7722c4051442351cd33e17c"
+        },
+        {
+          "path": "skills/twilio-sendgrid-email-settings/SKILL.md",
+          "sha256": "30d6c9e98bc3959d31adefc54043fc6f84da7983fd18904da0f39f83e08ca573"
+        },
+        {
+          "path": "skills/twilio-sendgrid-email-settings/agents/openai.yaml",
+          "sha256": "caff33069f6c8e729f7cf0c48d0a92366096b58bb8edfed8f793508fe1e809c0"
+        },
+        {
+          "path": "skills/twilio-sendgrid-engagement-quality/SKILL.md",
+          "sha256": "4da10ac83d5ef41fba85404f1fcdef4ea5163e3ab18594a3db9a6c1d708b8d1c"
+        },
+        {
+          "path": "skills/twilio-sendgrid-engagement-quality/agents/openai.yaml",
+          "sha256": "5f11ee1607b5800cb865b467128dd55ff9679c702db12366ad98820697f0ed76"
+        },
+        {
+          "path": "skills/twilio-sendgrid-inbound-parse/SKILL.md",
+          "sha256": "754b2e3e0997595e8bde803cd6785c8099fa99976c26fbd6b6b25306467446a3"
+        },
+        {
+          "path": "skills/twilio-sendgrid-inbound-parse/agents/openai.yaml",
+          "sha256": "d851ec4112f597482e0a01b04ad0a15322ea5d2386736c229a2423476714228a"
+        },
+        {
+          "path": "skills/twilio-sendgrid-suppressions/SKILL.md",
+          "sha256": "2d28ac5258311b07d149b050d16e42e7ca192826d3015219e73ac9595c80a9b5"
+        },
+        {
+          "path": "skills/twilio-sendgrid-suppressions/agents/openai.yaml",
+          "sha256": "90e615b235425e37c5da2e7918469b1518b03137e4bca5e3e1146895cbd44454"
+        },
+        {
+          "path": "skills/twilio-sendgrid-webhooks/SKILL.md",
+          "sha256": "24f3cad21170581d228f7dd800e7cc98bd950e02429d53bf6562efc984e084a0"
+        },
+        {
+          "path": "skills/twilio-sendgrid-webhooks/agents/openai.yaml",
+          "sha256": "0c0c61a69375a95258d571febb41763d341178e79edb589b373e559fc79557c1"
+        },
+        {
+          "path": "skills/twilio-sms-isv-setup/SKILL.md",
+          "sha256": "053b358c2f28b558534a2671b3bc3f427ccddb452294b64a1281e8da3e1bcf6d"
+        },
+        {
+          "path": "skills/twilio-sms-isv-setup/agents/openai.yaml",
+          "sha256": "1e35500d4ab6dcd6062e9329d5ad5d419436a10b2f7a03115596766476c2d4de"
+        },
+        {
+          "path": "skills/twilio-sms-send-message/SKILL.md",
+          "sha256": "115fd1a596ac8bc1ab756785a76c752960487f09eab0d3b08556262e3a32d85f"
+        },
+        {
+          "path": "skills/twilio-sms-send-message/agents/openai.yaml",
+          "sha256": "61e83616e71a3f32684133b272c855c226b606e77f6f8c1522cfe101e59e2f32"
+        },
+        {
+          "path": "skills/twilio-taskrouter-routing/SKILL.md",
+          "sha256": "290218792a1ad0f5967650fd9e3f0e11275ab55bfcb2f0757282b887a9962aac"
+        },
+        {
+          "path": "skills/twilio-taskrouter-routing/agents/openai.yaml",
+          "sha256": "d1b0986d7c51be366ce996a3672c8acfc5217018ef9a72b82430059015630a13"
+        },
+        {
+          "path": "skills/twilio-verify-send-otp/SKILL.md",
+          "sha256": "bd0606a43e40ef9c9bc4bd7f9f1facb2c6d575bbc14fd8f5192e8419b12b8b74"
+        },
+        {
+          "path": "skills/twilio-verify-send-otp/agents/openai.yaml",
+          "sha256": "c6afdf70cab5acc9f2a26b7f0f360cea1e3bf45556892a85bc385d8020684896"
+        },
+        {
+          "path": "skills/twilio-voice-conversation-relay/SKILL.md",
+          "sha256": "f0d6cd430779ff49bc2298a20b9565d60ea5c220d4c90d7618a49bda011caef2"
+        },
+        {
+          "path": "skills/twilio-voice-conversation-relay/agents/openai.yaml",
+          "sha256": "203d00921bdd70381611c1a61fb5d41e9fad72c28eba65b57194288debd2c161"
+        },
+        {
+          "path": "skills/twilio-voice-outbound-calls/SKILL.md",
+          "sha256": "389ee1901e5d32bbca997d65dd4abb984997fa296af225d863711ed71615dd00"
+        },
+        {
+          "path": "skills/twilio-voice-outbound-calls/agents/openai.yaml",
+          "sha256": "f601c2437363f0b8e4f859f51256f30a46f54afde051c8fa2ce8cfb88f64b089"
+        },
+        {
+          "path": "skills/twilio-voice-twiml/SKILL.md",
+          "sha256": "60d5495a42a9132ac29138362208b2c87027eec79a4d2b4dc521b32ff4dcdec8"
+        },
+        {
+          "path": "skills/twilio-voice-twiml/agents/openai.yaml",
+          "sha256": "35f04315993e2a09676b5e0b0fc1bd9b5a447d507140e04e8d69bf74439bdf14"
+        },
+        {
+          "path": "skills/twilio-webhook-architecture/SKILL.md",
+          "sha256": "82147ea632fe53d3fb674d374dd88ed117b0c978db96341bbdba70013d2b4999"
+        },
+        {
+          "path": "skills/twilio-webhook-architecture/agents/openai.yaml",
+          "sha256": "b02c2af1451e31074247fc19d07b9912d31de3a130afeb217abf6b737945514d"
+        },
+        {
+          "path": "skills/twilio-whatsapp-manage-senders/SKILL.md",
+          "sha256": "0aacd6ecc0d89b1f7287e458b79d5e10208ba025adafca7f1c96f65dcef76cf8"
+        },
+        {
+          "path": "skills/twilio-whatsapp-manage-senders/agents/openai.yaml",
+          "sha256": "ce28e037b90a65b32b1d00be1e557bd97cd75eac83d44017e58f594b44bf5c58"
+        },
+        {
+          "path": "skills/twilio-whatsapp-send-message/SKILL.md",
+          "sha256": "04ac30cd716b5300fe3ac7adca05aa88a35204175a70825b41d6be404e132a13"
+        },
+        {
+          "path": "skills/twilio-whatsapp-send-message/agents/openai.yaml",
+          "sha256": "4d89a30f797446722208c394e5ca6151cc872770c26ade44db2a459b1737ef31"
+        }
+      ],
+      "archive": "sources.zip"
+    }
+  ],
+  "storage": "zip-original-paths-v1"
+}

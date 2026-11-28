@@ -1,0 +1,17 @@
+{
+  "codex_api_mode": true,
+  "edition": "api-skill-adaptation",
+  "source_kind": "local",
+  "source_plugin": "ai-video-merger",
+  "source_version": null,
+  "required_at_plugin_start": [],
+  "optional_commands_on_use": [
+    "ffmpeg",
+    "ffprobe"
+  ],
+  "service_or_platform_requirements": "先用 ffprobe 核对素材编码、尺寸、帧率和音轨。编码兼容时可选择 concat demuxer，否则统一编码后拼接；使用参数列表和独立清单文件，不把文件名拼进 shell 命令。FFmpeg.wasm 是可选浏览器实现，需要浏览器和资源下载，不能承诺打开离线 HTML 就能运行。没有视频后端时生成可执行代码与明确依赖，不能声称已经交付视频。",
+  "managed_apps_enabled": false,
+  "upstream_mcp_autostart": false,
+  "upstream_hooks_enabled": false,
+  "validation_scope": "Package structure, immutable source hashes, real Codex install and skills discovery. Service operations require their own runtime and credentials."
+}

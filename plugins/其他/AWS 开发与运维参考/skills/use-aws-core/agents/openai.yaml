@@ -1,0 +1,4 @@
+interface:
+  display_name: "AWS 开发与运维参考"
+  short_description: "按具体 AWS 服务读取原有开发资料，编写项目代码并检查 CLI 身份、区域与执行结果。"
+  default_prompt: "使用 $extra-aws-core:use-aws-core 按我的实际要求完成任务，核对结果与限制。"

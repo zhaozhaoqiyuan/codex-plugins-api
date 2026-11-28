@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mixpanel 数据接口指南"
+  short_description: "依据已有 Mixpanel 资料编写查询与分析流程，核对项目、时间范围和服务授权。"
+  default_prompt: "使用 $extra-mixpanel-headless:use-mixpanel-headless 按我的实际要求完成任务，核对结果与限制。"

@@ -1,0 +1,35 @@
+{
+  "sources": [
+    {
+      "source": "pptx-generator",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "6eeb36239fdef35ab133ca462e1ec4674cb96dd9c5cd63da39c29151899bda10"
+        },
+        {
+          "path": "references/design-system.md",
+          "sha256": "7af4a64b98ea08f5ba66f56285f14fb826dddfa9fed01b6b2e88c856514a33dd"
+        },
+        {
+          "path": "references/editing.md",
+          "sha256": "48de7b2bc41335443bb473b19ad1181c085306af71f81870b237b6fc69641893"
+        },
+        {
+          "path": "references/pitfalls.md",
+          "sha256": "247a8eb1860524fdd0d8a3365a791490c162d4a58677eb3f329d4dd682ce0257"
+        },
+        {
+          "path": "references/pptxgenjs.md",
+          "sha256": "4b66df00dd581c2eeadb140fd9bbad71daea6fb48b424f97b993f8521e41d470"
+        },
+        {
+          "path": "references/slide-types.md",
+          "sha256": "fa2c0da76d420463990317dc5932e607cea5e126389ca391e3e5718629b0cb38"
+        }
+      ],
+      "archive": "sources.zip"
+    }
+  ],
+  "storage": "zip-original-paths-v1"
+}

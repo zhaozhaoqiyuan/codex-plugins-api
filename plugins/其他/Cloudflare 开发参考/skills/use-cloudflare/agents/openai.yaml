@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cloudflare 开发参考"
+  short_description: "参考 Workers 与 Agents 等已有资料编写和检查代码，按需使用 Wrangler 与服务配置。"
+  default_prompt: "使用 $extra-cloudflare:use-cloudflare 按我的实际要求完成任务，核对结果与限制。"

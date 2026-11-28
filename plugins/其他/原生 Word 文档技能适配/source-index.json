@@ -1,0 +1,12 @@
+{
+  "source": "native-documents",
+  "topics": [
+    {
+      "topic": "documents",
+      "path": "native-documents/skills/documents/SKILL.md",
+      "summary": "Create, edit, redline, and comment on `.docx`, Word, and Google Docs-targeted document artifacts inside the container, with a strict render-and-verify workflow. Use `render_docx.py"
+    }
+  ],
+  "archive": "source-archive/sources.zip",
+  "reader": "scripts/read-source.ps1"
+}

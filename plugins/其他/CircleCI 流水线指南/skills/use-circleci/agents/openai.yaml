@@ -1,0 +1,4 @@
+interface:
+  display_name: "CircleCI 流水线指南"
+  short_description: "依据已有 CircleCI 资料配置与排查持续集成，区分本地配置检查与云端任务结果。"
+  default_prompt: "使用 $extra-circleci:use-circleci 按我的实际要求完成任务，核对结果与限制。"

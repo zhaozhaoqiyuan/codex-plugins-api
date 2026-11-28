@@ -1,0 +1,15 @@
+{
+  "name": "extra-plugin-eval",
+  "version": "1.0.0",
+  "description": "结合已有插件评估资料设计真实用例，验证工具调用和产物，记录覆盖范围与失败原因。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "插件评估与行为检查",
+    "shortDescription": "结合已有插件评估资料设计真实用例，验证工具调用和产物，记录覆盖范围与失败原因。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

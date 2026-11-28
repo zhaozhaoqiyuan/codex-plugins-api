@@ -1,0 +1,39 @@
+{
+  "sources": [
+    {
+      "source": "native-pdf",
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "7d1f3c2c9b3d64a9201ae4f617f7324e0e1e8f8c9ea92ced3e9e0d3ec7c2ea86"
+        },
+        {
+          "path": ".codex-plugin/plugin.json",
+          "sha256": "d29dbad0660e5def13c70699b56c94d55e002cc9a83823fb9774d4c76eea06a3"
+        },
+        {
+          "path": "assets/icon.png",
+          "sha256": "ec784d80676cac375282bd9f3331ac6de6e41746b354b9488a038f6d87335396"
+        },
+        {
+          "path": "assets/logo.png",
+          "sha256": "b3f68a264388933205340ab07db00349d54f1e8eca4feb0c0747ed5b9425ddad"
+        },
+        {
+          "path": "skills/pdf/SKILL.md",
+          "sha256": "96663ed757e9572fb408fec9c0a88281ae131a0c991d4e5543d7fa6a2d9f578b"
+        },
+        {
+          "path": "skills/pdf/agents/openai.yaml",
+          "sha256": "5819dd168e544e3293d1501174130c56e139eb37c7d176884d8c6de4b9354f56"
+        },
+        {
+          "path": "skills/pdf/assets/file-document.png",
+          "sha256": "bbb3c29874cb3bc706eef9ba4436c7ef8ef33462a173c4c3d4deeec774e4da79"
+        }
+      ],
+      "archive": "sources.zip"
+    }
+  ],
+  "storage": "zip-original-paths-v1"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "extra-mattpocock-remainder",
+  "version": "1.0.0",
+  "description": "补齐已下载但尚未归档的 Matt 工程与沟通技能，按实际任务选择方法和验证步骤。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Matt 工程技能补充",
+    "shortDescription": "补齐已下载但尚未归档的 Matt 工程与沟通技能，按实际任务选择方法和验证步骤。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

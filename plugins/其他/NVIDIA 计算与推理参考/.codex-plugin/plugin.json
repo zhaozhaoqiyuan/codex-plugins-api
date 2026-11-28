@@ -1,0 +1,15 @@
+{
+  "name": "extra-nvidia",
+  "version": "1.0.0",
+  "description": "依据已有 NVIDIA 技术资料编写推理和计算流程，检查硬件、驱动及外部服务要求。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "NVIDIA 计算与推理参考",
+    "shortDescription": "依据已有 NVIDIA 技术资料编写推理和计算流程，检查硬件、驱动及外部服务要求。",
+    "category": "Productivity"
+  },
+  "license": "MIT AND Apache-2.0 AND CC-BY-4.0"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "extra-build-web-apps",
+  "version": "1.0.0",
+  "description": "使用已下载的 Web 与 React 开发资料实现界面和数据流程，按项目检查构建与运行。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Web 应用开发技能",
+    "shortDescription": "使用已下载的 Web 与 React 开发资料实现界面和数据流程，按项目检查构建与运行。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

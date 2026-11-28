@@ -1,0 +1,27 @@
+{
+  "source": "temporal",
+  "topics": [
+    {
+      "topic": "temporal-cloud-setup",
+      "path": "temporal/skills/temporal-cloud-setup/SKILL.md",
+      "summary": "Set up Temporal Cloud and run a sample Workflow on it for the user, doing the work end to end. Use when the user wants to set up Temporal Cloud, get started on Temporal Cloud, inst"
+    },
+    {
+      "topic": "temporal-developer",
+      "path": "temporal/skills/temporal-developer/SKILL.md",
+      "summary": "Develop, debug, and manage Temporal applications across Python, TypeScript, Go, Java, .NET, Ruby, and Rust. Use when the user is building workflows, activities, or workers with a T"
+    },
+    {
+      "topic": "temporal-ops",
+      "path": "temporal/skills/temporal-ops/SKILL.md",
+      "summary": "Administer and diagnose running Temporal Cloud or self-hosted Temporal Server environments via CLI (temporal, tcld) — not SDK code. Operations: namespace CRUD, Cloud capacity/APS, "
+    },
+    {
+      "topic": "temporal-serverless",
+      "path": "temporal/skills/temporal-serverless/SKILL.md",
+      "summary": "Deploy and operate Temporal Workers on serverless compute (AWS Lambda) driven by the Worker Controller Instance (WCI). Use when the user mentions: \"serverless worker\", \"Temporal se"
+    }
+  ],
+  "archive": "source-archive/sources.zip",
+  "reader": "scripts/read-source.ps1"
+}

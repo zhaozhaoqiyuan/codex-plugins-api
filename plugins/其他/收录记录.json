@@ -1,0 +1,728 @@
+{
+  "date": "2026-11-28",
+  "packages": [
+    {
+      "name": "extra-ai-video-merger",
+      "title": "视频拼接与合成",
+      "source": "ai-video-merger",
+      "kind": "local",
+      "files": 1,
+      "topics": 1,
+      "requirements": "先用 ffprobe 核对素材编码、尺寸、帧率和音轨。编码兼容时可选择 concat demuxer，否则统一编码后拼接；使用参数列表和独立清单文件，不把文件名拼进 shell 命令。FFmpeg.wasm 是可选浏览器实现，需要浏览器和资源下载，不能承诺打开离线 HTML 就能运行。没有视频后端时生成可执行代码与明确依赖，不能声称已经交付视频。"
+    },
+    {
+      "name": "extra-career-future-mirror",
+      "title": "职业规划与未来路径",
+      "source": "career-future-mirror",
+      "kind": "local",
+      "files": 2,
+      "topics": 1,
+      "requirements": "基于用户实际经历、时间、地点和约束比较职业路径，分别说明假设、成本、可验证步骤和调整条件。用户需要时生成本地 HTML 报告和未来来信；未来情境是推演，不是确定预测。不沿用原稿的强制语言或固定三条路径，按用户需要选择。"
+    },
+    {
+      "name": "extra-douyin-download",
+      "title": "抖音公开资料与下载",
+      "source": "douyin-download",
+      "kind": "local",
+      "files": 4,
+      "topics": 1,
+      "requirements": "原有 douyin.js 实际随包归档。执行前阅读脚本并检查 node、ffmpeg；显式指定本地输出目录，不使用原稿 /root 或 /tmp 默认路径。获取信息、下载及转写分别报告结果；SILI_FLOW_API_KEY 仅用于用户选择的转写，MINIMAX_API_KEY 仅用于可选分段。不得读取或复用 Codex 模型密钥。公开服务可能改变接口或限制访问；只处理用户有权访问和保存的素材。"
+    },
+    {
+      "name": "extra-landing-page-generator",
+      "title": "落地页设计与实现",
+      "source": "landing-page-generator",
+      "kind": "local",
+      "files": 1,
+      "topics": 1,
+      "requirements": "依据产品、受众、目标动作和现有品牌编写 HTML/CSS/JS 或用户项目框架代码，包含响应布局与可访问表单。缺少图像/视频服务时使用用户素材、CSS 或明确占位，不假装已生成媒体。不自动部署或创建收费资源；用户要求部署时使用实际可用平台和既有授权。"
+    },
+    {
+      "name": "extra-liuyao-bagua",
+      "title": "六爻与传统文化娱乐",
+      "source": "liuyao-bagua",
+      "kind": "local",
+      "files": 2,
+      "topics": 1,
+      "requirements": "原 scripts/liuyao.py 已保留，可在阅读后作为简化示例执行。它不含完整节气历法和专业排盘校准，输出不能作为准确历法或确定未来事实。根据用户要求讨论传统文化和娱乐解读，不用命理替代医疗、财务或其他现实决策。只使用用户愿意提供的出生信息。"
+    },
+    {
+      "name": "extra-minimax-docx",
+      "title": "OpenXML 文档开发与模板",
+      "source": "minimax-docx",
+      "kind": "local",
+      "files": 75,
+      "topics": 1,
+      "requirements": "先按任务选择原稿中的 .NET/OpenXML、模板或 PDF 转换路线，读取相应 Samples 和 csproj。检查 .NET SDK 与所需 NuGet 依赖后，在工作区副本编写/执行；不自动运行原环境 setup 脚本。可使用实际存在的本地 Word 工具或标准 python-docx 作为替代，说明差异。保存新文件并检查段落、表格、样式和渲染；不能把成功生成当作视觉检查完成。"
+    },
+    {
+      "name": "extra-minimax-pdf",
+      "title": "PDF 设计与表单参考",
+      "source": "minimax-pdf",
+      "kind": "local",
+      "files": 12,
+      "topics": 1,
+      "requirements": "根据任务选择 PDF 生成、AcroForm 填写或排版调整，读取相关参考和脚本。使用实际可用的 ReportLab、pypdf、PyMuPDF 或已安装 PDF 工具；先确认依赖，再执行代码。提取文字不等于保留排版；填写表单不应意外丢失字段。渲染并核查代表页，未渲染时明确说明。"
+    },
+    {
+      "name": "extra-pptx-generator",
+      "title": "PPTX 代码生成与编辑",
+      "source": "pptx-generator",
+      "kind": "local",
+      "files": 6,
+      "topics": 1,
+      "requirements": "创建新 PPTX 时可采用 PptxGenJS，修改模板时先检查 ZIP/XML 结构及关系。只在项目需要时准备对应 Node 包，不从原环境绝对目录加载。保留用户模板与可编辑文本，核对内容、页数和代表页渲染；无法渲染时说明尚未视觉验收。不调用原生账号的 Spaces 或 Google Slides 连接器。"
+    },
+    {
+      "name": "extra-skill-creator",
+      "title": "技能编写与质量检查",
+      "source": "skill-creator",
+      "kind": "local",
+      "files": 6,
+      "topics": 1,
+      "requirements": "创建 Codex 技能时使用 name/description 前置元数据、必要的资源和 agents/openai.yaml。让说明保留用户意图，只添加影响具体决策的内容。原稿中的平台初始化、强制测试流程与打包格式作为参考，不替代 Codex 格式。运行实际可用的语法/格式检查并验证代表性行为，不凭文件齐全宣称行为正确。"
+    },
+    {
+      "name": "extra-video-understanding",
+      "title": "视频字幕与资料分析",
+      "source": "video-understanding",
+      "kind": "local",
+      "files": 3,
+      "topics": 1,
+      "requirements": "先区分实际获得的字幕、章节、视频帧和仅有标题/简介的资料。只有标题或链接时不能声称已观看视频。使用用户提供的字幕或合法可访问的数据生成摘要、时间线和待核查点。需要转写或多模态理解时核对当前 API 模型与工具能力，缺少后端就明确说明，不能把原稿的 web_fetch 等名称当作必定存在的工具。"
+    },
+    {
+      "name": "extra-superdesign",
+      "title": "Superdesign 设计技能",
+      "source": "superdesign",
+      "kind": "cached",
+      "files": 19,
+      "topics": 1,
+      "requirements": "实际生成与画布操作需要 Superdesign CLI 及用户自己的服务授权；无后端时可完成设计规格和项目代码。"
+    },
+    {
+      "name": "extra-eczid-api-trust",
+      "title": "API 信任证据检查",
+      "source": "eczid-api-trust",
+      "kind": "cached",
+      "files": 9,
+      "topics": 1,
+      "requirements": "本地 review.mjs 仅读取文件名和路径；不包含 ECZ-ID 远端验证服务。"
+    },
+    {
+      "name": "extra-1password",
+      "title": "1Password 接入与环境指南",
+      "source": "1password",
+      "kind": "cached",
+      "files": 12,
+      "topics": 1,
+      "requirements": "实际账户操作需要安装并启用本地 1Password MCP，客户端连接需由 1Password 授权；Windows 不支持原稿中的本地 .env 挂载。包不自动注册该服务。"
+    },
+    {
+      "name": "extra-aws-core",
+      "title": "AWS 开发与运维参考",
+      "source": "aws-core",
+      "kind": "cached",
+      "files": 642,
+      "topics": 27,
+      "requirements": "云端操作需要 AWS CLI/SDK 和用户自己的 AWS 权限；不自动启动上游 uvx MCP 或 Claude hooks。"
+    },
+    {
+      "name": "extra-boltz-api-cli",
+      "title": "Boltz 科研接口指南",
+      "source": "boltz-api-cli",
+      "kind": "cached",
+      "files": 43,
+      "topics": 8,
+      "requirements": "实际远程计算需要 Boltz 客户端及服务凭证，可能产生计算费用；未请求提交任务时仅准备代码。"
+    },
+    {
+      "name": "extra-build-ios-apps",
+      "title": "iOS 应用开发参考",
+      "source": "build-ios-apps",
+      "kind": "cached",
+      "files": 76,
+      "topics": 9,
+      "requirements": "iOS 编译、签名和模拟器需要 macOS/Xcode；Windows 可以阅读与编写代码，不声称完成 iOS 构建。"
+    },
+    {
+      "name": "extra-build-macos-apps",
+      "title": "macOS 应用开发参考",
+      "source": "build-macos-apps",
+      "kind": "cached",
+      "files": 42,
+      "topics": 11,
+      "requirements": "实际 macOS 构建、调试与公证需要 macOS/Xcode 及对应签名条件。"
+    },
+    {
+      "name": "extra-build-web-apps",
+      "title": "Web 应用开发技能",
+      "source": "build-web-apps",
+      "kind": "cached",
+      "files": 138,
+      "topics": 6,
+      "requirements": "按用户项目锁文件准备依赖；支付和后端服务使用用户自己的服务配置。"
+    },
+    {
+      "name": "extra-build-web-data-visualization",
+      "title": "Web 数据可视化参考",
+      "source": "build-web-data-visualization",
+      "kind": "cached",
+      "files": 164,
+      "topics": 18,
+      "requirements": "交互页面运行需要其项目依赖；数据和可视化结果需要实际验证。"
+    },
+    {
+      "name": "extra-circleci",
+      "title": "CircleCI 流水线指南",
+      "source": "circleci",
+      "kind": "cached",
+      "files": 19,
+      "topics": 4,
+      "requirements": "云端流水线读取或触发需要 CircleCI 服务权限，不依赖 ChatGPT 账号连接器。"
+    },
+    {
+      "name": "extra-cloudflare",
+      "title": "Cloudflare 开发参考",
+      "source": "cloudflare",
+      "kind": "cached",
+      "files": 366,
+      "topics": 9,
+      "requirements": "部署和云资源操作需要 Wrangler/Cloudflare 认证；上游远端 MCP 不自动注册。"
+    },
+    {
+      "name": "extra-coderabbit",
+      "title": "CodeRabbit 审查接入指南",
+      "source": "coderabbit",
+      "kind": "cached",
+      "files": 7,
+      "topics": 1,
+      "requirements": "实际外部审查需要 CodeRabbit CLI 或服务授权；未连接时可做本地代码审查但不能冒称外部结果。"
+    },
+    {
+      "name": "extra-crowdstrike-falcon-foundry",
+      "title": "Falcon Foundry 开发参考",
+      "source": "crowdstrike-falcon-foundry",
+      "kind": "cached",
+      "files": 152,
+      "topics": 14,
+      "requirements": "实际平台操作需要 CrowdStrike Falcon Foundry 账号/SDK 和相应权限。"
+    },
+    {
+      "name": "extra-crowdstrike-falcon-fusion",
+      "title": "Falcon Fusion 工作流参考",
+      "source": "crowdstrike-falcon-fusion",
+      "kind": "cached",
+      "files": 180,
+      "topics": 7,
+      "requirements": "实际部署、触发和查询需要 CrowdStrike Falcon Fusion 服务权限。"
+    },
+    {
+      "name": "extra-expo",
+      "title": "Expo 应用开发技能",
+      "source": "expo",
+      "kind": "cached",
+      "files": 67,
+      "topics": 13,
+      "requirements": "设备测试和发布还需 Android/iOS SDK、设备或用户自己的 Expo/EAS 服务。"
+    },
+    {
+      "name": "extra-game-studio",
+      "title": "网页游戏开发技能",
+      "source": "game-studio",
+      "kind": "cached",
+      "files": 40,
+      "topics": 9,
+      "requirements": "游戏在项目实际浏览器/运行环境验证；生成媒体需要另外可用的工具或用户素材。"
+    },
+    {
+      "name": "extra-hyperframes",
+      "title": "Hyperframes 动画开发参考",
+      "source": "hyperframes",
+      "kind": "cached",
+      "files": 69,
+      "topics": 5,
+      "requirements": "渲染或 CLI 操作需相应 npm 包和浏览器，不能把代码草稿当作已导出视频。"
+    },
+    {
+      "name": "extra-mixpanel-headless",
+      "title": "Mixpanel 数据接口指南",
+      "source": "mixpanel-headless",
+      "kind": "cached",
+      "files": 20,
+      "topics": 4,
+      "requirements": "真实项目查询需要用户的 Mixpanel 凭证，未配置时只准备请求与分析代码。"
+    },
+    {
+      "name": "extra-ngs-analysis",
+      "title": "测序分析工作流参考",
+      "source": "ngs-analysis",
+      "kind": "cached",
+      "files": 81,
+      "topics": 18,
+      "requirements": "执行需要对应生物信息工具、数据和计算环境；不自动下载数据或提交计算任务。"
+    },
+    {
+      "name": "extra-nvidia",
+      "title": "NVIDIA 计算与推理参考",
+      "source": "nvidia",
+      "kind": "cached",
+      "files": 511,
+      "topics": 12,
+      "requirements": "GPU 计算需要对应硬件/CUDA；NIM 等远程接口需要用户自己的服务凭证。"
+    },
+    {
+      "name": "extra-plugin-eval",
+      "title": "插件评估与行为检查",
+      "source": "plugin-eval",
+      "kind": "cached",
+      "files": 72,
+      "topics": 9,
+      "requirements": "不假设原环境的内部评测平台存在；可用本地脚本和实际 Codex 发现/工具调用核查。"
+    },
+    {
+      "name": "extra-qodo",
+      "title": "Qodo 测试与审查指南",
+      "source": "qodo",
+      "kind": "cached",
+      "files": 35,
+      "topics": 5,
+      "requirements": "使用 Qodo 在线能力需用户自己的服务授权；没有该后端时不冒称完成 Qodo 审查。"
+    },
+    {
+      "name": "extra-remotion",
+      "title": "Remotion 视频开发参考",
+      "source": "remotion",
+      "kind": "cached",
+      "files": 260,
+      "topics": 12,
+      "requirements": "导出需项目 Remotion 依赖、浏览器和用户素材；插件不自带视频生成服务。"
+    },
+    {
+      "name": "extra-sentry",
+      "title": "Sentry 排错接口指南",
+      "source": "sentry",
+      "kind": "cached",
+      "files": 10,
+      "topics": 1,
+      "requirements": "读取组织、项目与事件需要用户自己的 Sentry 权限；没有凭证时可分析用户导出的资料。"
+    },
+    {
+      "name": "extra-superpowers",
+      "title": "Superpowers 开发流程技能",
+      "source": "superpowers",
+      "kind": "cached",
+      "files": 73,
+      "topics": 14,
+      "requirements": "不导入原平台 hooks，不强制创建分支、派生代理或重新索取已给出的授权。"
+    },
+    {
+      "name": "extra-temporal",
+      "title": "Temporal 工作流开发参考",
+      "source": "temporal",
+      "kind": "cached",
+      "files": 161,
+      "topics": 4,
+      "requirements": "真实运行需要 Temporal 服务与项目 SDK；云端操作需用户自己的授权。"
+    },
+    {
+      "name": "extra-test-android-apps",
+      "title": "Android 应用测试参考",
+      "source": "test-android-apps",
+      "kind": "cached",
+      "files": 14,
+      "topics": 2,
+      "requirements": "实际设备测试需要 Android SDK 和设备/模拟器，不能仅凭测试脚本宣称通过。"
+    },
+    {
+      "name": "extra-twilio-developer-kit",
+      "title": "Twilio 通信开发参考",
+      "source": "twilio-developer-kit",
+      "kind": "cached",
+      "files": 115,
+      "topics": 55,
+      "requirements": "真实短信、电话和外部通信需要 Twilio 凭证且可能收费，只在用户明确授权该操作时发送。"
+    },
+    {
+      "name": "extra-zotero",
+      "title": "Zotero 文献管理技能",
+      "source": "zotero",
+      "kind": "cached",
+      "files": 7,
+      "topics": 1,
+      "requirements": "操作本机资料库需要 Zotero Desktop 和用户启用的本地 API；不自动重启或改配置。"
+    },
+    {
+      "name": "extra-vercel",
+      "title": "Vercel 开发与部署参考",
+      "source": "vercel",
+      "kind": "cached",
+      "files": 259,
+      "topics": 54,
+      "requirements": "部署需 Vercel CLI 和用户自己的授权；原生 .app 连接器不注册。"
+    },
+    {
+      "name": "extra-supabase",
+      "title": "Supabase 数据库开发参考",
+      "source": "supabase",
+      "kind": "cached",
+      "files": 48,
+      "topics": 2,
+      "requirements": "项目数据库和部署需要 Supabase CLI/SDK 及用户自己的凭证；原生 .app 连接器不注册。"
+    },
+    {
+      "name": "extra-posthog",
+      "title": "PostHog 产品分析参考",
+      "source": "posthog",
+      "kind": "cached",
+      "files": 12,
+      "topics": 1,
+      "requirements": "真实项目查询需要用户自己的 PostHog 服务凭证；原生 .app 连接器不注册。"
+    },
+    {
+      "name": "extra-native-documents",
+      "title": "原生 Word 文档技能适配",
+      "source": "documents",
+      "kind": "native",
+      "files": 83,
+      "topics": 1,
+      "requirements": "处理本地 DOCX 时使用实际可用的文档工具、python-docx 或 OOXML；可用时使用 Codex workspace dependency loader。Google Docs 导入和原平台私有工具不作为必需步骤。参考原稿排版和渲染要求，无法渲染时说明。"
+    },
+    {
+      "name": "extra-native-pdf",
+      "title": "原生 PDF 文件技能适配",
+      "source": "pdf",
+      "kind": "native",
+      "files": 7,
+      "topics": 1,
+      "requirements": "本地 PDF 处理可使用 pypdf、ReportLab、PyMuPDF 或 Poppler；先核对实际安装情况。没有原平台运行目录时使用用户项目环境，不引用容器绝对路径。"
+    },
+    {
+      "name": "extra-native-presentations",
+      "title": "原生 PPT 文件技能适配",
+      "source": "presentations",
+      "kind": "native",
+      "files": 65,
+      "topics": 1,
+      "requirements": "按用户要求交付本地 PPTX 或 HTML；使用实际可用的演示 MCP、python-pptx 或 PptxGenJS。原稿默认 Spaces/Google Slides 的路线不适用于本适配版，不要求账号连接器。"
+    },
+    {
+      "name": "extra-native-spreadsheets",
+      "title": "原生表格文件技能适配",
+      "source": "spreadsheets",
+      "kind": "native",
+      "files": 36,
+      "topics": 2,
+      "requirements": "可用时使用 Codex workspace dependencies；否则选择已安装的表格 MCP、openpyxl 或项目工具。Google Sheets 导入和原生 artifact_session 不作为必需步骤；明确写入公式和实际重算结果的区别。"
+    },
+    {
+      "name": "extra-mattpocock-remainder",
+      "title": "Matt 工程技能补充",
+      "source": "mattpocock-remainder",
+      "kind": "cached",
+      "files": 164,
+      "topics": 34,
+      "requirements": "已在编程开发上传的五个源技能目录不重复归档。本包保留其余工程、沟通及原包试验资料；试验资料不作为已稳定发布功能。只选择用户当前任务相关方法，不执行原平台初始化、自动分支或委派代理。"
+    }
+  ],
+  "not_included": [
+    {
+      "name": "audio-voice-master",
+      "kind": "local",
+      "reason": "核心功能依赖原平台媒体生成后端，本次没有可独立验证的 API 替代实现。"
+    },
+    {
+      "name": "gif-sticker-generator",
+      "kind": "local",
+      "reason": "核心功能依赖原平台媒体生成后端，本次没有可独立验证的 API 替代实现。"
+    },
+    {
+      "name": "photo-id-generator",
+      "kind": "local",
+      "reason": "核心功能依赖原平台媒体生成后端，本次没有可独立验证的 API 替代实现。"
+    },
+    {
+      "name": "story-video-generator",
+      "kind": "local",
+      "reason": "核心功能依赖原平台媒体生成后端，本次没有可独立验证的 API 替代实现。"
+    },
+    {
+      "name": "atlassian-rovo",
+      "kind": "openai-api-curated",
+      "version": "1.0.6",
+      "reason": "原包通过原生 .app/账号连接器提供能力，本次不作为 API 独立插件上传。"
+    },
+    {
+      "name": "canva",
+      "kind": "openai-api-curated",
+      "version": "14.0.0",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "chatcut",
+      "kind": "openai-api-curated",
+      "version": "1.0.4",
+      "reason": "原包通过原生 .app/账号连接器提供能力，本次不作为 API 独立插件上传。"
+    },
+    {
+      "name": "clickup",
+      "kind": "openai-api-curated",
+      "version": "1.0.3",
+      "reason": "原包通过原生 .app/账号连接器提供能力，本次不作为 API 独立插件上传。"
+    },
+    {
+      "name": "codex-security",
+      "kind": "openai-api-curated",
+      "version": "0.1.33",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "consensus",
+      "kind": "openai-api-curated",
+      "version": "4.0.0",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "datadog",
+      "kind": "openai-api-curated",
+      "version": "10.0.0",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "dropbox",
+      "kind": "openai-api-curated",
+      "version": "5.0.1",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "figma",
+      "kind": "openai-api-curated",
+      "version": "2.0.20",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "github",
+      "kind": "openai-api-curated",
+      "version": "0.1.12",
+      "reason": "原包通过原生 .app/账号连接器提供能力，本次不作为 API 独立插件上传。"
+    },
+    {
+      "name": "granola",
+      "kind": "openai-api-curated",
+      "version": "1.0.0",
+      "reason": "原包通过原生 .app/账号连接器提供能力，本次不作为 API 独立插件上传。"
+    },
+    {
+      "name": "higgsfield",
+      "kind": "openai-api-curated",
+      "version": "1.2.1",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "life-science-research",
+      "kind": "openai-api-curated",
+      "version": "1.0.3",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "linear",
+      "kind": "openai-api-curated",
+      "version": "5.0.1",
+      "reason": "原包通过原生 .app/账号连接器提供能力，本次不作为 API 独立插件上传。"
+    },
+    {
+      "name": "magicpath",
+      "kind": "openai-api-curated",
+      "version": "0.1.2",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "monday-com",
+      "kind": "openai-api-curated",
+      "version": "2.0.0",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "notion",
+      "kind": "openai-api-curated",
+      "version": "0.1.7",
+      "reason": "原包通过原生 .app/账号连接器提供能力，本次不作为 API 独立插件上传。"
+    },
+    {
+      "name": "openai-ads-conversions",
+      "kind": "openai-api-curated",
+      "version": "0.1.2",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "openai-developers",
+      "kind": "openai-api-curated",
+      "version": "1.2.3",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "product-design",
+      "kind": "openai-api-curated",
+      "version": "0.1.52",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "slack",
+      "kind": "openai-api-curated",
+      "version": "0.1.7",
+      "reason": "原包通过原生 .app/账号连接器提供能力，本次不作为 API 独立插件上传。"
+    },
+    {
+      "name": "stripe",
+      "kind": "openai-api-curated",
+      "version": "7.0.0",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "browser",
+      "kind": "openai-bundled",
+      "version": "26.1120.50957",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "chrome",
+      "kind": "openai-bundled",
+      "version": "26.1120.50957",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "chrome",
+      "kind": "openai-bundled",
+      "version": "26.1120.50957",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "codex-app-tools",
+      "kind": "openai-bundled",
+      "version": "26.1120.50957",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "computer-use",
+      "kind": "openai-bundled",
+      "version": "26.1120.50957",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "latex",
+      "kind": "openai-bundled",
+      "version": "0.2.10",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "unified-computer-use",
+      "kind": "openai-bundled",
+      "version": "26.1120.50957",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "visualize",
+      "kind": "openai-bundled",
+      "version": "1.0.114",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "app-695325bae7348191b58ae9349a963d22",
+      "kind": "openai-curated-remote",
+      "version": "3.0.0",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "app-6a244fb509e481918985fee76373b0f9",
+      "kind": "openai-curated-remote",
+      "version": "1.0.0",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "app-6a2baf2fad748191812393c3e00308ef",
+      "kind": "openai-curated-remote",
+      "version": "2.0.0",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "canva",
+      "kind": "openai-curated-remote",
+      "version": "17.0.3",
+      "reason": "原包通过原生 .app/账号连接器提供能力，本次不作为 API 独立插件上传。"
+    },
+    {
+      "name": "data-analytics",
+      "kind": "openai-curated-remote",
+      "version": "1.2.0",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "figma",
+      "kind": "openai-curated-remote",
+      "version": "20.0.0",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "github",
+      "kind": "openai-curated-remote",
+      "version": "0.1.13-77c10e110b37",
+      "reason": "原包通过原生 .app/账号连接器提供能力，本次不作为 API 独立插件上传。"
+    },
+    {
+      "name": "gmail",
+      "kind": "openai-curated-remote",
+      "version": "0.1.10",
+      "reason": "原包通过原生 .app/账号连接器提供能力，本次不作为 API 独立插件上传。"
+    },
+    {
+      "name": "heygen",
+      "kind": "openai-curated-remote",
+      "version": "4.8.0",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "notion",
+      "kind": "openai-curated-remote",
+      "version": "3.0.9",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "plugin-management",
+      "kind": "openai-curated-remote",
+      "version": "0.1.0",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "public-equity-investing",
+      "kind": "openai-curated-remote",
+      "version": "0.1.31",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "sharepoint",
+      "kind": "openai-curated-remote",
+      "version": "0.1.8",
+      "reason": "原包通过原生 .app/账号连接器提供能力，本次不作为 API 独立插件上传。"
+    },
+    {
+      "name": "visualize",
+      "kind": "openai-curated-remote",
+      "version": "1.0.109",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "work-pets",
+      "kind": "openai-curated-remote",
+      "version": "0.1.6",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    },
+    {
+      "name": "template-creator",
+      "kind": "openai-primary-runtime",
+      "version": "26.1123.11515",
+      "reason": "内置/专有组件或缺少明确可分发许可，本次不复制源码。"
+    }
+  ],
+  "omitted_file_count": 8,
+  "omission_policy": "Exclude local installation metadata, credential files, caches, symlinks and executable runtime binaries; preserve source/resource bytes."
+}

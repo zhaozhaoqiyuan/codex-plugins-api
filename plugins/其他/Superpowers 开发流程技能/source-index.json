@@ -1,0 +1,77 @@
+{
+  "source": "superpowers",
+  "topics": [
+    {
+      "topic": "brainstorming",
+      "path": "superpowers/skills/brainstorming/SKILL.md",
+      "summary": "You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores user intent, requirements and design befo"
+    },
+    {
+      "topic": "dispatching-parallel-agents",
+      "path": "superpowers/skills/dispatching-parallel-agents/SKILL.md",
+      "summary": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies"
+    },
+    {
+      "topic": "executing-plans",
+      "path": "superpowers/skills/executing-plans/SKILL.md",
+      "summary": "Use when you have a written implementation plan to execute in a separate session with review checkpoints"
+    },
+    {
+      "topic": "finishing-a-development-branch",
+      "path": "superpowers/skills/finishing-a-development-branch/SKILL.md",
+      "summary": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work"
+    },
+    {
+      "topic": "receiving-code-review",
+      "path": "superpowers/skills/receiving-code-review/SKILL.md",
+      "summary": "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verificati"
+    },
+    {
+      "topic": "requesting-code-review",
+      "path": "superpowers/skills/requesting-code-review/SKILL.md",
+      "summary": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements"
+    },
+    {
+      "topic": "subagent-driven-development",
+      "path": "superpowers/skills/subagent-driven-development/SKILL.md",
+      "summary": "Use when executing implementation plans with independent tasks in the current session"
+    },
+    {
+      "topic": "systematic-debugging",
+      "path": "superpowers/skills/systematic-debugging/SKILL.md",
+      "summary": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes"
+    },
+    {
+      "topic": "test-driven-development",
+      "path": "superpowers/skills/test-driven-development/SKILL.md",
+      "summary": "Use when implementing any feature or bugfix, before writing implementation code"
+    },
+    {
+      "topic": "using-git-worktrees",
+      "path": "superpowers/skills/using-git-worktrees/SKILL.md",
+      "summary": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git w"
+    },
+    {
+      "topic": "using-superpowers",
+      "path": "superpowers/skills/using-superpowers/SKILL.md",
+      "summary": "Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions"
+    },
+    {
+      "topic": "verification-before-completion",
+      "path": "superpowers/skills/verification-before-completion/SKILL.md",
+      "summary": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any succ"
+    },
+    {
+      "topic": "writing-plans",
+      "path": "superpowers/skills/writing-plans/SKILL.md",
+      "summary": "Use when you have a spec or requirements for a multi-step task, before touching code"
+    },
+    {
+      "topic": "writing-skills",
+      "path": "superpowers/skills/writing-skills/SKILL.md",
+      "summary": "Use when creating new skills, editing existing skills, or verifying skills work before deployment"
+    }
+  ],
+  "archive": "source-archive/sources.zip",
+  "reader": "scripts/read-source.ps1"
+}

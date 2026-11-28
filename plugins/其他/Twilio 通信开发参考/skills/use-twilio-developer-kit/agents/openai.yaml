@@ -1,0 +1,4 @@
+interface:
+  display_name: "Twilio 通信开发参考"
+  short_description: "参考已有 Twilio 资料编写通信服务代码，核对 SDK、号码与用户授权的操作范围。"
+  default_prompt: "使用 $extra-twilio-developer-kit:use-twilio-developer-kit 按我的实际要求完成任务，核对结果与限制。"

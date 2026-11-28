@@ -1,0 +1,15 @@
+{
+  "name": "extra-native-pdf",
+  "version": "1.0.0",
+  "description": "收录原生 PDF 技能的本地读取与排版方法，核对依赖、表单和真实渲染结果。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "原生 PDF 文件技能适配",
+    "shortDescription": "收录原生 PDF 技能的本地读取与排版方法，核对依赖、表单和真实渲染结果。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

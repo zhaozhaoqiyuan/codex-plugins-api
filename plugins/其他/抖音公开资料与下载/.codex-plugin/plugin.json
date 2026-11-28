@@ -1,0 +1,15 @@
+{
+  "name": "extra-douyin-download",
+  "version": "1.0.0",
+  "description": "使用原有脚本处理公开抖音分享链接，核对下载权限、输出目录与可选转写依赖。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "抖音公开资料与下载",
+    "shortDescription": "使用原有脚本处理公开抖音分享链接，核对下载权限、输出目录与可选转写依赖。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,59 @@
+{
+  "sources": [
+    {
+      "source": "posthog",
+      "files": [
+        {
+          "path": ".app.json",
+          "sha256": "5d35cfa57e791f1d6b478804c5a6e817e917012a1a2de004600526ddededae59"
+        },
+        {
+          "path": ".mcp.json",
+          "sha256": "df4408ff64f1a21f1ec9b9b20734e65fdeda4aa06c7a6327844888eb2979d236"
+        },
+        {
+          "path": ".codex-plugin/plugin.json",
+          "sha256": "5f39317e742603738852d6ed2265a731e9d169574a72e903f224b84be76b8f94"
+        },
+        {
+          "path": "assets/app-icon.png",
+          "sha256": "8d826173ed9686261f5454f1c14e60faa8823b6bafded68888c2fad9deb0ee46"
+        },
+        {
+          "path": "assets/composer-icon.png",
+          "sha256": "8d826173ed9686261f5454f1c14e60faa8823b6bafded68888c2fad9deb0ee46"
+        },
+        {
+          "path": "assets/logo-dark.png",
+          "sha256": "9a9a8b10a1e479a848af0f1987e059c377ac0ad60b1d32c5799515e79e052bc8"
+        },
+        {
+          "path": "assets/logo.png",
+          "sha256": "9a9a8b10a1e479a848af0f1987e059c377ac0ad60b1d32c5799515e79e052bc8"
+        },
+        {
+          "path": "assets/screenshot-1.png",
+          "sha256": "a0dfbf79e84e5db8c4d1e3835f389d76a9c60be67d48e9bab78588ebeebc5872"
+        },
+        {
+          "path": "assets/screenshot-2.png",
+          "sha256": "4914e3e430043b58e0f7a2993843d1f4a81340a1df7f9fe717c49e41cb231bf2"
+        },
+        {
+          "path": "skills/posthog/LICENSE.txt",
+          "sha256": "2690c4c87c1ee0753f87ee09a57e333ac66a464c6422fe22add037649ffb860e"
+        },
+        {
+          "path": "skills/posthog/SKILL.md",
+          "sha256": "a0b17693e926fd8ff090e87c2483e28016546863b1e2aa54e46a345f2719b29a"
+        },
+        {
+          "path": "skills/posthog/agents/openai.yaml",
+          "sha256": "56ccc4527811f48fb186be0bd4ff36f972cc6f4472403d5dc9334dbeaffa03e8"
+        }
+      ],
+      "archive": "sources.zip"
+    }
+  ],
+  "storage": "zip-original-paths-v1"
+}

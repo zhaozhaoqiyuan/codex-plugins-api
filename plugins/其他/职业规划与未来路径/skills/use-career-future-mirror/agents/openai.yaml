@@ -1,0 +1,4 @@
+interface:
+  display_name: "职业规划与未来路径"
+  short_description: "结合用户经历比较职业路径，生成行动计划、未来来信或可查看的本地报告。"
+  default_prompt: "使用 $extra-career-future-mirror:use-career-future-mirror 按我的实际要求完成任务，核对结果与限制。"

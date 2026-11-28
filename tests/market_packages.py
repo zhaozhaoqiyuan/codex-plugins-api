@@ -1,5 +1,5 @@
 """Validate selected real Codex packages, archives and installed discovery without model API calls."""
-import ast,hashlib,json,os,pathlib,queue,re,shutil,subprocess,sys,threading
+import ast,hashlib,json,os,pathlib,queue,re,shutil,subprocess,sys,threading,zipfile
 ROOT=pathlib.Path(sys.argv[1]).resolve();OUT=pathlib.Path(sys.argv[2]).resolve();OUT.mkdir(parents=True,exist_ok=False)
 NAMES=sys.argv[3].split(',')
 def plugin_path(name):
@@ -29,9 +29,14 @@ for name in NAMES:
         source=json.loads((p/'local-source-hashes.json').read_text(encoding='utf-8-sig'))
         groups=source.get('sources',[source])
         for group in groups:
-            for item in group['files']:
-                data=(p/'source-archive'/group['source']/item['path']).read_bytes()
-                assert hashlib.sha256(data).hexdigest()==item['sha256'],(name,item['path']);archive_count+=1
+            z=zipfile.ZipFile(p/'source-archive'/group['archive']) if group.get('archive') else None
+            try:
+                for item in group['files']:
+                    relative=group['source']+'/'+item['path']
+                    data=z.read(relative) if z else (p/'source-archive'/relative).read_bytes()
+                    assert hashlib.sha256(data).hexdigest()==item['sha256'],(name,item['path']);archive_count+=1
+            finally:
+                if z:z.close()
     print('PACKAGE PASS:',name,flush=True)
 print('ARCHIVES VERIFIED:',archive_count,'original files;',len(expected),'active skills',flush=True)
 

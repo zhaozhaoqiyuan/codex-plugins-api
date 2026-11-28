@@ -1,0 +1,77 @@
+{
+  "source": "crowdstrike-falcon-foundry",
+  "topics": [
+    {
+      "topic": "ai-agents-development",
+      "path": "crowdstrike-falcon-foundry/skills/ai-agents-development/SKILL.md",
+      "summary": "Build AI agents and knowledge bases for Falcon Foundry apps. TRIGGER when user asks to \"create an AI agent\", \"add a Foundry agent\", \"build a knowledge base\", \"give my agent documen"
+    },
+    {
+      "topic": "api-integrations",
+      "path": "crowdstrike-falcon-foundry/skills/api-integrations/SKILL.md",
+      "summary": "Expose external APIs to Falcon Foundry via OpenAPI specs. TRIGGER when user asks to \"create an API integration\", \"adapt an OpenAPI spec for Foundry\", \"expose an API to workflows\", "
+    },
+    {
+      "topic": "app-audit",
+      "path": "crowdstrike-falcon-foundry/skills/app-audit/SKILL.md",
+      "summary": "Audit an existing Falcon Foundry app for documented anti-patterns and fix the safe ones, like npm audit. TRIGGER when user asks to \"audit my Foundry app\", \"check my app for problem"
+    },
+    {
+      "topic": "app-upgrades",
+      "path": "crowdstrike-falcon-foundry/skills/app-upgrades/SKILL.md",
+      "summary": "Upgrade a Falcon Foundry app that was installed from a template to a newer version of that template, in place. TRIGGER when user asks to \"upgrade an app\", \"update an app installed "
+    },
+    {
+      "topic": "collections-development",
+      "path": "crowdstrike-falcon-foundry/skills/collections-development/SKILL.md",
+      "summary": "Design JSON Schema collections and CRUD patterns for Falcon Foundry apps. TRIGGER when user asks to \"create a collection\", \"define a JSON schema\", \"store data in Foundry\", runs `fo"
+    },
+    {
+      "topic": "debugging-workflows",
+      "path": "crowdstrike-falcon-foundry/skills/debugging-workflows/SKILL.md",
+      "summary": "Systematic troubleshooting for Falcon Foundry CLI errors, manifest validation failures, deploy failures, artifact runtime errors, and development server issues. TRIGGER when user e"
+    },
+    {
+      "topic": "development-workflow",
+      "path": "crowdstrike-falcon-foundry/skills/development-workflow/SKILL.md",
+      "summary": "Orchestrates the complete Falcon Foundry app lifecycle from requirements through deployment. TRIGGER when user asks to \"create a Foundry app\", \"build a Foundry app\", \"plan a Foundr"
+    },
+    {
+      "topic": "e2e-testing",
+      "path": "crowdstrike-falcon-foundry/skills/e2e-testing/SKILL.md",
+      "summary": "End-to-end testing for Falcon Foundry apps using Playwright and @crowdstrike/foundry-playwright. TRIGGER when user asks to \"add e2e tests\", \"add playwright tests\", \"write end-to-en"
+    },
+    {
+      "topic": "functions-development",
+      "path": "crowdstrike-falcon-foundry/skills/functions-development/SKILL.md",
+      "summary": "Build serverless Go or Python functions for Falcon Foundry apps. TRIGGER when user asks to \"create a function\", \"write a serverless function\", \"build backend logic\", runs `foundry "
+    },
+    {
+      "topic": "functions-falcon-api",
+      "path": "crowdstrike-falcon-foundry/skills/functions-falcon-api/SKILL.md",
+      "summary": "Call CrowdStrike Falcon platform APIs (detections, alerts, hosts, RTR) from within Foundry function handlers. TRIGGER when user asks to \"call Falcon APIs from a function\", \"use Fal"
+    },
+    {
+      "topic": "fusion-redirect",
+      "path": "crowdstrike-falcon-foundry/skills/fusion-redirect/SKILL.md",
+      "summary": "TRIGGER when user asks for a \"standalone Falcon Fusion workflow\" that needs NO Foundry app — just a trigger plus actions that already exist in their CID, with no UI, function, coll"
+    },
+    {
+      "topic": "security-patterns",
+      "path": "crowdstrike-falcon-foundry/skills/security-patterns/SKILL.md",
+      "summary": "Security patterns for Falcon Foundry apps including OAuth scopes, RBAC, input validation, UI security, and credential management. TRIGGER when user asks to \"configure OAuth scopes\""
+    },
+    {
+      "topic": "ui-development",
+      "path": "crowdstrike-falcon-foundry/skills/ui-development/SKILL.md",
+      "summary": "Build UI pages and extensions for Falcon Foundry apps using React or Vue with the Shoelace design system and Foundry-JS. TRIGGER when user asks to \"create a UI page\", \"build a UI e"
+    },
+    {
+      "topic": "workflows-development",
+      "path": "crowdstrike-falcon-foundry/skills/workflows-development/SKILL.md",
+      "summary": "Create and configure Falcon Fusion SOAR workflow YAML for Falcon Foundry apps. TRIGGER when user asks to \"create a workflow\", \"build an automation\", \"configure Falcon Fusion SOAR\","
+    }
+  ],
+  "archive": "source-archive/sources.zip",
+  "reader": "scripts/read-source.ps1"
+}

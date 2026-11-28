@@ -1,0 +1,183 @@
+{
+  "sources": [
+    {
+      "source": "boltz-api-cli",
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "854aa643d93ea6dec7d5df7c8a3df53d4cc3416772be5a4429e4cb1c276eeaaa"
+        },
+        {
+          "path": ".codex-plugin/plugin.json",
+          "sha256": "711fa4a69d17f138296f65c9290dfa990bead91f62dceefc0afe7891f6e46bd3"
+        },
+        {
+          "path": "assets/app-icon.png",
+          "sha256": "740df6167e01959f2b1cadbcabb6e3d63e9da654d193f29f9d582fe2df02c1c2"
+        },
+        {
+          "path": "skills/boltz-check-status/SKILL.md",
+          "sha256": "2026f9fee3a1c029f6ebef79312d7b5cb09b28eaa3e3c3117902929438da2078"
+        },
+        {
+          "path": "skills/boltz-check-status/agents/openai.yaml",
+          "sha256": "78fc88dc64d5d060aa2228c6a15c9822004f12e5c2d9843ba5984ef5168fb073"
+        },
+        {
+          "path": "skills/boltz-check-status/references/api.md",
+          "sha256": "946cfa33befe9aa9f2aab181411700961aa8b22316790f4c608187b837f23385"
+        },
+        {
+          "path": "skills/boltz-check-status/references/resume.md",
+          "sha256": "f8a1284994c3272a63dd96bbb61ae12dadd52ef8e7b33467d25b04755019749f"
+        },
+        {
+          "path": "skills/boltz-cli-setup/SKILL.md",
+          "sha256": "d8b14284822d76d093f3c662222f86057e965f08ca1512af3c7fcbf55a8c2d5f"
+        },
+        {
+          "path": "skills/boltz-cli-setup/agents/openai.yaml",
+          "sha256": "39ac53abcffa6860decbd3b2fbfdea6f630c7e82431c0e3a7fa93eefc936231f"
+        },
+        {
+          "path": "skills/boltz-cli-setup/references/sandbox.md",
+          "sha256": "5817a9528777c81bd0fd9b275a08d66d08d609eb91100d648556fc9c0946bd65"
+        },
+        {
+          "path": "skills/boltz-protein-design/SKILL.md",
+          "sha256": "83973679a755563254467daa535361974e67cf1181e71259be738ecde5b44a73"
+        },
+        {
+          "path": "skills/boltz-protein-design/agents/openai.yaml",
+          "sha256": "ab9ef52486c6e123c1317be3f66f2dd67876d96b092714c510638d07a97304cf"
+        },
+        {
+          "path": "skills/boltz-protein-design/references/api.md",
+          "sha256": "0a3335ecd037765c214a71fedfb98413519fe7f303495ecf406240a645a44219"
+        },
+        {
+          "path": "skills/boltz-protein-design/references/results.md",
+          "sha256": "9b0fb844d854730929b543be708c861c0e10ca3f47e13afecf6bdeca0ce6003d"
+        },
+        {
+          "path": "skills/boltz-protein-design/references/target-exploration.md",
+          "sha256": "c9c486d19ff7cfd4d59f3ae862de067c1aad4c8ddb5f96aaede0b5f3ee5612a9"
+        },
+        {
+          "path": "skills/boltz-protein-design/scripts/analyze_results.py",
+          "sha256": "0292465fa667a153fab186e964ab217f1e3980ecddd66ee53fcc848da6fe86ed"
+        },
+        {
+          "path": "skills/boltz-protein-design/scripts/crop_radius.py",
+          "sha256": "4744b0ccd7cb66c745d563c49226522add3ced0deca43139c299b40ba4eb56f4"
+        },
+        {
+          "path": "skills/boltz-protein-design/scripts/detect_disorder.py",
+          "sha256": "de2f459873a832d5dcda80f64421ab591aab075f6e462b32810eb192a709ab34"
+        },
+        {
+          "path": "skills/boltz-protein-design/scripts/requirements.txt",
+          "sha256": "17e898ba38c7eca454a58a5c61875cb286bcdb6a44c7650c89d40a16e3c24a3b"
+        },
+        {
+          "path": "skills/boltz-protein-design/scripts/scan_sites.py",
+          "sha256": "03d0bfeb2bfe7924d2688eabcdd19a07181b9c0d6f3c5a5d15cbac388f64c3fa"
+        },
+        {
+          "path": "skills/boltz-protein-design/scripts/terminus.py",
+          "sha256": "d3505878e16582ac70079ae82700813262dd243e4affa36c4d85ed209add9590"
+        },
+        {
+          "path": "skills/boltz-protein-design/scripts/_common.py",
+          "sha256": "b8dd275c96a430f2092ec1a3f24ff0738aad9d7d71a5bce8730d202f16e29d67"
+        },
+        {
+          "path": "skills/boltz-protein-screen/SKILL.md",
+          "sha256": "0bb22295439ee40e6543b0a18e917c406ac4b4b8a30a422e7d118635a7c771b8"
+        },
+        {
+          "path": "skills/boltz-protein-screen/agents/openai.yaml",
+          "sha256": "336da59643a0c860d7ea547268a0907a1e7580786fbb6fee15545ba1d0df7528"
+        },
+        {
+          "path": "skills/boltz-protein-screen/references/api.md",
+          "sha256": "c44814e089a630176776381ba173fe736a2acd447750143ec66892b08aee9c94"
+        },
+        {
+          "path": "skills/boltz-protein-screen/references/results.md",
+          "sha256": "637a9e038b8032cf1fa2f444d8b4877232850e65e675818e73ed89ecb11f62ec"
+        },
+        {
+          "path": "skills/boltz-small-molecule-adme/SKILL.md",
+          "sha256": "3cb1550e214ebbffd26127e0d5b904830379d29f05ac2de1c4a3f11fb2257b9c"
+        },
+        {
+          "path": "skills/boltz-small-molecule-adme/agents/openai.yaml",
+          "sha256": "b3a213efce9d1b411da0728873cb56fe293951c9cba192b24e7831cec8d989d7"
+        },
+        {
+          "path": "skills/boltz-small-molecule-adme/references/api.md",
+          "sha256": "1a2598a343b7f358a43520c4cba5e654564cbd713b4f47cd04c00c2589e19ed0"
+        },
+        {
+          "path": "skills/boltz-small-molecule-adme/references/results.md",
+          "sha256": "7f218ba4031d5a033cf2a2d161604aefb7c445b4f6da6b66398cef00c45972be"
+        },
+        {
+          "path": "skills/boltz-small-molecule-design/SKILL.md",
+          "sha256": "eb1dc365004d18a7481c92de0be49aef96b6e2cac8d84c2d4c7c5a0ae8afcef8"
+        },
+        {
+          "path": "skills/boltz-small-molecule-design/agents/openai.yaml",
+          "sha256": "4aca7d99d081f82c81c36ab3137f50ad26878d7e0007020817359de757491c68"
+        },
+        {
+          "path": "skills/boltz-small-molecule-design/references/api.md",
+          "sha256": "dd0050e979856e38327770cc084d821af071714b2c7a16118472d866541bb16e"
+        },
+        {
+          "path": "skills/boltz-small-molecule-design/references/results.md",
+          "sha256": "64eb671976d218d82b0f554d536771f82d939aae2a8313dc1ec10ea45624fe7a"
+        },
+        {
+          "path": "skills/boltz-small-molecule-screen/SKILL.md",
+          "sha256": "b61cb73b02f28bd480758805cfddcdd1ad284c5f04bac8a19cbb948194cfe869"
+        },
+        {
+          "path": "skills/boltz-small-molecule-screen/agents/openai.yaml",
+          "sha256": "46b195b0b2a383b9e03609d37b7c206e6283562584812283a85baf858c67dd5f"
+        },
+        {
+          "path": "skills/boltz-small-molecule-screen/references/api.md",
+          "sha256": "69a6f6b18e75fa0388bd5d6c62f7f4aff32a0b688b20d921c71f5df80823a45c"
+        },
+        {
+          "path": "skills/boltz-small-molecule-screen/references/results.md",
+          "sha256": "bf5ad31102d9c4d3e4837cec80ec34ca86dd19b1d6b77837a7468fe98025e52e"
+        },
+        {
+          "path": "skills/boltz-structure-and-binding/SKILL.md",
+          "sha256": "f2623ffe1422adbb7161b1e30d4bbc4b3d399f90f139ff864ee1cbefc8ad1879"
+        },
+        {
+          "path": "skills/boltz-structure-and-binding/agents/openai.yaml",
+          "sha256": "30fc6331610b6fbc18c23f9b95b257cc4a2c0cc3506a5913486d0b8f64616442"
+        },
+        {
+          "path": "skills/boltz-structure-and-binding/references/api.md",
+          "sha256": "a6344051d919568cae06db7039a770c39b70028e48bf51e6d1d3a4a70cbf99c3"
+        },
+        {
+          "path": "skills/boltz-structure-and-binding/references/results.md",
+          "sha256": "ef45370500f899b9b7912e79bc059a68bcc34ac143d8afbb4577c807a4cf6015"
+        },
+        {
+          "path": "tests/test_scan_sites.py",
+          "sha256": "f74025cea5aa97e36245b03f073203e17fedeb41d3d00a376e47acefecf6447b"
+        }
+      ],
+      "archive": "sources.zip"
+    }
+  ],
+  "storage": "zip-original-paths-v1"
+}

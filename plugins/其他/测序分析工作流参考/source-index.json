@@ -1,0 +1,97 @@
+{
+  "source": "ngs-analysis",
+  "topics": [
+    {
+      "topic": "ngs-amplicon-microbiome",
+      "path": "ngs-analysis/skills/ngs-amplicon-microbiome/SKILL.md",
+      "summary": "Kick off public 16S, 18S, ITS, COI, or other marker-gene amplicon microbiome workflows using nf-core/ampliseq, QIIME2, DADA2, and Cutadapt."
+    },
+    {
+      "topic": "ngs-analysis-router",
+      "path": "ngs-analysis/skills/ngs-analysis-router/SKILL.md",
+      "summary": "Route BCL, FASTQ, BAM/CRAM, count-matrix, or VCF sequencing requests to the right public NGS analysis skill and ask only the missing assay-specific setup questions."
+    },
+    {
+      "topic": "ngs-atacseq-peaks-qc",
+      "path": "ngs-analysis/skills/ngs-atacseq-peaks-qc/SKILL.md",
+      "summary": "Run or plan ATAC-seq QC, alignment, TSS enrichment, fragment-size, blacklist, peak-calling, consensus peak, and differential accessibility workflows."
+    },
+    {
+      "topic": "ngs-bcl-to-fastq",
+      "path": "ngs-analysis/skills/ngs-bcl-to-fastq/SKILL.md",
+      "summary": "Validate Illumina BCL run folders and sample sheets, plan demultiplexing, review index/UMI/lane choices, run BCL-to-FASTQ conversion, and interpret demux metrics while surfacing li"
+    },
+    {
+      "topic": "ngs-bulk-rnaseq",
+      "path": "ngs-analysis/skills/ngs-bulk-rnaseq/SKILL.md",
+      "summary": "Dispatch bulk RNA-seq requests to FASTQ-to-count QC or count-matrix differential-expression skills using nf-core/rnaseq, STAR, Salmon, featureCounts, MultiQC, and R/Bioconductor wo"
+    },
+    {
+      "topic": "ngs-bulk-rnaseq-counts-qc",
+      "path": "ngs-analysis/skills/ngs-bulk-rnaseq-counts-qc/SKILL.md",
+      "summary": "Run or plan bulk RNA-seq FASTQ-to-count processing with sample-sheet, strandedness, genome annotation, alignment or pseudoalignment, MultiQC, and count-matrix QC checks."
+    },
+    {
+      "topic": "ngs-bulk-rnaseq-differential-expression",
+      "path": "ngs-analysis/skills/ngs-bulk-rnaseq-differential-expression/SKILL.md",
+      "summary": "Run or plan bulk RNA-seq differential-expression analysis from count matrices with replicate, design formula, contrast, batch, normalization, QC plot, and result-table checks."
+    },
+    {
+      "topic": "ngs-chip-cutrun-peaks-qc",
+      "path": "ngs-analysis/skills/ngs-chip-cutrun-peaks-qc/SKILL.md",
+      "summary": "Run or plan ChIP-seq, CUT&RUN, or CUT&Tag QC, control handling, spike-in, peak calling, broad-vs-narrow target selection, replicate, bigWig, and differential binding workflows."
+    },
+    {
+      "topic": "ngs-dna-germline-variants",
+      "path": "ngs-analysis/skills/ngs-dna-germline-variants/SKILL.md",
+      "summary": "Run or plan deep germline WGS, WES, targeted-panel, cohort, or trio variant-calling workflows with reference-build, known-sites, QC, joint-calling, and annotation checks."
+    },
+    {
+      "topic": "ngs-dna-somatic-variants",
+      "path": "ngs-analysis/skills/ngs-dna-somatic-variants/SKILL.md",
+      "summary": "Run or plan tumor-normal, tumor-only, WGS, WES, or cancer-panel somatic variant workflows with pairing, contamination, panel-of-normals, purity, QC, and annotation checks."
+    },
+    {
+      "topic": "ngs-dna-umi-panel-variants",
+      "path": "ngs-analysis/skills/ngs-dna-umi-panel-variants/SKILL.md",
+      "summary": "Run or plan targeted DNA panel variant workflows that use UMIs, duplex consensus reads, molecular barcodes, low-frequency calling, target coverage, and panel-specific QC."
+    },
+    {
+      "topic": "ngs-dna-variant-calling",
+      "path": "ngs-analysis/skills/ngs-dna-variant-calling/SKILL.md",
+      "summary": "Dispatch WGS, WES, or targeted DNA variant requests to germline, somatic, or UMI-panel skills, then plan public nf-core/sarek, GATK4, DeepVariant, samtools, or bcftools workflows."
+    },
+    {
+      "topic": "ngs-epigenomics-peaks",
+      "path": "ngs-analysis/skills/ngs-epigenomics-peaks/SKILL.md",
+      "summary": "Dispatch ATAC-seq, ChIP-seq, CUT&RUN, or CUT&Tag requests to assay-specific QC, alignment, signal-track, peak-calling, consensus, and differential peak workflows."
+    },
+    {
+      "topic": "ngs-fastq-qc",
+      "path": "ngs-analysis/skills/ngs-fastq-qc/SKILL.md",
+      "summary": "Validate FASTQ inputs, run local FastQC/MultiQC QC, interpret QC signals, and optionally execute fastp or Cutadapt trimming branches without overwriting raw reads."
+    },
+    {
+      "topic": "ngs-runtime-env",
+      "path": "ngs-analysis/skills/ngs-runtime-env/SKILL.md",
+      "summary": "Check whether public NGS tools and packages already exist before downloading, installing, or running a sequencing pipeline."
+    },
+    {
+      "topic": "ngs-scrna-seq",
+      "path": "ngs-analysis/skills/ngs-scrna-seq/SKILL.md",
+      "summary": "Route single-cell or single-nucleus RNA-seq FASTQs to public count-generation workflows and defer post-count matrix QC, annotation, clustering, and UMAP analysis to the embedded sc"
+    },
+    {
+      "topic": "ngs-shotgun-metagenomics",
+      "path": "ngs-analysis/skills/ngs-shotgun-metagenomics/SKILL.md",
+      "summary": "Kick off public shotgun metagenomics QC, host-depletion, taxonomic profiling, and functional profiling workflows using nf-core/taxprofiler, Kraken2, Bracken, MetaPhlAn, and HUMAnN."
+    },
+    {
+      "topic": "scrna-seq-qc",
+      "path": "ngs-analysis/skills/scrna-seq-qc/SKILL.md",
+      "summary": "Process, quality-control, annotate, and visualize single-cell or single-nucleus RNA-seq datasets across tissues and species. Use when Codex needs to build, adapt, or review a gener"
+    }
+  ],
+  "archive": "source-archive/sources.zip",
+  "reader": "scripts/read-source.ps1"
+}

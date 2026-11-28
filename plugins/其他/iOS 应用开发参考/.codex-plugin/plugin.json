@@ -1,0 +1,15 @@
+{
+  "name": "extra-build-ios-apps",
+  "version": "1.0.0",
+  "description": "参考已下载的 SwiftUI 与 iOS 工具资料编写和排查代码，区分静态检查和实际构建。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "iOS 应用开发参考",
+    "shortDescription": "参考已下载的 SwiftUI 与 iOS 工具资料编写和排查代码，区分静态检查和实际构建。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

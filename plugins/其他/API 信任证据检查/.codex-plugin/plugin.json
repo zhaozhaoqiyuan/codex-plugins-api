@@ -1,0 +1,15 @@
+{
+  "name": "extra-eczid-api-trust",
+  "version": "1.0.0",
+  "description": "运行已下载的本地路径证据检查脚本，区分文件存在、内容质量与真实安全结论。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "API 信任证据检查",
+    "shortDescription": "运行已下载的本地路径证据检查脚本，区分文件存在、内容质量与真实安全结论。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

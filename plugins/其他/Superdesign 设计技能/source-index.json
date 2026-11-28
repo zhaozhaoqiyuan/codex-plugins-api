@@ -1,0 +1,12 @@
+{
+  "source": "superdesign",
+  "topics": [
+    {
+      "topic": "superdesign",
+      "path": "superdesign/skills/superdesign/SKILL.md",
+      "summary": "Design or redesign frontend UI, presentations, and graphics on the Superdesign canvas with a choice of leading AI models. Use whenever the user wants to design a page, feature, flo"
+    }
+  ],
+  "archive": "source-archive/sources.zip",
+  "reader": "scripts/read-source.ps1"
+}

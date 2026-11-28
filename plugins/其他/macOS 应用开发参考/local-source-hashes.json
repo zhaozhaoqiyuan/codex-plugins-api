@@ -1,0 +1,179 @@
+{
+  "sources": [
+    {
+      "source": "build-macos-apps",
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "f7bf1559963f3e708e1a46bae5a2a930be441cf034e9b40b02adb6092ee89abd"
+        },
+        {
+          "path": ".codex-plugin/plugin.json",
+          "sha256": "d8d9c85281df68af2a2012ab6365b2789a573bd399692dacc4b2d5bfd06c0450"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "7080fa20d0501cfd7cb4f256f4f0431e2ebd3ec04b1de3b20dcc3461e4188b6b"
+        },
+        {
+          "path": "assets/app-icon.png",
+          "sha256": "d5389b5252eb373894508c6a8b1f65d8a7837b2672c3955276ee8cdd75780e4d"
+        },
+        {
+          "path": "assets/build-macos-apps-small.svg",
+          "sha256": "b70b97ab0afbf614452cd52a07de2c7d32c9dcb1e2f642ae410ef1b44caa25c6"
+        },
+        {
+          "path": "commands/build-and-run-macos-app.md",
+          "sha256": "ed7cfae2db75e58b2e93b52b461a9b084da7003214974716f6bd2248751467ef"
+        },
+        {
+          "path": "commands/fix-codesign-error.md",
+          "sha256": "b0b2a121c0977c959adcdfe66a749f3e1b62ccaabf4d4cf643a7cfd9e75dfaf2"
+        },
+        {
+          "path": "commands/test-macos-app.md",
+          "sha256": "3562a2a30eae6dd185e54804b67136052b8ffad28d2101671244e59d5323581e"
+        },
+        {
+          "path": "skills/appkit-interop/SKILL.md",
+          "sha256": "7c91be82e30340ed9c929270f102965da3d67bcf509eecf8bf207c8a679fd3b6"
+        },
+        {
+          "path": "skills/appkit-interop/agents/openai.yaml",
+          "sha256": "a023b56dcc7df94e021eb540180c932ac22c1e0d588a909fb1d88e85cdd43185"
+        },
+        {
+          "path": "skills/appkit-interop/references/drag-drop-pasteboard.md",
+          "sha256": "cd84d602c155679b75bee7ce4c3ff1d10baff1ed7214dfcfde4d6531db992c30"
+        },
+        {
+          "path": "skills/appkit-interop/references/representables.md",
+          "sha256": "858e16577ffd5fa6c37faad4d9c43f7c0f9feac84051279673ca5a8e145b1190"
+        },
+        {
+          "path": "skills/appkit-interop/references/responder-menus.md",
+          "sha256": "df1a3a1baf83566c5984a16ce61ac9d78ffafcda4d7636e27cfc8e5b19a5bd8b"
+        },
+        {
+          "path": "skills/appkit-interop/references/window-panels.md",
+          "sha256": "50cda1bd49e5176fc481c396f6a2ba11e1470e4cb177e9be5fb9fecde03f9857"
+        },
+        {
+          "path": "skills/build-run-debug/SKILL.md",
+          "sha256": "bd32f3fa611fd731d01113450929aaeab8b40bfdda669b6cad76d877a096b722"
+        },
+        {
+          "path": "skills/build-run-debug/agents/openai.yaml",
+          "sha256": "f1cf1fd94481aa3d337125b7d3dee67745fee01b65e16e539e396e368e64395c"
+        },
+        {
+          "path": "skills/build-run-debug/references/run-button-bootstrap.md",
+          "sha256": "927483096a5610c731b1bb49a106e0d4453fdb08cb872c299b86c8370ae856a7"
+        },
+        {
+          "path": "skills/liquid-glass/SKILL.md",
+          "sha256": "b2bbb5ea8a62523931d89d9db47cfecf6745406f17722cbe7a6f1c06026472c3"
+        },
+        {
+          "path": "skills/liquid-glass/agents/openai.yaml",
+          "sha256": "30fa5b43fdf1c9e327eb12b1dac12bacc4d56f66dca48fa2c0e7e2c47e085d02"
+        },
+        {
+          "path": "skills/packaging-notarization/SKILL.md",
+          "sha256": "adc0d5e0c48e74ac6c5078b5846d00cbb798a8fd08bd775590f23793c8e69b2b"
+        },
+        {
+          "path": "skills/packaging-notarization/agents/openai.yaml",
+          "sha256": "0721dc84ec9140f9574b68e1423c8f44b98b8732bda40a1f692556a77b444cfa"
+        },
+        {
+          "path": "skills/signing-entitlements/SKILL.md",
+          "sha256": "79326e5096325b53c4350db9e1586c9a2ef56976705f01c24d3643a592dc3030"
+        },
+        {
+          "path": "skills/signing-entitlements/agents/openai.yaml",
+          "sha256": "5fd5c99a32497274c88987614203a287f20a22e44df788f8750cb72e474a8b75"
+        },
+        {
+          "path": "skills/swiftpm-macos/SKILL.md",
+          "sha256": "4bd2a889a2f96569773b8d408710326df715f5cfa7c4b3e942be4f895e2b382a"
+        },
+        {
+          "path": "skills/swiftpm-macos/agents/openai.yaml",
+          "sha256": "ade556909559f350382c204e4e236494d94adfa72696d24cef2359e72021bee1"
+        },
+        {
+          "path": "skills/swiftui-patterns/SKILL.md",
+          "sha256": "ebfc06b1c1e11cadec83e5c204b20f33f01db1c36cb5796639567bd8eac0fe07"
+        },
+        {
+          "path": "skills/swiftui-patterns/agents/openai.yaml",
+          "sha256": "cd39805b7030e7b047ab9295041f455536ce454398bc2367d5b5b9f7122238f8"
+        },
+        {
+          "path": "skills/swiftui-patterns/references/commands-menus.md",
+          "sha256": "d1319d31280eb82bd533b6018d05650b19d6a80ae4b75e8b8880b6be3cb103aa"
+        },
+        {
+          "path": "skills/swiftui-patterns/references/components-index.md",
+          "sha256": "d2ab7e5faf4af0fdda108f0e902a3ade16d3bfa14f227c7f19c5c89960d732a0"
+        },
+        {
+          "path": "skills/swiftui-patterns/references/menu-bar-extra.md",
+          "sha256": "764bb146d18f1323e81dd9d9b1005927e2eff640fff3fe4166d1b7c439b79822"
+        },
+        {
+          "path": "skills/swiftui-patterns/references/settings.md",
+          "sha256": "612e24bd82fb3f0c6e7d0160df6d68a2385a505dd7da5316fba9efba6aae3d2f"
+        },
+        {
+          "path": "skills/swiftui-patterns/references/split-inspectors.md",
+          "sha256": "1ded6f878f69fdab87e3fb791de4b260cf9a872a5ff697f915d13f8def59b9ca"
+        },
+        {
+          "path": "skills/swiftui-patterns/references/windowing.md",
+          "sha256": "12556564d1c2287ba12da006ec50cee16acd5c7101ff33795c6c008d872fba53"
+        },
+        {
+          "path": "skills/telemetry/SKILL.md",
+          "sha256": "64fae6fd88c411d108b321462f90b74deb42fb043b815baae04b199a07dfbd25"
+        },
+        {
+          "path": "skills/telemetry/agents/openai.yaml",
+          "sha256": "bf243b6d413bde9486203a3fd7cc51b01c521d5eb02a4a9f1bfe6d2083d0d533"
+        },
+        {
+          "path": "skills/test-triage/SKILL.md",
+          "sha256": "e6ed34d34d2b4f62a262f3ab9076ab02bfb75d7661491383493bee78545b7851"
+        },
+        {
+          "path": "skills/test-triage/agents/openai.yaml",
+          "sha256": "6f8150c07ac8bf704b50a8048a9367e48e6b6580835aab7aba19dc9a115c92bb"
+        },
+        {
+          "path": "skills/view-refactor/SKILL.md",
+          "sha256": "924b1a3a6f894443d26987346bc21fa8bf0815d463d2f741cb58a3e4321dc854"
+        },
+        {
+          "path": "skills/view-refactor/agents/openai.yaml",
+          "sha256": "75a9e18609c45534580ee17793e88d6d0d0078f5a315238211d71038ad9cd95e"
+        },
+        {
+          "path": "skills/window-management/SKILL.md",
+          "sha256": "9fea3f84f6cd96c629bbb45cfe2715e9669a737f088a3453a20bd6083067e64d"
+        },
+        {
+          "path": "skills/window-management/agents/openai.yaml",
+          "sha256": "662d7dfae05139feda8c243b7ad138e82f4a2636b8b5043e924744729859bf20"
+        },
+        {
+          "path": "skills/window-management/references/api-snippets.md",
+          "sha256": "3eae26aac164ef8314c6d62c4b9c5feef150e321ab4c90db46fe6faf02977f40"
+        }
+      ],
+      "archive": "sources.zip"
+    }
+  ],
+  "storage": "zip-original-paths-v1"
+}

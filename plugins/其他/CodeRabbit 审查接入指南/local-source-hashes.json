@@ -1,0 +1,39 @@
+{
+  "sources": [
+    {
+      "source": "coderabbit",
+      "files": [
+        {
+          "path": ".codex-plugin/plugin.json",
+          "sha256": "e6786459333514cbc10814ebae72fff96cf19ed91d58eac4dba082d36c262f7a"
+        },
+        {
+          "path": "assets/coderabbit-small.png",
+          "sha256": "9f0fd676b07e89d3602f3c78d8dbfe94b4087b72569e4db13c8eeaaf983503db"
+        },
+        {
+          "path": "assets/coderabbit.png",
+          "sha256": "09f7d5c7a9f1fb9b0ae339286fd293de502adcefee4a6424d53504d0277b3464"
+        },
+        {
+          "path": "assets/logo-dark.png",
+          "sha256": "9df4118b6c9c4a163dec67485090ad783b6e06bc4241c52d6ce470702e7c3012"
+        },
+        {
+          "path": "assets/logo.png",
+          "sha256": "d985c31648830e07899c7b28c92f29e021bcfb230a64b6b07cc48031ecdd741d"
+        },
+        {
+          "path": "skills/coderabbit-review/SKILL.md",
+          "sha256": "515ef4f096ff4ee9cd034e6bf110bbb002f15abefcac3da7d9ff9db526d8e40f"
+        },
+        {
+          "path": "skills/coderabbit-review/agents/openai.yaml",
+          "sha256": "38e112a3835eabd5616867fdbce8c173f072db693003a49e8a53bd4f3a39e713"
+        }
+      ],
+      "archive": "sources.zip"
+    }
+  ],
+  "storage": "zip-original-paths-v1"
+}

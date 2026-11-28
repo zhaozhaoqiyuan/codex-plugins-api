@@ -1,0 +1,52 @@
+{
+  "source": "build-ios-apps",
+  "topics": [
+    {
+      "topic": "ios-app-intents",
+      "path": "build-ios-apps/skills/ios-app-intents/SKILL.md",
+      "summary": "Design App Intents, app entities, and App Shortcuts for iOS system surfaces. Use when exposing app actions or content to Shortcuts, Siri, Spotlight, widgets, or controls."
+    },
+    {
+      "topic": "ios-debugger-agent",
+      "path": "build-ios-apps/skills/ios-debugger-agent/SKILL.md",
+      "summary": "Build, run, and debug iOS apps on Simulator with XcodeBuildMCP. Use when launching an app, inspecting simulator UI or logs, or diagnosing runtime behavior."
+    },
+    {
+      "topic": "ios-ettrace-performance",
+      "path": "build-ios-apps/skills/ios-ettrace-performance/SKILL.md",
+      "summary": "Capture and interpret iOS Simulator ETTrace profiles. Use when profiling launch or runtime latency, comparing traces, or finding CPU-heavy stacks."
+    },
+    {
+      "topic": "ios-memgraph-leaks",
+      "path": "build-ios-apps/skills/ios-memgraph-leaks/SKILL.md",
+      "summary": "Capture and inspect iOS leaks and memgraphs. Use when debugging leaked objects, retain cycles, memory growth, or before/after leak evidence."
+    },
+    {
+      "topic": "ios-simulator-browser",
+      "path": "build-ios-apps/skills/ios-simulator-browser/SKILL.md",
+      "summary": "Mirror an iOS Simulator into the Codex in-app browser and render SwiftUI previews from importable Swift packages in that simulator with hot reload. Use when a user wants to watch o"
+    },
+    {
+      "topic": "swiftui-liquid-glass",
+      "path": "build-ios-apps/skills/swiftui-liquid-glass/SKILL.md",
+      "summary": "Implement and review iOS 26+ SwiftUI Liquid Glass UI. Use when adopting Liquid Glass or checking its correctness, performance, and design fit."
+    },
+    {
+      "topic": "swiftui-performance-audit",
+      "path": "build-ios-apps/skills/swiftui-performance-audit/SKILL.md",
+      "summary": "Audit SwiftUI runtime performance from code first. Use when diagnosing slow rendering, janky scrolling, expensive updates, or profiling needs."
+    },
+    {
+      "topic": "swiftui-ui-patterns",
+      "path": "build-ios-apps/skills/swiftui-ui-patterns/SKILL.md",
+      "summary": "Build and refactor SwiftUI UI with component patterns and examples. Use when shaping navigation, state, layouts, controls, or screen composition."
+    },
+    {
+      "topic": "swiftui-view-refactor",
+      "path": "build-ios-apps/skills/swiftui-view-refactor/SKILL.md",
+      "summary": "Refactor SwiftUI view files into stable, testable structure. Use when splitting large views, tightening data flow, or cleaning Observation ownership."
+    }
+  ],
+  "archive": "source-archive/sources.zip",
+  "reader": "scripts/read-source.ps1"
+}

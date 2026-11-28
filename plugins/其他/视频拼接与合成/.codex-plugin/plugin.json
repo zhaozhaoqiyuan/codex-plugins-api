@@ -1,0 +1,15 @@
+{
+  "name": "extra-ai-video-merger",
+  "version": "1.0.0",
+  "description": "设计视频拼接流程、生成本地或浏览器合成代码，并核对输入顺序和输出文件。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "视频拼接与合成",
+    "shortDescription": "设计视频拼接流程、生成本地或浏览器合成代码，并核对输入顺序和输出文件。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

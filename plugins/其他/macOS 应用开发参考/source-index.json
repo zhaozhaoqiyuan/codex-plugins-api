@@ -1,0 +1,62 @@
+{
+  "source": "build-macos-apps",
+  "topics": [
+    {
+      "topic": "appkit-interop",
+      "path": "build-macos-apps/skills/appkit-interop/SKILL.md",
+      "summary": "Bridge macOS SwiftUI into AppKit narrowly. Use when implementing representables, reaching NSWindow or panels, handling menus, or using the responder chain."
+    },
+    {
+      "topic": "build-run-debug",
+      "path": "build-macos-apps/skills/build-run-debug/SKILL.md",
+      "summary": "Build, run, and debug macOS apps with shell-first Xcode and Swift workflows. Use when launching apps or diagnosing build, startup, or runtime failures."
+    },
+    {
+      "topic": "liquid-glass",
+      "path": "build-macos-apps/skills/liquid-glass/SKILL.md",
+      "summary": "Implement and review macOS SwiftUI Liquid Glass UI. Use when adopting system glass, removing conflicting custom chrome, or building glass surfaces."
+    },
+    {
+      "topic": "packaging-notarization",
+      "path": "build-macos-apps/skills/packaging-notarization/SKILL.md",
+      "summary": "Prepare macOS packaging and notarization workflows. Use when archiving apps, validating bundles, or explaining distribution-only failures."
+    },
+    {
+      "topic": "signing-entitlements",
+      "path": "build-macos-apps/skills/signing-entitlements/SKILL.md",
+      "summary": "Inspect macOS signing, entitlements, and Gatekeeper issues. Use when diagnosing code signing, sandbox, hardened runtime, or trust failures."
+    },
+    {
+      "topic": "swiftpm-macos",
+      "path": "build-macos-apps/skills/swiftpm-macos/SKILL.md",
+      "summary": "Build, run, and test SwiftPM macOS packages and executables. Use when the repo is package-first or has no Xcode project."
+    },
+    {
+      "topic": "swiftui-patterns",
+      "path": "build-macos-apps/skills/swiftui-patterns/SKILL.md",
+      "summary": "Build macOS SwiftUI scenes and components with desktop patterns. Use when shaping windows, commands, toolbars, settings, split views, or inspectors."
+    },
+    {
+      "topic": "telemetry",
+      "path": "build-macos-apps/skills/telemetry/SKILL.md",
+      "summary": "Add and verify lightweight macOS runtime telemetry. Use when wiring Logger events or inspecting logs for windows, sidebars, menus, and actions."
+    },
+    {
+      "topic": "test-triage",
+      "path": "build-macos-apps/skills/test-triage/SKILL.md",
+      "summary": "Triage macOS tests across Xcode and SwiftPM. Use when narrowing failures, explaining assertions or crashes, or separating setup from regressions."
+    },
+    {
+      "topic": "view-refactor",
+      "path": "build-macos-apps/skills/view-refactor/SKILL.md",
+      "summary": "Refactor macOS SwiftUI views and scenes into stable structure. Use when splitting large views, tightening scene state, or narrowing AppKit escapes."
+    },
+    {
+      "topic": "window-management",
+      "path": "build-macos-apps/skills/window-management/SKILL.md",
+      "summary": "Customize macOS SwiftUI windows and scene behavior. Use when tuning window chrome, drag regions, placement, restoration, launch behavior, or borderless windows."
+    }
+  ],
+  "archive": "source-archive/sources.zip",
+  "reader": "scripts/read-source.ps1"
+}

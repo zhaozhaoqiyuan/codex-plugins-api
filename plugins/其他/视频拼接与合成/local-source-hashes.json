@@ -1,0 +1,15 @@
+{
+  "sources": [
+    {
+      "source": "ai-video-merger",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "df3d071062dc6f1841c2f0fd8f8d05bd1ff5c04a20bc13fd641309d7705f1954"
+        }
+      ],
+      "archive": "sources.zip"
+    }
+  ],
+  "storage": "zip-original-paths-v1"
+}

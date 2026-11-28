@@ -1,0 +1,16 @@
+{
+  "codex_api_mode": true,
+  "edition": "api-skill-adaptation",
+  "source_kind": "cached",
+  "source_plugin": "zotero",
+  "source_version": "0.1.2",
+  "required_at_plugin_start": [],
+  "optional_commands_on_use": [
+    "python"
+  ],
+  "service_or_platform_requirements": "操作本机资料库需要 Zotero Desktop 和用户启用的本地 API；不自动重启或改配置。",
+  "managed_apps_enabled": false,
+  "upstream_mcp_autostart": false,
+  "upstream_hooks_enabled": false,
+  "validation_scope": "Package structure, immutable source hashes, real Codex install and skills discovery. Service operations require their own runtime and credentials."
+}

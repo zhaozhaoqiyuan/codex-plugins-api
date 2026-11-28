@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDF 设计与表单参考"
+  short_description: "使用本机已有 PDF 设计原稿处理报告排版、表单字段与输出检查，明确实际依赖。"
+  default_prompt: "使用 $extra-minimax-pdf:use-minimax-pdf 按我的实际要求完成任务，核对结果与限制。"

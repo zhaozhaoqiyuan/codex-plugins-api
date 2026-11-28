@@ -1,0 +1,15 @@
+{
+  "name": "extra-twilio-developer-kit",
+  "version": "1.0.0",
+  "description": "参考已有 Twilio 资料编写通信服务代码，核对 SDK、号码与用户授权的操作范围。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Twilio 通信开发参考",
+    "shortDescription": "参考已有 Twilio 资料编写通信服务代码，核对 SDK、号码与用户授权的操作范围。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

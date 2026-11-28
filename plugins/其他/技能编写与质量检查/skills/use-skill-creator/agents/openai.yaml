@@ -1,0 +1,4 @@
+interface:
+  display_name: "技能编写与质量检查"
+  short_description: "结合已有技能工程原稿创建或改进 Codex 技能，验证入口、资源路径及实际行为。"
+  default_prompt: "使用 $extra-skill-creator:use-skill-creator 按我的实际要求完成任务，核对结果与限制。"

@@ -1,0 +1,177 @@
+{
+  "source": "mattpocock-remainder",
+  "topics": [
+    {
+      "topic": "translate-skill",
+      "path": "mattpocock-remainder/.skills/translate-skill/SKILL.md",
+      "summary": "将 mattpocock/skills 的内容翻译、刷新或复核到简体中文本地化仓库 vinvcn/mattpocock-skills-zh-CN 时使用这个项目级 skill。适用于 skill files、README content、CLAUDE.md、GLOSSARY.md、docs，以及其他需要保留行为关键 identifiers 的上游用户可见内容"
+    },
+    {
+      "topic": "ask-matt",
+      "path": "mattpocock-remainder/skills/engineering/ask-matt/SKILL.md",
+      "summary": "询问当前情境适合哪个技能或流程；它是本仓库所有 skills 的路由器。"
+    },
+    {
+      "topic": "domain-modeling",
+      "path": "mattpocock-remainder/skills/engineering/domain-modeling/SKILL.md",
+      "summary": "构建并打磨项目的领域模型。适用于讨论 codebase 术语、编写或编辑 GLOSSARY.md，或记录或编辑 ADR。"
+    },
+    {
+      "topic": "grill-with-docs",
+      "path": "mattpocock-remainder/skills/engineering/grill-with-docs/SKILL.md",
+      "summary": "一个用来打磨计划或设计的持续追问式访谈，并在过程中创建文档（ADRs 和词汇表）。"
+    },
+    {
+      "topic": "implement",
+      "path": "mattpocock-remainder/skills/engineering/implement/SKILL.md",
+      "summary": "基于 spec 或 ticket 集合实现一段工作。"
+    },
+    {
+      "topic": "implement-spec",
+      "path": "mattpocock-remainder/skills/engineering/implement-spec/SKILL.md",
+      "summary": "在代码中实现 /to-spec 和 /to-tickets 的产出。"
+    },
+    {
+      "topic": "improve-codebase-architecture",
+      "path": "mattpocock-remainder/skills/engineering/improve-codebase-architecture/SKILL.md",
+      "summary": "扫描代码库中的深化机会，生成可视化 HTML 报告，然后围绕你选中的候选项继续追问。"
+    },
+    {
+      "topic": "pr",
+      "path": "mattpocock-remainder/skills/engineering/pr/SKILL.md",
+      "summary": "用于撰写 PR 正文。适用于用户要求起草、改写或改进 PR 正文，或希望 PR 更便于审阅时。"
+    },
+    {
+      "topic": "research",
+      "path": "mattpocock-remainder/skills/engineering/research/SKILL.md",
+      "summary": "对照高可信一手来源调研问题，并把发现保存为仓库中的 Markdown 文件。适用于用户想调研主题、收集文档或 API 事实，或把阅读工作委托给后台代理时。"
+    },
+    {
+      "topic": "retro",
+      "path": "mattpocock-remainder/skills/engineering/retro/SKILL.md",
+      "summary": "对一次 coding session 做 retrospective。"
+    },
+    {
+      "topic": "setup-matt-pocock-skills",
+      "path": "mattpocock-remainder/skills/engineering/setup-matt-pocock-skills/SKILL.md",
+      "summary": "为此仓库配置 engineering skills：设置其 issue tracker、triage labels 词汇与 domain docs 布局。在首次使用其他 engineering skills 前运行一次。"
+    },
+    {
+      "topic": "to-spec",
+      "path": "mattpocock-remainder/skills/engineering/to-spec/SKILL.md",
+      "summary": "把当前对话转成 spec 并发布到项目 issue tracker：不做访谈，只综合已经讨论的内容。"
+    },
+    {
+      "topic": "to-tickets",
+      "path": "mattpocock-remainder/skills/engineering/to-tickets/SKILL.md",
+      "summary": "把 plan、spec 或当前对话拆成一组 tracer-bullet tickets，每个 ticket 声明 blocking edges，并发布到已配置的 tracker；本地用每 ticket 一个文件中的文本 edge，真实 tracker 用 native blocking links。"
+    },
+    {
+      "topic": "triage",
+      "path": "mattpocock-remainder/skills/engineering/triage/SKILL.md",
+      "summary": "让 issues 和 external PRs 通过一组 triage roles 状态机，分类、验证、必要时 grilling，并写出 agent-ready briefs。"
+    },
+    {
+      "topic": "wayfinder",
+      "path": "mattpocock-remainder/skills/engineering/wayfinder/SKILL.md",
+      "summary": "把单个 agent session 装不下的一大块工作规划成 issue tracker 上的 decision tickets shared map，并逐一解决，直到通往 destination 的路清晰。"
+    },
+    {
+      "topic": "wizard",
+      "path": "mattpocock-remainder/skills/engineering/wizard/SKILL.md",
+      "summary": "生成一个交互式 bash wizard，逐步引导人完成只有他们能执行的手动流程。用于 provisioning 基础设施、设置 credentials 或 CI secrets、走查不熟悉的第三方 dashboard，或运行一次性 migration 或 cutover。对于 agent 自己就能执行的步骤，不要调用它。"
+    },
+    {
+      "topic": "chief-of-staff",
+      "path": "mattpocock-remainder/skills/in-progress/chief-of-staff/SKILL.md",
+      "summary": "在单个 session 中通过协调 subagents 来推进一个长期目标。"
+    },
+    {
+      "topic": "claude-handoff",
+      "path": "mattpocock-remainder/skills/in-progress/claude-handoff/SKILL.md",
+      "summary": "把当前对话交接给一个全新的 background agent，让它立即接手工作。"
+    },
+    {
+      "topic": "loop-me",
+      "path": "mattpocock-remainder/skills/in-progress/loop-me/SKILL.md",
+      "summary": "在这个工作区中，就我想构建的工作流规格访谈我。"
+    },
+    {
+      "topic": "setup-ts-deep-modules",
+      "path": "mattpocock-remainder/skills/in-progress/setup-ts-deep-modules/SKILL.md",
+      "summary": "在 TypeScript repo 中接入 dependency-cruiser，让每个 package 成为 deep module：implementation 隐藏在 subfolders 中，只能通过 entry-point files 访问。User-invoked。"
+    },
+    {
+      "topic": "writing-beats",
+      "path": "mattpocock-remainder/skills/in-progress/writing-beats/SKILL.md",
+      "summary": "Writing, exploit——把原始素材组装成一段节拍旅程，在某个 beat 依赖一个术语之前先把它 grounded。"
+    },
+    {
+      "topic": "writing-fragments",
+      "path": "mattpocock-remainder/skills/in-progress/writing-fragments/SKILL.md",
+      "summary": "Writing, explore：挖掘原始 fragments，暂不施加任何结构。"
+    },
+    {
+      "topic": "writing-shape",
+      "path": "mattpocock-remainder/skills/in-progress/writing-shape/SKILL.md",
+      "summary": "Writing, exploit：把原始素材塑造成文章，一段一段地推进。"
+    },
+    {
+      "topic": "git-guardrails-claude-code",
+      "path": "mattpocock-remainder/skills/misc/git-guardrails-claude-code/SKILL.md",
+      "summary": "设置 Claude Code hooks，在危险 git commands（push、reset --hard、clean、branch -D 等）执行前阻止它们。适用于用户想防止破坏性 git 操作、添加 git safety hooks，或在 Claude Code 中阻止 git push/reset 时。"
+    },
+    {
+      "topic": "migrate-to-shoehorn",
+      "path": "mattpocock-remainder/skills/misc/migrate-to-shoehorn/SKILL.md",
+      "summary": "将测试文件从 `as` 类型断言迁移到 @total-typescript/shoehorn。适用于用户提到 shoehorn、想替换测试中的 `as`，或需要局部测试数据时。"
+    },
+    {
+      "topic": "scaffold-exercises",
+      "path": "mattpocock-remainder/skills/misc/scaffold-exercises/SKILL.md",
+      "summary": "创建包含章节、题目、答案和讲解的练习目录结构，并确保通过 linting。适用于用户想 scaffold exercises、创建 exercise stubs，或设置新的课程章节时。"
+    },
+    {
+      "topic": "setup-pre-commit",
+      "path": "mattpocock-remainder/skills/misc/setup-pre-commit/SKILL.md",
+      "summary": "在当前仓库设置 Husky pre-commit hooks，集成 lint-staged (Prettier)、类型检查和测试。适用于用户想添加 pre-commit hooks、设置 Husky、配置 lint-staged，或在提交时运行格式化、类型检查和测试时。"
+    },
+    {
+      "topic": "grill-me",
+      "path": "mattpocock-remainder/skills/productivity/grill-me/SKILL.md",
+      "summary": "一个用来打磨计划或设计的持续追问式访谈。"
+    },
+    {
+      "topic": "grilling",
+      "path": "mattpocock-remainder/skills/productivity/grilling/SKILL.md",
+      "summary": "围绕计划、decision 或 idea 持续追问用户。适用于用户想对自己的思路做压力测试，或使用任何 “grill” 触发措辞时。"
+    },
+    {
+      "topic": "handoff",
+      "path": "mattpocock-remainder/skills/productivity/handoff/SKILL.md",
+      "summary": "把当前对话压缩成交接文档，让另一个代理接手。"
+    },
+    {
+      "topic": "teach",
+      "path": "mattpocock-remainder/skills/productivity/teach/SKILL.md",
+      "summary": "在这个工作区中教用户一个新技能或概念。"
+    },
+    {
+      "topic": "to-questionnaire",
+      "path": "mattpocock-remainder/skills/productivity/to-questionnaire/SKILL.md",
+      "summary": "把你无法完整回答的 decision 转成一份交给他人填写的 questionnaire。"
+    },
+    {
+      "topic": "wait-what",
+      "path": "mattpocock-remainder/skills/productivity/wait-what/SKILL.md",
+      "summary": "停一下：刚才那条消息没有说清楚，重新表述一遍。"
+    },
+    {
+      "topic": "writing-for-agents",
+      "path": "mattpocock-remainder/skills/productivity/writing-for-agents/SKILL.md",
+      "summary": "为 agent 编写文档。适用于创建或编辑 skills，或修改 AGENTS.md 或 CLAUDE.md 时。"
+    }
+  ],
+  "archive": "source-archive/sources.zip",
+  "reader": "scripts/read-source.ps1"
+}

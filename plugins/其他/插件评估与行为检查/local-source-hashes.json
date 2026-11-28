@@ -1,0 +1,299 @@
+{
+  "sources": [
+    {
+      "source": "plugin-eval",
+      "files": [
+        {
+          "path": ".gitignore",
+          "sha256": "d28a5e1bf2e39e6bde3c828b13dc4ca8bb156a570592b65e0e08521ef54b1b8c"
+        },
+        {
+          "path": "package.json",
+          "sha256": "92d67bf1492c8b4ddb50dadf579777682e3e10af5a7063d48b6753f4a8ac9f99"
+        },
+        {
+          "path": "README.md",
+          "sha256": "a2edf44403872bc74c4cb4233d28c73e5d4e2c24a6703912ae4f3634dd2065a1"
+        },
+        {
+          "path": ".codex-plugin/plugin.json",
+          "sha256": "72b434478d5008496d17d43b9b847121f47145f71177540ab47893b1559c5aed"
+        },
+        {
+          "path": "assets/plugin-eval.svg",
+          "sha256": "380b1c2dfbc55538d7ea0ad1fa86a3aab8e8ccf53d07cbd42f47e9a1a2fad9d5"
+        },
+        {
+          "path": "fixtures/coverage-samples/coverage-final.json",
+          "sha256": "81735262592fbeafefd908c33e3df3f5ffb8a5b45e9fbaf6c61f4416f57f5cbe"
+        },
+        {
+          "path": "fixtures/coverage-samples/coverage.xml",
+          "sha256": "b9fd119e892d614b3e9492e5e6d76a6bf6eb5194b4ee7ce332139dad3cf3a508"
+        },
+        {
+          "path": "fixtures/coverage-samples/lcov.info",
+          "sha256": "000af92b94d7eeff092c06154a746a6faf57b8adffd73cb2e8b9f7aa61f8adcf"
+        },
+        {
+          "path": "fixtures/metric-pack/emit-pack.js",
+          "sha256": "b2e94767d6ec8287ba0c67d8e2568b1b0d8ad9603e716c5bb5c6bf74f373ecc6"
+        },
+        {
+          "path": "fixtures/metric-pack/manifest.json",
+          "sha256": "6c92da5e3cbaff46968def12c95903ff97adb31d3ee027a58f8bfdc91feaeccc"
+        },
+        {
+          "path": "fixtures/minimal-plugin/.codex-plugin/plugin.json",
+          "sha256": "22506549f793aa9ccd189549312101f9bc06ffb61c0837e3a607532124570082"
+        },
+        {
+          "path": "fixtures/minimal-plugin/assets/minimal.svg",
+          "sha256": "c67f46b29f1ab3063563fb37867a5c40eb934adc50d2d401732df42c08ed1841"
+        },
+        {
+          "path": "fixtures/minimal-plugin/skills/minimal-plugin-skill/SKILL.md",
+          "sha256": "34ec920dc659a7b7a1c0ea0f5412c978c62ad8a6d7a5eb8821f64c869f61c38c"
+        },
+        {
+          "path": "fixtures/minimal-skill/SKILL.md",
+          "sha256": "bd81c3bbb459d3e1bd6dec1d657a49aa6c53a0efd2943200bf81d4cd35f455f4"
+        },
+        {
+          "path": "fixtures/minimal-skill/references/details.md",
+          "sha256": "f1f14ada3209b5a0d13ea628040750eb44b229c4af835c44a3639c36596f64d8"
+        },
+        {
+          "path": "fixtures/multi-skill-plugin/.codex-plugin/plugin.json",
+          "sha256": "c777b2fb736d10c877f1023c2bfe1bbd60b4b50018e7b98d2f0f2455dc860494"
+        },
+        {
+          "path": "fixtures/multi-skill-plugin/assets/multi.svg",
+          "sha256": "17b23f803ed656aeda44633a81a550bd47e21ece0ce0388370faebc9d2f666af"
+        },
+        {
+          "path": "fixtures/multi-skill-plugin/skills/alpha/SKILL.md",
+          "sha256": "68699be779ee5d3e4a2f247fce6927238ec1d5656f254812725f8700b96c4298"
+        },
+        {
+          "path": "fixtures/multi-skill-plugin/skills/beta/SKILL.md",
+          "sha256": "4a0439463565c4923fb6ca63d6ffca745c48215c9187f2f5c01eab71220b445c"
+        },
+        {
+          "path": "fixtures/observed-usage/responses.jsonl",
+          "sha256": "dcd1fda00084818e63c598eee7f7ac03ea82820a7b443a985b6035fa98eeae4b"
+        },
+        {
+          "path": "fixtures/ts-python-sample/src/sample.py",
+          "sha256": "398bba0dfa3671514d355a447f488e944d14c8e2a868b93695608baf488c245a"
+        },
+        {
+          "path": "fixtures/ts-python-sample/src/sample.ts",
+          "sha256": "b75d7dff906987ae317e6613ce76b8a02ecbd6d1c1eb5a92a456db0d168dd829"
+        },
+        {
+          "path": "fixtures/ts-python-sample/tests/sample.test.ts",
+          "sha256": "168d055a4c7466d89a789dcd689c41161dc9229a9f59612efa8c41a5358b098c"
+        },
+        {
+          "path": "fixtures/ts-python-sample/tests/test_sample.py",
+          "sha256": "a0ddbe38bb1593519d5827924a4cb19090a6d94e88921423cd29e21c79a7642d"
+        },
+        {
+          "path": "references/benchmark-harness.md",
+          "sha256": "e54ac0bbe02f8c3774c3cef540aaaa0278603c8c65441c77eb37c27ced6b64f3"
+        },
+        {
+          "path": "references/chat-first-workflows.md",
+          "sha256": "97d8c6cfb03a33ff0c0b956e8c3d0e061c6eb5cc0074847621f8b3a8ad7a2746"
+        },
+        {
+          "path": "references/evaluation-result-schema.md",
+          "sha256": "d28093191147b51c7a9d3d71715447f458229f0cb378e42b1ea7f6531db20245"
+        },
+        {
+          "path": "references/metric-pack-manifest.md",
+          "sha256": "6984750130bcc59468a3f7f941a52610c6b9503cb7a27814567289a8895a82c4"
+        },
+        {
+          "path": "references/observed-usage.md",
+          "sha256": "1fc5aadaaf65183b42a18d764dac579bb13cbd5f9dd27d46ea38394440b07783"
+        },
+        {
+          "path": "references/technical-design.md",
+          "sha256": "22516fc42598cf2a8f42d96533d0b34d269622018f5681ed055f8ffc99fe5e0d"
+        },
+        {
+          "path": "scripts/plugin-eval.js",
+          "sha256": "6013d9b280e3ca76de00f6269937650867d991ae6455fdd8d853b38c2382c563"
+        },
+        {
+          "path": "skills/evaluate-plugin/SKILL.md",
+          "sha256": "7941c0541ecdf57bae1846a783ddd11eb4bc3235b06a2b3ed5659380cf9b4c14"
+        },
+        {
+          "path": "skills/evaluate-plugin/agents/openai.yaml",
+          "sha256": "e41c985aa22339358f3342e052921f98c06e0b7d0f02688256c6246030779c5e"
+        },
+        {
+          "path": "skills/evaluate-skill/SKILL.md",
+          "sha256": "92697228260f93c79967607822b0d998f68ce742de9440df51426fb71f2d4d64"
+        },
+        {
+          "path": "skills/evaluate-skill/agents/openai.yaml",
+          "sha256": "c009da732f4cf3daab6335e14044fd7a7b08f759b749280ec6dfd7ed2a730a8f"
+        },
+        {
+          "path": "skills/improve-skill/SKILL.md",
+          "sha256": "9b407623e1c1d64d918d05e6ec6430234f687ff14b28c4f17a693d07d7711d36"
+        },
+        {
+          "path": "skills/improve-skill/agents/openai.yaml",
+          "sha256": "e3c19d0ade75d2209e3d61c73be2f82096aa100bd6f1e56d5ee0d406131ee09f"
+        },
+        {
+          "path": "skills/metric-pack-designer/SKILL.md",
+          "sha256": "cf1d5677a7308f24f3219b2132912f3d9859451b203f3086f3f87ff0e43c2e56"
+        },
+        {
+          "path": "skills/metric-pack-designer/agents/openai.yaml",
+          "sha256": "0b2a6fd5aee1f711ccb0128329fdd894f0ccf65a25423f50b3f925abec14dcb5"
+        },
+        {
+          "path": "skills/plugin-eval/SKILL.md",
+          "sha256": "07663cf8ef7c66d469d628bbca0de368d0578c8e7c7663a3dbc340d2cf6d772b"
+        },
+        {
+          "path": "skills/plugin-eval/agents/openai.yaml",
+          "sha256": "dfee403cf88fc819f736de7df54907ab088636423599b5b3421d95b788d72dc4"
+        },
+        {
+          "path": "src/cli.js",
+          "sha256": "b71d954f4ef13e3c8d3bc6f660bd1e695354419d0954046408ac2d2b5c111746"
+        },
+        {
+          "path": "src/index.js",
+          "sha256": "2abde4b4d22c803a8c2bc57a26d54fd115214f37180f6c560c17ec370c1a36d9"
+        },
+        {
+          "path": "src/core/analyze.js",
+          "sha256": "cba4973dfd65c273e647f7b390881378debb56b5216f8031d6153ecd597b0ee3"
+        },
+        {
+          "path": "src/core/baseline.js",
+          "sha256": "1826575aa57f699f00a38023924daf3b409838affb873c89cd000c3b9b81c80e"
+        },
+        {
+          "path": "src/core/benchmark-events.js",
+          "sha256": "eaa14f4f228edf76d0c66877a3e482a8273d624c48a01725493fdfb815ec7f90"
+        },
+        {
+          "path": "src/core/benchmark-workspace.js",
+          "sha256": "ae3a2c8b686cdd6db3d56350629a47e36d83a6818a90ae36f96ef37245ea6d0f"
+        },
+        {
+          "path": "src/core/benchmark.js",
+          "sha256": "61d9a840f798976660b75576a1fd24829403d080029f33b7f7d09a13539a9078"
+        },
+        {
+          "path": "src/core/budget.js",
+          "sha256": "1bf96bc4f743a6822720a934c5a84180a05f2d3a7f5c929ef3949ee87c6165bb"
+        },
+        {
+          "path": "src/core/compare.js",
+          "sha256": "c5104e9c0d0a57b1a47b327cb8351eca42f3feb44703591702c16d3d1a30f63a"
+        },
+        {
+          "path": "src/core/improvement-brief.js",
+          "sha256": "3a7afbb6ed846470012fac1a656bae5ce690c97980a43db3c6681871fceb8d96"
+        },
+        {
+          "path": "src/core/measurement-plan.js",
+          "sha256": "40dea776a26249dad0485af0b4b99093280cf2d8f03c83409d925267d69ba3e5"
+        },
+        {
+          "path": "src/core/metric-packs.js",
+          "sha256": "06722780614e0bafcd84d1be128b81b47df2133b3f63f1820c6d5392060fad3b"
+        },
+        {
+          "path": "src/core/observed-usage.js",
+          "sha256": "e4140122bfb68d8a3aa965f2a896fb4aec980eb50908e429f9ae44588c24dfc3"
+        },
+        {
+          "path": "src/core/presentation.js",
+          "sha256": "274beb483bee0c9960c0fa22b61748917b445d1417f9bfb5d2bea74860a9c6de"
+        },
+        {
+          "path": "src/core/schema.js",
+          "sha256": "dbafa3695bcd5843d8d8b29f506493b6936337989aa17d75c916512592af00c6"
+        },
+        {
+          "path": "src/core/scoring.js",
+          "sha256": "b604b95df63392ce09da9d0764c25bd1274d96ea10295aa0c6c4bf0bb6f0c827"
+        },
+        {
+          "path": "src/core/target.js",
+          "sha256": "35020e8232ed0e0508794de459064fe4a6edb2558065d6f4a8ca4a0f153af0cb"
+        },
+        {
+          "path": "src/core/workflow-guide.js",
+          "sha256": "50a4e259eea67936041c729c3d6584472d429ae0ac9a358502822610ff8e74b1"
+        },
+        {
+          "path": "src/evaluators/code.js",
+          "sha256": "33b66994a78a8bd9667b75792c538b82cc2968d053c7409bcc7adb07f11509bd"
+        },
+        {
+          "path": "src/evaluators/coverage.js",
+          "sha256": "c07cd3d8691b37af1333f52d8501e1aef067a78b76f59cf22c381eeea87dbcd5"
+        },
+        {
+          "path": "src/evaluators/plugin.js",
+          "sha256": "52acc1fdc7685f8fb10dca30b746ac3a4faf18ae7e421abbabf36fbd71d466b5"
+        },
+        {
+          "path": "src/evaluators/python.js",
+          "sha256": "9bc1e367711430e258bed376e9ad472a0b9ae90125cbea1c5df27f21831ba3b0"
+        },
+        {
+          "path": "src/evaluators/skill.js",
+          "sha256": "2900c16f0136c66bc713fa3dead3a5ca8f2810d628905c35834d25cd31785f19"
+        },
+        {
+          "path": "src/evaluators/typescript.js",
+          "sha256": "7554a0b564f46023b93b5ec9a7bc2d30c3f1488e420ab75dee26080d23af4bd3"
+        },
+        {
+          "path": "src/lib/files.js",
+          "sha256": "624bad2cc090697160bee172bacb3715a7f8cc8843247a585e8b47673d2dec67"
+        },
+        {
+          "path": "src/lib/frontmatter.js",
+          "sha256": "537c0adb94499f1bf91ecbb720fe9fe9b49c1ad08ce2c9bd5e823d7d1a67a611"
+        },
+        {
+          "path": "src/lib/tokens.js",
+          "sha256": "2180d310200b8f139046b3a59deb4621e4617f9d4459bf74afd4ef34bd2eb1e3"
+        },
+        {
+          "path": "src/renderers/html.js",
+          "sha256": "538cd6149a6699398f093769841ac3681bc9659a53936d35b6c84306bfb57c02"
+        },
+        {
+          "path": "src/renderers/index.js",
+          "sha256": "272c5e199972f5c38a415ba25a0ea8b5c69e88574d0a8cd0f9b474176763bbbe"
+        },
+        {
+          "path": "src/renderers/markdown.js",
+          "sha256": "5d146b3f6e1fd891ea7d7c40b90a96636098e1c61ce4af2ae9976ea37d2fa18a"
+        },
+        {
+          "path": "tests/plugin-eval.test.js",
+          "sha256": "f101cce8d62a7c5b74ded546bc40cfb9337c7827477623b84a2b538507150c9d"
+        }
+      ],
+      "archive": "sources.zip"
+    }
+  ],
+  "storage": "zip-original-paths-v1"
+}

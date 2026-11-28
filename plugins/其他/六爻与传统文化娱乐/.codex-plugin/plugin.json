@@ -1,0 +1,15 @@
+{
+  "name": "extra-liuyao-bagua",
+  "version": "1.0.0",
+  "description": "以传统文化娱乐方式解释八卦和原有排盘示例，说明简化算法与结果的不确定性。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "六爻与传统文化娱乐",
+    "shortDescription": "以传统文化娱乐方式解释八卦和原有排盘示例，说明简化算法与结果的不确定性。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

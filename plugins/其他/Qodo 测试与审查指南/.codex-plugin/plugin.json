@@ -1,0 +1,15 @@
+{
+  "name": "extra-qodo",
+  "version": "1.0.0",
+  "description": "参考已有 Qodo 资料准备测试和审查流程，分别核对本地检查与外部服务返回结果。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Qodo 测试与审查指南",
+    "shortDescription": "参考已有 Qodo 资料准备测试和审查流程，分别核对本地检查与外部服务返回结果。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

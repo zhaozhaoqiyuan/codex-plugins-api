@@ -1,0 +1,4 @@
+interface:
+  display_name: "Superpowers 开发流程技能"
+  short_description: "结合已有开发流程资料理解需求、实施改动和验证行为，保留用户授权与项目实际约束。"
+  default_prompt: "使用 $extra-superpowers:use-superpowers 按我的实际要求完成任务，核对结果与限制。"

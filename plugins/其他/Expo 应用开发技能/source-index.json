@@ -1,0 +1,72 @@
+{
+  "source": "expo",
+  "topics": [
+    {
+      "topic": "building-native-ui",
+      "path": "expo/skills/building-native-ui/SKILL.md",
+      "summary": "Complete guide for building beautiful apps with Expo Router. Covers fundamentals, styling, components, navigation, animations, patterns, and native tabs."
+    },
+    {
+      "topic": "codex-expo-run-actions",
+      "path": "expo/skills/codex-expo-run-actions/SKILL.md",
+      "summary": "Wire Expo projects into the Codex app with project-local run scripts and .codex/environments/environment.toml actions. Use when the user wants the Codex app Run button, build/run a"
+    },
+    {
+      "topic": "expo-api-routes",
+      "path": "expo/skills/expo-api-routes/SKILL.md",
+      "summary": "Guidelines for creating API routes in Expo Router with EAS Hosting"
+    },
+    {
+      "topic": "expo-cicd-workflows",
+      "path": "expo/skills/expo-cicd-workflows/SKILL.md",
+      "summary": "Helps understand and write EAS workflow YAML files for Expo projects. Use this skill when the user asks about CI/CD or workflows in an Expo or EAS context, mentions .eas/workflows/"
+    },
+    {
+      "topic": "expo-deployment",
+      "path": "expo/skills/expo-deployment/SKILL.md",
+      "summary": "Deploying Expo apps to iOS App Store, Android Play Store, web hosting, and API routes"
+    },
+    {
+      "topic": "expo-dev-client",
+      "path": "expo/skills/expo-dev-client/SKILL.md",
+      "summary": "Build and distribute Expo development clients locally or via TestFlight"
+    },
+    {
+      "topic": "expo-module",
+      "path": "expo/skills/expo-module/SKILL.md",
+      "summary": "Guide for writing Expo native modules and views using the Expo Modules API (Swift, Kotlin, TypeScript). Covers module definition DSL, native views, shared objects, config plugins, "
+    },
+    {
+      "topic": "expo-tailwind-setup",
+      "path": "expo/skills/expo-tailwind-setup/SKILL.md",
+      "summary": "Set up Tailwind CSS v4 in Expo with react-native-css and NativeWind v5 for universal styling"
+    },
+    {
+      "topic": "expo-ui-jetpack-compose",
+      "path": "expo/skills/expo-ui-jetpack-compose/SKILL.md",
+      "summary": "`@expo/ui/jetpack-compose` package lets you use Jetpack Compose Views and modifiers in your app."
+    },
+    {
+      "topic": "expo-ui-swift-ui",
+      "path": "expo/skills/expo-ui-swift-ui/SKILL.md",
+      "summary": "`@expo/ui/swift-ui` package lets you use SwiftUI Views and modifiers in your app."
+    },
+    {
+      "topic": "native-data-fetching",
+      "path": "expo/skills/native-data-fetching/SKILL.md",
+      "summary": "Use when implementing or debugging ANY network request, API call, or data fetching. Covers fetch API, React Query, SWR, error handling, caching, offline support, and Expo Router da"
+    },
+    {
+      "topic": "upgrading-expo",
+      "path": "expo/skills/upgrading-expo/SKILL.md",
+      "summary": "Guidelines for upgrading Expo SDK versions and fixing dependency issues"
+    },
+    {
+      "topic": "use-dom",
+      "path": "expo/skills/use-dom/SKILL.md",
+      "summary": "Use Expo DOM components to run web code in a webview on native and as-is on web. Migrate web code to native incrementally."
+    }
+  ],
+  "archive": "source-archive/sources.zip",
+  "reader": "scripts/read-source.ps1"
+}

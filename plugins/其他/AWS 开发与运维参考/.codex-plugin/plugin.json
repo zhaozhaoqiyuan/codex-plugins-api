@@ -1,0 +1,15 @@
+{
+  "name": "extra-aws-core",
+  "version": "1.0.0",
+  "description": "按具体 AWS 服务读取原有开发资料，编写项目代码并检查 CLI 身份、区域与执行结果。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "AWS 开发与运维参考",
+    "shortDescription": "按具体 AWS 服务读取原有开发资料，编写项目代码并检查 CLI 身份、区域与执行结果。",
+    "category": "Productivity"
+  },
+  "license": "MIT AND Apache-2.0"
+}

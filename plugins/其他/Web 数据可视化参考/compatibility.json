@@ -1,0 +1,16 @@
+{
+  "codex_api_mode": true,
+  "edition": "api-skill-adaptation",
+  "source_kind": "cached",
+  "source_plugin": "build-web-data-visualization",
+  "source_version": "0.1.21",
+  "required_at_plugin_start": [],
+  "optional_commands_on_use": [
+    "node"
+  ],
+  "service_or_platform_requirements": "交互页面运行需要其项目依赖；数据和可视化结果需要实际验证。",
+  "managed_apps_enabled": false,
+  "upstream_mcp_autostart": false,
+  "upstream_hooks_enabled": false,
+  "validation_scope": "Package structure, immutable source hashes, real Codex install and skills discovery. Service operations require their own runtime and credentials."
+}

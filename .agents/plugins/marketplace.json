@@ -411,6 +411,570 @@
         "authentication": "ON_USE"
       },
       "category": "Productivity"
+    },
+    {
+      "name": "extra-ai-video-merger",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/视频拼接与合成"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-career-future-mirror",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/职业规划与未来路径"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-douyin-download",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/抖音公开资料与下载"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-landing-page-generator",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/落地页设计与实现"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-liuyao-bagua",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/六爻与传统文化娱乐"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-minimax-docx",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/OpenXML 文档开发与模板"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-minimax-pdf",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/PDF 设计与表单参考"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-pptx-generator",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/PPTX 代码生成与编辑"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-skill-creator",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/技能编写与质量检查"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-video-understanding",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/视频字幕与资料分析"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-superdesign",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/Superdesign 设计技能"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-eczid-api-trust",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/API 信任证据检查"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-1password",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/1Password 接入与环境指南"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-aws-core",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/AWS 开发与运维参考"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-boltz-api-cli",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/Boltz 科研接口指南"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-build-ios-apps",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/iOS 应用开发参考"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-build-macos-apps",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/macOS 应用开发参考"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-build-web-apps",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/Web 应用开发技能"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-build-web-data-visualization",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/Web 数据可视化参考"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-circleci",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/CircleCI 流水线指南"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-cloudflare",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/Cloudflare 开发参考"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-coderabbit",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/CodeRabbit 审查接入指南"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-crowdstrike-falcon-foundry",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/Falcon Foundry 开发参考"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-crowdstrike-falcon-fusion",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/Falcon Fusion 工作流参考"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-expo",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/Expo 应用开发技能"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-game-studio",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/网页游戏开发技能"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-hyperframes",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/Hyperframes 动画开发参考"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-mixpanel-headless",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/Mixpanel 数据接口指南"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-ngs-analysis",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/测序分析工作流参考"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-nvidia",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/NVIDIA 计算与推理参考"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-plugin-eval",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/插件评估与行为检查"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-qodo",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/Qodo 测试与审查指南"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-remotion",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/Remotion 视频开发参考"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-sentry",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/Sentry 排错接口指南"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-superpowers",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/Superpowers 开发流程技能"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-temporal",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/Temporal 工作流开发参考"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-test-android-apps",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/Android 应用测试参考"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-twilio-developer-kit",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/Twilio 通信开发参考"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-zotero",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/Zotero 文献管理技能"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-vercel",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/Vercel 开发与部署参考"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-supabase",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/Supabase 数据库开发参考"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-posthog",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/PostHog 产品分析参考"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-native-documents",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/原生 Word 文档技能适配"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-native-pdf",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/原生 PDF 文件技能适配"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-native-presentations",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/原生 PPT 文件技能适配"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-native-spreadsheets",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/原生表格文件技能适配"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "extra-mattpocock-remainder",
+      "source": {
+        "source": "local",
+        "path": "./plugins/其他/Matt 工程技能补充"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
     }
   ]
 }

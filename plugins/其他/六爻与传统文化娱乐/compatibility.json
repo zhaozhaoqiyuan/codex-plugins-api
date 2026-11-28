@@ -1,0 +1,16 @@
+{
+  "codex_api_mode": true,
+  "edition": "api-skill-adaptation",
+  "source_kind": "local",
+  "source_plugin": "liuyao-bagua",
+  "source_version": null,
+  "required_at_plugin_start": [],
+  "optional_commands_on_use": [
+    "python"
+  ],
+  "service_or_platform_requirements": "原 scripts/liuyao.py 已保留，可在阅读后作为简化示例执行。它不含完整节气历法和专业排盘校准，输出不能作为准确历法或确定未来事实。根据用户要求讨论传统文化和娱乐解读，不用命理替代医疗、财务或其他现实决策。只使用用户愿意提供的出生信息。",
+  "managed_apps_enabled": false,
+  "upstream_mcp_autostart": false,
+  "upstream_hooks_enabled": false,
+  "validation_scope": "Package structure, immutable source hashes, real Codex install and skills discovery. Service operations require their own runtime and credentials."
+}

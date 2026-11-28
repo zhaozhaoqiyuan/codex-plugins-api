@@ -1,0 +1,4 @@
+interface:
+  display_name: "Qodo 测试与审查指南"
+  short_description: "参考已有 Qodo 资料准备测试和审查流程，分别核对本地检查与外部服务返回结果。"
+  default_prompt: "使用 $extra-qodo:use-qodo 按我的实际要求完成任务，核对结果与限制。"

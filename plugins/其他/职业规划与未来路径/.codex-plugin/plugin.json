@@ -1,0 +1,15 @@
+{
+  "name": "extra-career-future-mirror",
+  "version": "1.0.0",
+  "description": "结合用户经历比较职业路径，生成行动计划、未来来信或可查看的本地报告。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "职业规划与未来路径",
+    "shortDescription": "结合用户经历比较职业路径，生成行动计划、未来来信或可查看的本地报告。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,16 @@
+{
+  "codex_api_mode": true,
+  "edition": "api-skill-adaptation",
+  "source_kind": "cached",
+  "source_plugin": "build-web-apps",
+  "source_version": "0.1.2",
+  "required_at_plugin_start": [],
+  "optional_commands_on_use": [
+    "node"
+  ],
+  "service_or_platform_requirements": "按用户项目锁文件准备依赖；支付和后端服务使用用户自己的服务配置。",
+  "managed_apps_enabled": false,
+  "upstream_mcp_autostart": false,
+  "upstream_hooks_enabled": false,
+  "validation_scope": "Package structure, immutable source hashes, real Codex install and skills discovery. Service operations require their own runtime and credentials."
+}

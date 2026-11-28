@@ -1,0 +1,15 @@
+{
+  "name": "extra-video-understanding",
+  "version": "1.0.0",
+  "description": "根据真实字幕、章节和可访问的视频资料整理摘要与时间线，区分内容证据和元数据。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "视频字幕与资料分析",
+    "shortDescription": "根据真实字幕、章节和可访问的视频资料整理摘要与时间线，区分内容证据和元数据。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

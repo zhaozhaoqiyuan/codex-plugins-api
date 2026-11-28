@@ -1,0 +1,15 @@
+{
+  "name": "extra-crowdstrike-falcon-fusion",
+  "version": "1.0.0",
+  "description": "参考原有 Fusion 文档编写和检查工作流，区分配置草稿、部署与真实执行结果。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Falcon Fusion 工作流参考",
+    "shortDescription": "参考原有 Fusion 文档编写和检查工作流，区分配置草稿、部署与真实执行结果。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

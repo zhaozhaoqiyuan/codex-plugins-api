@@ -1,0 +1,16 @@
+{
+  "codex_api_mode": true,
+  "edition": "api-skill-adaptation",
+  "source_kind": "local",
+  "source_plugin": "minimax-docx",
+  "source_version": null,
+  "required_at_plugin_start": [],
+  "optional_commands_on_use": [
+    "dotnet"
+  ],
+  "service_or_platform_requirements": "先按任务选择原稿中的 .NET/OpenXML、模板或 PDF 转换路线，读取相应 Samples 和 csproj。检查 .NET SDK 与所需 NuGet 依赖后，在工作区副本编写/执行；不自动运行原环境 setup 脚本。可使用实际存在的本地 Word 工具或标准 python-docx 作为替代，说明差异。保存新文件并检查段落、表格、样式和渲染；不能把成功生成当作视觉检查完成。",
+  "managed_apps_enabled": false,
+  "upstream_mcp_autostart": false,
+  "upstream_hooks_enabled": false,
+  "validation_scope": "Package structure, immutable source hashes, real Codex install and skills discovery. Service operations require their own runtime and credentials."
+}

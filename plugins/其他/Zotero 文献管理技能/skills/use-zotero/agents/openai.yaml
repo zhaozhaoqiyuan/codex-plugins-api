@@ -1,0 +1,4 @@
+interface:
+  display_name: "Zotero 文献管理技能"
+  short_description: "通过已有 Zotero 本地脚本检查服务、整理文献与导出引用，区分检索和资料库写入。"
+  default_prompt: "使用 $extra-zotero:use-zotero 按我的实际要求完成任务，核对结果与限制。"

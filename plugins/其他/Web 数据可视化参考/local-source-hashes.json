@@ -1,0 +1,667 @@
+{
+  "sources": [
+    {
+      "source": "build-web-data-visualization",
+      "files": [
+        {
+          "path": ".codex-plugin/plugin.json",
+          "sha256": "fa1f5586afcfdfa8fa58d249fe852efd8103057d30f6c5d4009ce90e83b225a9"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "0cd06e0187d59d495805358e488a9e2a724eac82a3a6bfe692b1c29860723cf1"
+        },
+        {
+          "path": "assets/app-icon.svg",
+          "sha256": "98cb142b8fcff83824dd96eb86b66796546b583099947a1dd85588e3ab586a72"
+        },
+        {
+          "path": "assets/data-visualization-small.svg",
+          "sha256": "38e6f859e1a39bc665d1fa209bcbfa3d8ad2aaf94d369f176c7dc04228034c51"
+        },
+        {
+          "path": "assets/templates/accessibility-review-checklist.md",
+          "sha256": "0ff1b98e7ebdec9cf3ac0911f777d0218ff1b68312e508fb7fbed56a26d27daf"
+        },
+        {
+          "path": "assets/templates/advanced-interactive-visualization-contract.md",
+          "sha256": "62017546179ec51558f6c1aa09283abeb35b1faa1f8ba7c2bb7a09de1a2318be"
+        },
+        {
+          "path": "assets/templates/chart-brief.md",
+          "sha256": "edc7969993dadeb89aea0e10827768822bfa8d18db1ff0921a16fe9a1c7c7b15"
+        },
+        {
+          "path": "assets/templates/critique-checklist.md",
+          "sha256": "bb7e7c0d90ad2f07d7b9d224d85c7f8e358b71ad2ac18eb23f440d992156dd97"
+        },
+        {
+          "path": "assets/templates/editorial-evaluation-rubric.md",
+          "sha256": "930c65aae9e8a4db75c48cd1574f67046f2eb63d1c4251661fb67b31efa9f23e"
+        },
+        {
+          "path": "assets/templates/editorial-infographic-brief.md",
+          "sha256": "df96fe3b5148f1340b352285a9ab01f5a9c703fa4685e4f1637c706f63e3bd84"
+        },
+        {
+          "path": "assets/templates/editorial-infographic-examples.md",
+          "sha256": "fc61dbaf63efbc19789ca612e632f7b418605e7776f19ede2a777e73f9bbcdb0"
+        },
+        {
+          "path": "assets/templates/export-checklist.md",
+          "sha256": "1df4d1de2c509573c375b1dc499c1b0a93d5f67aeaf701708574a03850dce73a"
+        },
+        {
+          "path": "assets/templates/html-report-starter.html",
+          "sha256": "d2508f1d132639ec1970b1e3d2ada9d23d0c4412e09a085f814114586d1545f7"
+        },
+        {
+          "path": "assets/templates/human-visual-review-checklist.md",
+          "sha256": "56ac88d7ae28eb78193e6f27f5efd0c792e7404cacead88953c968539af0de60"
+        },
+        {
+          "path": "assets/templates/image-generation-visual-asset-brief.md",
+          "sha256": "0e1f7652e1725c868867c158cd49e39a0c2d8ab74bb55d6565d72dbe5b1c8642"
+        },
+        {
+          "path": "assets/templates/interactive-editorial-storyboard.md",
+          "sha256": "032910faf1002b838b18e2b13a3dd9c5223691873736ed8ef355e875a8c0abff"
+        },
+        {
+          "path": "assets/templates/interactive-uml-test-plan.md",
+          "sha256": "d7c7a653ed204507846dd01804fe4f091b3ab1d99e6987ad932f0792b072dc7e"
+        },
+        {
+          "path": "assets/templates/live-dashboard-review-checklist.md",
+          "sha256": "4178c912bc48f74e6def8241fd4237ab4dfece96dffeaef6aaa40718a613ba56"
+        },
+        {
+          "path": "assets/templates/playwright-pdf-starter.ts",
+          "sha256": "18b3e270804d2dbbc5051b60c25958e2900ab70294f217a4747539076490845c"
+        },
+        {
+          "path": "assets/templates/playwright-starters.test.ts",
+          "sha256": "42d846654504042df4553e8314c9beb53ce649ff28d135fd9163929bd0a52f96"
+        },
+        {
+          "path": "assets/templates/playwright-visual-regression-starter.ts",
+          "sha256": "d617cba68762fc92eb221b0020acbe972f2ec64ad6b246a343c620090fd56555"
+        },
+        {
+          "path": "assets/templates/uml-diagram-brief.md",
+          "sha256": "21b0917e7f62fb147fac8c8e6d1b8545921c592e45e487d673b1106f9c4f5fc3"
+        },
+        {
+          "path": "assets/templates/visual-design-contract.md",
+          "sha256": "40b6e012c53c4323e09fd153f6dd2ecfaad81409fa41a2105110aaf867a5f89c"
+        },
+        {
+          "path": "assets/templates/visualization-test-plan.md",
+          "sha256": "9a995e1bd56fcecf6f74aca560a4903e3bf458bf601c98442fe58effc17d96e3"
+        },
+        {
+          "path": "references/foundations/art-directed-interactive-visual-stories.md",
+          "sha256": "927758cffabe100ae3f1c5b76567a70786ad70a311887e614cb731ad64e11282"
+        },
+        {
+          "path": "references/foundations/domain-contextual-surfaces.md",
+          "sha256": "d132246b11d9688de098cf243a0dcdabb61dc43b9637c3de7ce4a53c5f650527"
+        },
+        {
+          "path": "references/foundations/editorial-infographic-system.md",
+          "sha256": "da524de369368ab265d769930c60b38e8ec05a7fc9b7225d685823a0cccc343f"
+        },
+        {
+          "path": "references/foundations/embedded-visualization-self-use.md",
+          "sha256": "c31942e184bcdabc77578e265f6c75af6186f9a26ca1fc4f718f8c060e0cc9b1"
+        },
+        {
+          "path": "references/foundations/fictional-data-story-simulation.md",
+          "sha256": "e31af4a2126cfc083079516270f803ca6432f47c26e4226f3946624730543442"
+        },
+        {
+          "path": "references/foundations/implementation-design-and-tradeoffs.md",
+          "sha256": "797610a27b5f79374b5e63484e25e3c8553bd9385cd733c1b0ad93009b361ff2"
+        },
+        {
+          "path": "references/foundations/interaction-models-and-progressive-disclosure.md",
+          "sha256": "356cdf7b80334edc9813b450ee7d3ad652190e004f2e47fd2d787c8b3898eea8"
+        },
+        {
+          "path": "references/foundations/layout-hierarchy-and-self-explanatory-ux.md",
+          "sha256": "5fb5b4a4ab6f0bcfddde2f26f4501665a04c8edba005df95b6d82b50eb1bd175"
+        },
+        {
+          "path": "references/foundations/meaning-preserving-visual-design-workflow.md",
+          "sha256": "8158b212cee78b1a99d2d04ed72018d2cacb343a5a9a53978b2c7309ecc81f36"
+        },
+        {
+          "path": "references/foundations/mobile-first-responsive-visualization.md",
+          "sha256": "e05753145073fb154ffb43ee2b965a436fb7349e45729773e8854f6488c97e3f"
+        },
+        {
+          "path": "references/foundations/operational-visualization-workspaces.md",
+          "sha256": "b73fd02fca3289b3d35356a4f63828af0f179440f4706680f899312847d605ed"
+        },
+        {
+          "path": "references/foundations/perception-color-and-encoding.md",
+          "sha256": "dc9e4a0f8e70023fddc5b72d165d05f9badf2c18985e7de32122693080176f2d"
+        },
+        {
+          "path": "references/foundations/sensitive-geopolitical-and-humanitarian-stories.md",
+          "sha256": "682351e5d4cdd4dc953c973902d8138755462d9ba3299295363315949913018a"
+        },
+        {
+          "path": "references/foundations/shareable-state-and-persistence.md",
+          "sha256": "404c37acbbc69975ebd22966c89e9273ecbc46c42a53d08ddaf996f9cb603ac6"
+        },
+        {
+          "path": "references/foundations/storytelling-annotation-and-critique.md",
+          "sha256": "dfae9083a448292aef7f7c5b77da0a61e902334e94fb98cb482a52a6ef5c2a1d"
+        },
+        {
+          "path": "references/foundations/task-abstraction-and-chart-selection.md",
+          "sha256": "7c6356f6a5e997c27f8597b7984bd2f83f83e96c9bb7236e27d2faa1bbbcf8fc"
+        },
+        {
+          "path": "references/foundations/theory-and-principles.md",
+          "sha256": "9cc457cd935268a2a61cfd744005f76b51b27587984033abd36b1770e57bb52f"
+        },
+        {
+          "path": "references/source-index/export-and-automation-sources.md",
+          "sha256": "da941ce3f624b9df2173977308286b52fde0ae337f0f815d3786de6416209abc"
+        },
+        {
+          "path": "references/source-index/official-implementation-docs.md",
+          "sha256": "c8ff1c9180b8098a069dc41b67d261456136733703169196488e70464b48d552"
+        },
+        {
+          "path": "references/source-index/practitioner-guides.md",
+          "sha256": "f3e11e16c1e1736257cafbab60c4ac8c58ef5580f3c9432000fae032dfa06c06"
+        },
+        {
+          "path": "references/source-index/theory-books-and-papers.md",
+          "sha256": "a9487b804760ea451dcfebab2fce9e2724353d5098077dd79eef2e14e3e10a7a"
+        },
+        {
+          "path": "skills/accessibility-and-inclusive-visualization/SKILL.md",
+          "sha256": "4b027cdceb71903dc24f9b4323344a77390fdf312fe4aeb0d2d4dd0f9628742a"
+        },
+        {
+          "path": "skills/accessibility-and-inclusive-visualization/agents/openai.yaml",
+          "sha256": "1b8f2e3a49fd1fa114c8bff7c1a63a0f2729a7da0e846fd1d14968f063ed299e"
+        },
+        {
+          "path": "skills/accessibility-and-inclusive-visualization/references/color-contrast-and-redundant-encoding.md",
+          "sha256": "6ab6a1130cd74c1d22d8623b70d7d1c6e7eac4d960d655f80302aa87e5fe26bc"
+        },
+        {
+          "path": "skills/accessibility-and-inclusive-visualization/references/keyboard-screen-reader-and-export.md",
+          "sha256": "aa38666891fa26919e6ec58a45c73bb7ad732ef80b0dc107e06bc9cc5c246219"
+        },
+        {
+          "path": "skills/accessibility-and-inclusive-visualization/references/testing-and-review-workflow.md",
+          "sha256": "d4522023a78046c12da5d90e421e21f8e97d0414f0b0c903e14eea31397b9d54"
+        },
+        {
+          "path": "skills/accessibility-and-inclusive-visualization/references/text-alternatives-and-complex-images.md",
+          "sha256": "ce96fe399132d6ee75b9cf9ce0046d02fada806feb279d67726d36669a7f5f3b"
+        },
+        {
+          "path": "skills/canvas2d-data-visualization/SKILL.md",
+          "sha256": "84818b1115021ef92305dd5a602553b7d2980ba5b512a9f356391e3b62798f30"
+        },
+        {
+          "path": "skills/canvas2d-data-visualization/agents/openai.yaml",
+          "sha256": "07fb980562d82e51ff16576921c25036dde36fd4af9ea271cafc771ba3d46813"
+        },
+        {
+          "path": "skills/canvas2d-data-visualization/references/high-density-interaction.md",
+          "sha256": "446c5455d4eef2c9597183b37f3ff31deb5860466589aec76f7a0cdfe17ec70b"
+        },
+        {
+          "path": "skills/canvas2d-data-visualization/references/performance-playbook.md",
+          "sha256": "c544a6da64c08fb6af221e3c192fedc13552cfab75c27709989498fd4844c6e0"
+        },
+        {
+          "path": "skills/canvas2d-data-visualization/references/rendering-architecture.md",
+          "sha256": "ad4e573e95ccfc9c9183d31fef157c172db514fc8820100f03aa248683cfcd9a"
+        },
+        {
+          "path": "skills/canvas2d-data-visualization/references/sparklines-and-microcharts.md",
+          "sha256": "9f2ae8ebd3b465cfd76577051485958d34f91ff31bc8ac5d7aa2704a043fcbff"
+        },
+        {
+          "path": "skills/d3-data-visualization/SKILL.md",
+          "sha256": "1c735a00399eef9f63774f692a13c024380a331a44b1076ba72d440510f22b8f"
+        },
+        {
+          "path": "skills/d3-data-visualization/agents/openai.yaml",
+          "sha256": "ce24dc3c9700385c4f43d20f7181a41edaa0789e86be491b910d24890ffd7825"
+        },
+        {
+          "path": "skills/d3-data-visualization/references/d3-architecture-patterns.md",
+          "sha256": "7a529a88ee49081fc1568e59c228ac2c453afebf3622a31cc865b967e0e157dd"
+        },
+        {
+          "path": "skills/d3-data-visualization/references/d3-interaction-and-annotation.md",
+          "sha256": "c56cac1952fff486fde6f9ecce29350bc3e452d40d3fd6a174bbbc446e07dd29"
+        },
+        {
+          "path": "skills/d3-data-visualization/references/d3-module-map.md",
+          "sha256": "568a7e820832ae9848d4ba611393364dda08de6752dc847942df937f68ff4a50"
+        },
+        {
+          "path": "skills/d3-data-visualization/references/d3-pitfalls-and-scale-limits.md",
+          "sha256": "c6549e4e830f23c509d1d44f7b3b1b9fe3452bdf56f0e6ec7fc0919b587dff2b"
+        },
+        {
+          "path": "skills/d3-data-visualization/references/svg-polish-and-crispness.md",
+          "sha256": "727bc35a943eef3ea85d5b4dbd4e7050e95d7add1ca0ddc32f1d0dee2b5f6d9b"
+        },
+        {
+          "path": "skills/dashboards-and-real-time-visualization/SKILL.md",
+          "sha256": "564c20838617d3fa2e7fb93419af553035e7683f4f7350f7ecdafb4fb4fd0ab1"
+        },
+        {
+          "path": "skills/dashboards-and-real-time-visualization/agents/openai.yaml",
+          "sha256": "32841b2091d81343c32476a6b5eff12b3b0ca4eedb51d4ccae065d9a76a50a81"
+        },
+        {
+          "path": "skills/dashboards-and-real-time-visualization/references/interaction-patterns.md",
+          "sha256": "b1669995d23180b1d4fe8a1c0439cf7429b007448bd780535e96883d98a7620c"
+        },
+        {
+          "path": "skills/dashboards-and-real-time-visualization/references/monitoring-vs-analysis.md",
+          "sha256": "74617f1966f0a43ffb93f3e0cd811785f0fe4f0cbdb6115cf38ce2a24a5d9088"
+        },
+        {
+          "path": "skills/dashboards-and-real-time-visualization/references/performance-and-degradation.md",
+          "sha256": "42af329d82f39fa2560c5117b811acaa3e821261d6b0961509aaa7352c06e960"
+        },
+        {
+          "path": "skills/dashboards-and-real-time-visualization/references/streaming-data-pipelines.md",
+          "sha256": "d79e5eea6f7e3750a7dbcd39bd830b0180499fc0d49a91d654eab88ceea56b91"
+        },
+        {
+          "path": "skills/data-visualization/SKILL.md",
+          "sha256": "6e71d7fc7976d4949f77eb57cc6e2557bd8fc07cf513a793bc6a8d4b88f88b66"
+        },
+        {
+          "path": "skills/data-visualization/agents/openai.yaml",
+          "sha256": "6420d8d01789d58432f92797605357da448d84db997d56b3e2f8328eab57900a"
+        },
+        {
+          "path": "skills/data-visualization/references/default-stack-selection.md",
+          "sha256": "9df0c1ec0078d32b98bb118af6a97579948ecffed2b5c23e90746f456533c849"
+        },
+        {
+          "path": "skills/data-visualization/references/prompt-routing-examples.md",
+          "sha256": "bdc5016773a2068ae352f68d0b02e0b1244e4ef7eb0d5ebbf0109244745ab6b8"
+        },
+        {
+          "path": "skills/data-visualization/references/route-by-problem.md",
+          "sha256": "a36cf15c08d926ea20718a8ee6d394e0437871278a1589cdde3577e41e88e21b"
+        },
+        {
+          "path": "skills/gantt-chart-visualization/SKILL.md",
+          "sha256": "a0dab154479273473e298ce1790226a493aee0ca92f6c75caab1f3f1e375d299"
+        },
+        {
+          "path": "skills/gantt-chart-visualization/agents/openai.yaml",
+          "sha256": "089e160998052fd4432385cd12b462032dc9b43bfbf1caf0ba0b20709d88cf1d"
+        },
+        {
+          "path": "skills/gantt-chart-visualization/references/gantt-accessibility-export-and-testing.md",
+          "sha256": "e8961dd1959ca76e413513ac5dc4632edab60e774210d42660438cb36270b2c4"
+        },
+        {
+          "path": "skills/gantt-chart-visualization/references/gantt-api-and-export-format-ingestion.md",
+          "sha256": "ea49436fc5642c455e91bb3fd4666c54ba1a753cd72f8fb88899d85e804a2da5"
+        },
+        {
+          "path": "skills/gantt-chart-visualization/references/gantt-chart-design-and-use-cases.md",
+          "sha256": "b371900cdb06db09191ee1adbc730f40f8fbcb416cef89a9a271dc6f17e6e04c"
+        },
+        {
+          "path": "skills/gantt-chart-visualization/references/gantt-data-contracts-and-integrations.md",
+          "sha256": "8b876a192dcf5c3a02eb832199b0cf36ba7425e862afec3083b0634d28ff53b5"
+        },
+        {
+          "path": "skills/gantt-chart-visualization/references/gantt-interaction-patterns.md",
+          "sha256": "bbd4a9c8a067f52b671f706e74183922da53d1ce6c04ca818f2985f23f5a8311"
+        },
+        {
+          "path": "skills/gantt-chart-visualization/references/gantt-performance-and-rendering.md",
+          "sha256": "200788ba24647d43721cdddba89aee49a8567cb4bb33d54795daeb93e4e9f3ed"
+        },
+        {
+          "path": "skills/geospatial-and-cartographic-visualization/SKILL.md",
+          "sha256": "18f5cf852b8a2d635a8198ba0b7da69118860d66c9755ef3108d476bfa8be0ee"
+        },
+        {
+          "path": "skills/geospatial-and-cartographic-visualization/agents/openai.yaml",
+          "sha256": "8aade0bd575fbbba3211cb925fe96d2bc3e34a8a9cc2c74a0ad61eeeae9ddf2e"
+        },
+        {
+          "path": "skills/geospatial-and-cartographic-visualization/references/adaptive-basemaps-and-layer-stacks.md",
+          "sha256": "944e03714bcb7f5df16b7a98672e2e9798abcb6acfa761d64b3c01882b4548b5"
+        },
+        {
+          "path": "skills/geospatial-and-cartographic-visualization/references/choropleths-symbols-and-flows.md",
+          "sha256": "fa76243e5e59b37edb31cc176e3f682780457c9ccd715f2512f052dc9372eeb7"
+        },
+        {
+          "path": "skills/geospatial-and-cartographic-visualization/references/deckgl-d3-geo-stack-selection.md",
+          "sha256": "3bc37a0b752d136cc4187f7e252fedec39be04b2c9448b64f73333caaa826f21"
+        },
+        {
+          "path": "skills/geospatial-and-cartographic-visualization/references/map-or-not.md",
+          "sha256": "dbb7b9043b7e7fbe30286641d0599562525b9f7f6a301746dbea5a51754fa079"
+        },
+        {
+          "path": "skills/geospatial-and-cartographic-visualization/references/multiscale-symbols-and-zoom-behavior.md",
+          "sha256": "57ceac09d7b7e96e0a3ac2782dca95d0ff2939b82ee19b51ed9219f2881b4363"
+        },
+        {
+          "path": "skills/geospatial-and-cartographic-visualization/references/point-overlap-strategies.md",
+          "sha256": "645b0f658b8923dc69898441246394be3afe26e01fba695be0fad4114b6a376c"
+        },
+        {
+          "path": "skills/geospatial-and-cartographic-visualization/references/projections-and-normalization.md",
+          "sha256": "9a3121e391d5193e65895672b8df7f94fa77d6a27b5f2f88c0cdd4fb881f9e7f"
+        },
+        {
+          "path": "skills/geospatial-and-cartographic-visualization/references/slippy-map-and-product-stack-selection.md",
+          "sha256": "43e4a7dc8cac2bb67a471273fedf1cf494fc04f669d10b405d262592266a372c"
+        },
+        {
+          "path": "skills/geospatial-and-cartographic-visualization/references/source-method-and-coordinate-ledger.md",
+          "sha256": "cc5550c586f744702e035932264ae7aa11ef4216f03e1ebc6a663cac89ba6ee1"
+        },
+        {
+          "path": "skills/grammar-of-graphics-and-declarative-visualization/SKILL.md",
+          "sha256": "0bec7b4ae2a2a3eda9ad462370ffb642dad4d520b5380cea36fe67c5bab5cbfd"
+        },
+        {
+          "path": "skills/grammar-of-graphics-and-declarative-visualization/agents/openai.yaml",
+          "sha256": "112137496a8e9d5cfc0acae22d3966a9ab24f79c5d6d5e2587a63da64d52987e"
+        },
+        {
+          "path": "skills/grammar-of-graphics-and-declarative-visualization/references/observable-plot.md",
+          "sha256": "e1888b3aacf49cc520b94f6a36800b450d89e12dc00ce8a95e507e27c59a7aad"
+        },
+        {
+          "path": "skills/grammar-of-graphics-and-declarative-visualization/references/vega-lite-and-vega.md",
+          "sha256": "4690be0ea3fa6674f39ce5433f66cd83c1860764783dacfa7e8ae542c7ed75fb"
+        },
+        {
+          "path": "skills/grammar-of-graphics-and-declarative-visualization/references/when-to-stay-declarative.md",
+          "sha256": "5d957e5169f25ed0c4e86c9209e956fdf17668e1fd4094d39ffc56cace591edf"
+        },
+        {
+          "path": "skills/node-link-and-diagram-layout/SKILL.md",
+          "sha256": "3da1d3c598ad9298ca49f8728d816490d542ca5eed2fe204e2790cb693fe5ece"
+        },
+        {
+          "path": "skills/node-link-and-diagram-layout/agents/openai.yaml",
+          "sha256": "c7d06941b8e8c13aee5c00fa80f61aba78a40203d102bd5581fc0345e9c2632e"
+        },
+        {
+          "path": "skills/node-link-and-diagram-layout/references/algorithm-selection.md",
+          "sha256": "098f7577a92749c8123c6a22760787a9c37db99671ead2fd968c2ca0de3ddd5f"
+        },
+        {
+          "path": "skills/node-link-and-diagram-layout/references/layered-tree-force-and-radial-layouts.md",
+          "sha256": "cd7097643459331624a98ede1c05584763d5b7105dd810eff4ffe93f93d1c3c3"
+        },
+        {
+          "path": "skills/node-link-and-diagram-layout/references/routing-overlap-and-quality.md",
+          "sha256": "d29e05bf19f27ec4cb9d66f502f1cfa17bd55fe19f309f882256ee792c3be2d5"
+        },
+        {
+          "path": "skills/react-and-nextjs-data-visualization/SKILL.md",
+          "sha256": "95326e7c73c15919e60615314805197b52613fff167eecabecdba191230db7f8"
+        },
+        {
+          "path": "skills/react-and-nextjs-data-visualization/agents/openai.yaml",
+          "sha256": "c1984b51b0f071d0bf1280bf5761927306e31647dc342e13eba035cff5b1f754"
+        },
+        {
+          "path": "skills/react-and-nextjs-data-visualization/references/d3-canvas-and-grammar-in-react.md",
+          "sha256": "2605f7fd0eb6be65a32ef5e8a6b5aad8c44507eabb5c0251fd42ad40ba752ba2"
+        },
+        {
+          "path": "skills/react-and-nextjs-data-visualization/references/lazy-loading-ssr-and-bundle-strategy.md",
+          "sha256": "bcf24af3ab4861dd2114be3b3fc3ac940bf2f0b43d39fb2b6d162d4c6a8679f0"
+        },
+        {
+          "path": "skills/react-and-nextjs-data-visualization/references/nextjs-client-server-boundaries.md",
+          "sha256": "8d197cec7fe0d51f18186227b203e8c528b92f210d63e6c07a539ac5a60fccc1"
+        },
+        {
+          "path": "skills/react-and-nextjs-data-visualization/references/react-component-patterns.md",
+          "sha256": "2904b91a7381f57c3000f87655cfd2d2cd47da8b359ebff513b0348c01c9ee2b"
+        },
+        {
+          "path": "skills/reports-pdfs-and-slide-automation/SKILL.md",
+          "sha256": "9acd03be0694d3b5b88edd1d8571d54a6507f65665e20d98689543139ec9ead4"
+        },
+        {
+          "path": "skills/reports-pdfs-and-slide-automation/agents/openai.yaml",
+          "sha256": "b92bbe78a967685ffbf2e0e317df7f0aa60d9e574eb467c0d9f3c2d5413ec925"
+        },
+        {
+          "path": "skills/reports-pdfs-and-slide-automation/references/document-embedding-and-regeneration.md",
+          "sha256": "10e8985a9a9e502f8d5774c3318629cc315db1ecc7beaa20898fbbf2852d4a91"
+        },
+        {
+          "path": "skills/reports-pdfs-and-slide-automation/references/pdf-generation-paths.md",
+          "sha256": "b415fec0808163f35ce398e30cd29b587c5e58baf4035553dda9e1295450c125"
+        },
+        {
+          "path": "skills/reports-pdfs-and-slide-automation/references/powerpoint-and-google-slides.md",
+          "sha256": "0c8c980b003923ff0a42c337b500d3dca1f12a3eb0a666da7b73f49d5547b458"
+        },
+        {
+          "path": "skills/reports-pdfs-and-slide-automation/references/report-structure-and-figure-packaging.md",
+          "sha256": "15321883cb37001f3f3fc054c01f899ca3a10a7c04c00335a743633f917586b4"
+        },
+        {
+          "path": "skills/scrollytelling-and-parallax-data-visualization/SKILL.md",
+          "sha256": "edfcb78d543d4d80d470f390446d65951179d07e13ada03cdd4bc3d77678eafe"
+        },
+        {
+          "path": "skills/scrollytelling-and-parallax-data-visualization/agents/openai.yaml",
+          "sha256": "d7989948f606f277be20ca87797d9447bf07a6fc4162439de83106be8cfabc56"
+        },
+        {
+          "path": "skills/scrollytelling-and-parallax-data-visualization/references/accessibility-testing-and-review.md",
+          "sha256": "0362f2188e249c2f13d8241fd3ae967f0aea683ff13971b15a4c9d3c6a16e2d2"
+        },
+        {
+          "path": "skills/scrollytelling-and-parallax-data-visualization/references/implementation-and-performance.md",
+          "sha256": "43b76815f64cc9e8b30dfe1045d6c15a5320477e465a379e74eb93ef016d6884"
+        },
+        {
+          "path": "skills/scrollytelling-and-parallax-data-visualization/references/story-patterns-and-scene-contracts.md",
+          "sha256": "734064c0c1e9f26f855aa21d57ce9aa97f40a344836dfc64e7089f2d957f4b6a"
+        },
+        {
+          "path": "skills/statistical-and-uncertainty-visualization/SKILL.md",
+          "sha256": "544542158d7b2302ca34f8d992349b4048d106b30b238bf7184a57c457f95b3a"
+        },
+        {
+          "path": "skills/statistical-and-uncertainty-visualization/agents/openai.yaml",
+          "sha256": "10fbb58248a6f081b5e32abdc472223354e497752dc28a95b041d7a5370d7c72"
+        },
+        {
+          "path": "skills/statistical-and-uncertainty-visualization/references/distribution-and-summary-choices.md",
+          "sha256": "26affdb4a95240c552c2490a5975b78c72bdfb6ee67258b1e9a04ae4a95a0332"
+        },
+        {
+          "path": "skills/statistical-and-uncertainty-visualization/references/experimental-and-analytical-pitfalls.md",
+          "sha256": "78d31f77bd3184f9fb412d174f7345a715c50947b82b37acc705531439bf6536"
+        },
+        {
+          "path": "skills/statistical-and-uncertainty-visualization/references/missingness-and-confidence.md",
+          "sha256": "0f652c50120eecb93050aea6b41c7608ce3ab81f8d8dfc76424d609c652f3226"
+        },
+        {
+          "path": "skills/statistical-and-uncertainty-visualization/references/uncertainty-encodings.md",
+          "sha256": "1f33fce422111308f469c3f917d0e04251b4baf08d10928ae709a4c25af18944"
+        },
+        {
+          "path": "skills/testing-data-visualizations/SKILL.md",
+          "sha256": "fba1423c24dac1f401c76d85cbc39d7b354bd2fb18cc9055d62798e6cca6d28e"
+        },
+        {
+          "path": "skills/testing-data-visualizations/agents/openai.yaml",
+          "sha256": "aaf13515803833ceb68e52db8e8d7ba57990413aa1094aad093b6c15420d1f88"
+        },
+        {
+          "path": "skills/testing-data-visualizations/references/avoiding-brittle-over-testing.md",
+          "sha256": "d6ad85a3774b38156f6bd3910da05a8fe67c523ae971f68ecf5e974c9e8eb3ba"
+        },
+        {
+          "path": "skills/testing-data-visualizations/references/data-mocking-and-fixtures.md",
+          "sha256": "eaa7e9479cdb672c127eff9b1c629af2d9ba7a05e0dbb15ee38c252d2e330ff2"
+        },
+        {
+          "path": "skills/testing-data-visualizations/references/e2e-dashboard-and-export-strategies.md",
+          "sha256": "b6342914e63504f533120b7619531d02c6532496169ce107950fd8393b21c2f8"
+        },
+        {
+          "path": "skills/testing-data-visualizations/references/test-level-selection.md",
+          "sha256": "bfac21ecdc637a3f011370e179ae11ad1486171304bb6350019d145b13cdf487"
+        },
+        {
+          "path": "skills/testing-data-visualizations/references/unit-and-component-tests.md",
+          "sha256": "2bfb4bd690a4f35ff52ab8826775fcaf2df3ac7de1dbdfb09328b3e49276519f"
+        },
+        {
+          "path": "skills/testing-data-visualizations/references/visual-regression-and-image-testing.md",
+          "sha256": "2accf0798457b3f4543607421e353e505b872fbb4b1831a647eb0680a2f51f44"
+        },
+        {
+          "path": "skills/threejs-data-visualization/SKILL.md",
+          "sha256": "bc3141b5d655b6c222d180d668010d9246e1dfb77e9f433450cf560876036917"
+        },
+        {
+          "path": "skills/threejs-data-visualization/agents/openai.yaml",
+          "sha256": "51588c8488038050cda20ce64feef51852122a7ed36333ca132f8d24b61171ba"
+        },
+        {
+          "path": "skills/threejs-data-visualization/references/cutaway-terrain-and-domain-scenes.md",
+          "sha256": "92973fcca02f533ceafd6d2fc2adaff02b7e4bf839c170238bf8de33f405fd54"
+        },
+        {
+          "path": "skills/threejs-data-visualization/references/gpu-scaling-and-interaction.md",
+          "sha256": "d3bf404d8d58b3f2f442282bbe8ecfea75e5ff4b36591afc8280c9d34fb8a309"
+        },
+        {
+          "path": "skills/threejs-data-visualization/references/particle-effects-and-flow.md",
+          "sha256": "1e5c32cc9ee7a89b9a2e99b6a45e794b17ccc4ed2486e98bfd8effb902dcac0c"
+        },
+        {
+          "path": "skills/threejs-data-visualization/references/scene-architecture-and-encodings.md",
+          "sha256": "d56ccc14689b6154cbfe395cb6b2988766d5591eda196d27a33d7e26d196e2e6"
+        },
+        {
+          "path": "skills/threejs-data-visualization/references/scene-readiness-and-interaction-qa.md",
+          "sha256": "ed6082b2887bf7c0d5930a3735e5fe2bb7aba06b8fa17e5b599a993bd1ce3689"
+        },
+        {
+          "path": "skills/threejs-data-visualization/references/webgl-2d-animation-patterns.md",
+          "sha256": "e0b284db5b247cefecdaf12c52c50b5f355b7c40ef9434181324ba6bc34ae884"
+        },
+        {
+          "path": "skills/threejs-data-visualization/references/webgl-library-selection.md",
+          "sha256": "3b7cfbcb35627bd7466e85a704b1b0c2d6b0e405fd8a90423e59a6d5ad0faca1"
+        },
+        {
+          "path": "skills/threejs-data-visualization/references/when-3d-is-justified.md",
+          "sha256": "3546e725ffa3e0af4eee9d341e66b7e8f29ca40fb10277d9c34bad36ae0fd356"
+        },
+        {
+          "path": "skills/typescript-data-visualization-engineering/SKILL.md",
+          "sha256": "9f48cf4ec5458e2d023ec4ed7765699a97c9c2f87b647fa4ac0ca01aa09379f5"
+        },
+        {
+          "path": "skills/typescript-data-visualization-engineering/agents/openai.yaml",
+          "sha256": "a1b15f755e25971c360110a36f6e005442a0090de2e9954182002d11d0666926"
+        },
+        {
+          "path": "skills/typescript-data-visualization-engineering/references/export-and-product-integration.md",
+          "sha256": "44056e8628ff16553a90e650fcfba4f46de9cd4dd417b48ff48304397f1aa00d"
+        },
+        {
+          "path": "skills/typescript-data-visualization-engineering/references/library-selection-for-builders.md",
+          "sha256": "5e27148a84447a6f442430c357348faa5a261b221e61769ee44845c6bfb614e3"
+        },
+        {
+          "path": "skills/typescript-data-visualization-engineering/references/react-and-framework-boundaries.md",
+          "sha256": "25c6c9b4a74e91add3a8d9921bfa1f77d6f57a1995d291b640ca5fd00ba47bc4"
+        },
+        {
+          "path": "skills/typescript-data-visualization-engineering/references/types-and-data-contracts.md",
+          "sha256": "8d56ef47232aca7524d0e32660ac51c0619753c4b99eab328aa9463845a10abb"
+        },
+        {
+          "path": "skills/uml-and-software-architecture-visualization/SKILL.md",
+          "sha256": "66c7aa61b25c2e68835f8a7eda725a2a232ba25c0631702a5668879aa760460e"
+        },
+        {
+          "path": "skills/uml-and-software-architecture-visualization/agents/openai.yaml",
+          "sha256": "3f874c8227a490c48dc6b30dffdbb6c120cf031437dee31a1ba8443e733db7b5"
+        },
+        {
+          "path": "skills/uml-and-software-architecture-visualization/references/formats-and-interchange.md",
+          "sha256": "603f86bc28bb5bce294da601f8ce76670d760325565f9bbbf8a791edd3046168"
+        },
+        {
+          "path": "skills/uml-and-software-architecture-visualization/references/interactive-diagram-patterns.md",
+          "sha256": "629f959c403ae3f9fb96cb4f41af7a414eb4d5146da7451634bbc8c5286e8f16"
+        },
+        {
+          "path": "skills/uml-and-software-architecture-visualization/references/quality-accessibility-export-testing.md",
+          "sha256": "da64082a1d612624e60f9499689eda6a265767deeed90771a55f3358b3035d13"
+        },
+        {
+          "path": "skills/uml-and-software-architecture-visualization/references/typescript-web-rendering.md",
+          "sha256": "a6c36d2c1c7611e372e5f436b1dff7f28dc5438c1b94918ed1a534a533aa8445"
+        },
+        {
+          "path": "skills/uml-and-software-architecture-visualization/references/uml-diagram-types-and-selection.md",
+          "sha256": "030e4226e186a7fa8c3e7607f88c02baaf0bbba01a468541d548d63acff44baf"
+        },
+        {
+          "path": "skills/visualization-strategy-and-critique/SKILL.md",
+          "sha256": "71f6e7b4538d90b1d0350045e3f18bf5a4709bf06602925a2daf901f8bd2ac2c"
+        },
+        {
+          "path": "skills/visualization-strategy-and-critique/agents/openai.yaml",
+          "sha256": "95015fd959507650bc1c070e44d1849237480a67a19a63295eac82f71056e515"
+        },
+        {
+          "path": "skills/visualization-strategy-and-critique/references/chart-selection-patterns.md",
+          "sha256": "52f189052bad2dbef953c301f7496c0e555aa38890c99573e420e508356fca4c"
+        },
+        {
+          "path": "skills/visualization-strategy-and-critique/references/critique-lenses.md",
+          "sha256": "201eb21ef62477115f0637d714c9804d60864728fd4728c16e0178bddc401d09"
+        },
+        {
+          "path": "skills/visualization-strategy-and-critique/references/decision-framing.md",
+          "sha256": "9c11cf4f9382e512b05916e261936633037491c6f32ce1377d35d420836842f8"
+        },
+        {
+          "path": "skills/visualization-strategy-and-critique/references/tufte-munzner-cairo-synthesis.md",
+          "sha256": "728107f328ab79879c2ff567aef4d47309150108c01f3330b06c186c71b05e4a"
+        }
+      ],
+      "archive": "sources.zip"
+    }
+  ],
+  "storage": "zip-original-paths-v1"
+}

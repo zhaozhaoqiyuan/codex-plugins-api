@@ -1,0 +1,16 @@
+{
+  "codex_api_mode": true,
+  "edition": "api-skill-adaptation",
+  "source_kind": "cached",
+  "source_plugin": "superdesign",
+  "source_version": "0.6.0",
+  "required_at_plugin_start": [],
+  "optional_commands_on_use": [
+    "node"
+  ],
+  "service_or_platform_requirements": "实际生成与画布操作需要 Superdesign CLI 及用户自己的服务授权；无后端时可完成设计规格和项目代码。",
+  "managed_apps_enabled": false,
+  "upstream_mcp_autostart": false,
+  "upstream_hooks_enabled": false,
+  "validation_scope": "Package structure, immutable source hashes, real Codex install and skills discovery. Service operations require their own runtime and credentials."
+}

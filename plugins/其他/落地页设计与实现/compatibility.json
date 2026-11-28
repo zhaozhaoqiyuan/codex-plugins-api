@@ -1,0 +1,14 @@
+{
+  "codex_api_mode": true,
+  "edition": "api-skill-adaptation",
+  "source_kind": "local",
+  "source_plugin": "landing-page-generator",
+  "source_version": null,
+  "required_at_plugin_start": [],
+  "optional_commands_on_use": [],
+  "service_or_platform_requirements": "依据产品、受众、目标动作和现有品牌编写 HTML/CSS/JS 或用户项目框架代码，包含响应布局与可访问表单。缺少图像/视频服务时使用用户素材、CSS 或明确占位，不假装已生成媒体。不自动部署或创建收费资源；用户要求部署时使用实际可用平台和既有授权。",
+  "managed_apps_enabled": false,
+  "upstream_mcp_autostart": false,
+  "upstream_hooks_enabled": false,
+  "validation_scope": "Package structure, immutable source hashes, real Codex install and skills discovery. Service operations require their own runtime and credentials."
+}

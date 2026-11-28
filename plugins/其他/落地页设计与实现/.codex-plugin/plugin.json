@@ -1,0 +1,15 @@
+{
+  "name": "extra-landing-page-generator",
+  "version": "1.0.0",
+  "description": "根据产品和受众生成可编辑落地页代码，检查响应布局、表单与实际交付文件。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "落地页设计与实现",
+    "shortDescription": "根据产品和受众生成可编辑落地页代码，检查响应布局、表单与实际交付文件。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

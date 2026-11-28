@@ -1,0 +1,47 @@
+{
+  "source": "boltz-api-cli",
+  "topics": [
+    {
+      "topic": "boltz-check-status",
+      "path": "boltz-api-cli/skills/boltz-check-status/SKILL.md",
+      "summary": "Boltz job status and result recovery. Use when listing jobs, checking progress, resuming downloads, recovering results, or downloading an existing job ID. Not for starting new jobs"
+    },
+    {
+      "topic": "boltz-cli-setup",
+      "path": "boltz-api-cli/skills/boltz-cli-setup/SKILL.md",
+      "summary": "Boltz CLI setup and auth. Use when installing, updating, verifying, or authenticating `boltz-api`, or fixing missing CLI, PATH, sandbox, browser login, or auth errors."
+    },
+    {
+      "topic": "boltz-protein-design",
+      "path": "boltz-api-cli/skills/boltz-protein-design/SKILL.md",
+      "summary": "Design new protein binders with Boltz. Use when generating protein, peptide, antibody, nanobody, or custom binder candidates for a target. Not for screening existing proteins or sm"
+    },
+    {
+      "topic": "boltz-protein-screen",
+      "path": "boltz-api-cli/skills/boltz-protein-screen/SKILL.md",
+      "summary": "Screen existing protein binders with Boltz. Use when ranking a supplied protein, peptide, antibody, nanobody, or binder library against a target. Not for designing new proteins or "
+    },
+    {
+      "topic": "boltz-small-molecule-adme",
+      "path": "boltz-api-cli/skills/boltz-small-molecule-adme/SKILL.md",
+      "summary": "Predict Tier-1 ADME/ADMET for small molecules with Boltz from bare SMILES — no target, no docking. Use when the user wants solubility, permeability, or lipophilicity/logD for a mol"
+    },
+    {
+      "topic": "boltz-small-molecule-design",
+      "path": "boltz-api-cli/skills/boltz-small-molecule-design/SKILL.md",
+      "summary": "Design new small-molecule binders with Boltz. Use when generating novel ligands or hits for a target without a fixed compound library. Not for screening existing molecules or one-o"
+    },
+    {
+      "topic": "boltz-small-molecule-screen",
+      "path": "boltz-api-cli/skills/boltz-small-molecule-screen/SKILL.md",
+      "summary": "Screen existing small-molecule libraries with Boltz. Use when docking, scoring, or ranking a supplied SMILES or compound library against a target; also returns free Tier-1 ADME/ADM"
+    },
+    {
+      "topic": "boltz-structure-and-binding",
+      "path": "boltz-api-cli/skills/boltz-structure-and-binding/SKILL.md",
+      "summary": "Predict structures and binding for one defined complex with Boltz. Use when folding a protein, RNA, DNA, or ligand complex, docking one ligand, predicting an interface, or scoring "
+    }
+  ],
+  "archive": "source-archive/sources.zip",
+  "reader": "scripts/read-source.ps1"
+}

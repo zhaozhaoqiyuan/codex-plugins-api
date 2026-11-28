@@ -1,0 +1,16 @@
+{
+  "codex_api_mode": true,
+  "edition": "api-skill-adaptation",
+  "source_kind": "local",
+  "source_plugin": "skill-creator",
+  "source_version": null,
+  "required_at_plugin_start": [],
+  "optional_commands_on_use": [
+    "python"
+  ],
+  "service_or_platform_requirements": "创建 Codex 技能时使用 name/description 前置元数据、必要的资源和 agents/openai.yaml。让说明保留用户意图，只添加影响具体决策的内容。原稿中的平台初始化、强制测试流程与打包格式作为参考，不替代 Codex 格式。运行实际可用的语法/格式检查并验证代表性行为，不凭文件齐全宣称行为正确。",
+  "managed_apps_enabled": false,
+  "upstream_mcp_autostart": false,
+  "upstream_hooks_enabled": false,
+  "validation_scope": "Package structure, immutable source hashes, real Codex install and skills discovery. Service operations require their own runtime and credentials."
+}

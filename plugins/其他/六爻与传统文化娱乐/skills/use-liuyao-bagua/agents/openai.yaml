@@ -1,0 +1,4 @@
+interface:
+  display_name: "六爻与传统文化娱乐"
+  short_description: "以传统文化娱乐方式解释八卦和原有排盘示例，说明简化算法与结果的不确定性。"
+  default_prompt: "使用 $extra-liuyao-bagua:use-liuyao-bagua 按我的实际要求完成任务，核对结果与限制。"

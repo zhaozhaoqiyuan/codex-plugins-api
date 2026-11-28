@@ -1,0 +1,4 @@
+interface:
+  display_name: "Android 应用测试参考"
+  short_description: "依据已有 Android 测试资料制定和执行检查，核对设备、模拟器与可观察的测试证据。"
+  default_prompt: "使用 $extra-test-android-apps:use-test-android-apps 按我的实际要求完成任务，核对结果与限制。"

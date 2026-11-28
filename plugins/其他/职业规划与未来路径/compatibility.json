@@ -1,0 +1,14 @@
+{
+  "codex_api_mode": true,
+  "edition": "api-skill-adaptation",
+  "source_kind": "local",
+  "source_plugin": "career-future-mirror",
+  "source_version": null,
+  "required_at_plugin_start": [],
+  "optional_commands_on_use": [],
+  "service_or_platform_requirements": "基于用户实际经历、时间、地点和约束比较职业路径，分别说明假设、成本、可验证步骤和调整条件。用户需要时生成本地 HTML 报告和未来来信；未来情境是推演，不是确定预测。不沿用原稿的强制语言或固定三条路径，按用户需要选择。",
+  "managed_apps_enabled": false,
+  "upstream_mcp_autostart": false,
+  "upstream_hooks_enabled": false,
+  "validation_scope": "Package structure, immutable source hashes, real Codex install and skills discovery. Service operations require their own runtime and credentials."
+}

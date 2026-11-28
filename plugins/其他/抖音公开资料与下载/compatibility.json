@@ -1,0 +1,17 @@
+{
+  "codex_api_mode": true,
+  "edition": "api-skill-adaptation",
+  "source_kind": "local",
+  "source_plugin": "douyin-download",
+  "source_version": null,
+  "required_at_plugin_start": [],
+  "optional_commands_on_use": [
+    "node",
+    "ffmpeg"
+  ],
+  "service_or_platform_requirements": "原有 douyin.js 实际随包归档。执行前阅读脚本并检查 node、ffmpeg；显式指定本地输出目录，不使用原稿 /root 或 /tmp 默认路径。获取信息、下载及转写分别报告结果；SILI_FLOW_API_KEY 仅用于用户选择的转写，MINIMAX_API_KEY 仅用于可选分段。不得读取或复用 Codex 模型密钥。公开服务可能改变接口或限制访问；只处理用户有权访问和保存的素材。",
+  "managed_apps_enabled": false,
+  "upstream_mcp_autostart": false,
+  "upstream_hooks_enabled": false,
+  "validation_scope": "Package structure, immutable source hashes, real Codex install and skills discovery. Service operations require their own runtime and credentials."
+}

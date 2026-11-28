@@ -1,0 +1,4 @@
+interface:
+  display_name: "iOS 应用开发参考"
+  short_description: "参考已下载的 SwiftUI 与 iOS 工具资料编写和排查代码，区分静态检查和实际构建。"
+  default_prompt: "使用 $extra-build-ios-apps:use-build-ios-apps 按我的实际要求完成任务，核对结果与限制。"

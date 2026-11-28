@@ -1,0 +1,35 @@
+{
+  "sources": [
+    {
+      "source": "skill-creator",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "3758034da4abecceb17aad2abd5b186b6881e95b27f5fdd85332795ce8d00387"
+        },
+        {
+          "path": "scripts/init_skill.py",
+          "sha256": "94e682ebbd5e58cc3a91963dc76f6741cccc4be5b2563541a7134cbc09c701a8"
+        },
+        {
+          "path": "scripts/package_skill.py",
+          "sha256": "4d76e468d70ce227bdd436daef14c7527768e6a5ec168cb72d41361a9ada2384"
+        },
+        {
+          "path": "scripts/quick_validate.py",
+          "sha256": "e6281c5dad480252bb011bb431e3766348d059d8258a4f3efd16d5c5755ccf28"
+        },
+        {
+          "path": "scripts/test_package_skill.py",
+          "sha256": "3c306a514135866390eadaf1e6b2c035681dbc83c13f7e8d716d87ebdbc2f190"
+        },
+        {
+          "path": "scripts/test_quick_validate.py",
+          "sha256": "bd776f6ca45f6200c84c98bbc0bfb9f7a7e2ebae1d0ca868cbcf534029ed4a18"
+        }
+      ],
+      "archive": "sources.zip"
+    }
+  ],
+  "storage": "zip-original-paths-v1"
+}

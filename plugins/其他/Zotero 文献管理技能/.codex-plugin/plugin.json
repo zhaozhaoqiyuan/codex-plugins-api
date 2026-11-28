@@ -1,0 +1,15 @@
+{
+  "name": "extra-zotero",
+  "version": "1.0.0",
+  "description": "通过已有 Zotero 本地脚本检查服务、整理文献与导出引用，区分检索和资料库写入。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Zotero 文献管理技能",
+    "shortDescription": "通过已有 Zotero 本地脚本检查服务、整理文献与导出引用，区分检索和资料库写入。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

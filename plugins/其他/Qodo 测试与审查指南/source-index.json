@@ -1,0 +1,32 @@
+{
+  "source": "qodo",
+  "topics": [
+    {
+      "topic": "qodo-codebase-wisdom",
+      "path": "qodo/skills/qodo-codebase-wisdom/SKILL.md",
+      "summary": "Understand how code works, how a change was done before, and which repos are coupled — to answer a question, plan a code change, debug a regression, or scope a fix, using Qodo mana"
+    },
+    {
+      "topic": "qodo-review",
+      "path": "qodo/skills/qodo-review/SKILL.md",
+      "summary": "Review local changes with Qodo after coherent substantive work and before a PR or completed-work handoff. Use default auto effort, attach coding-session context, assess findings, b"
+    },
+    {
+      "topic": "qodo-review-notes",
+      "path": "qodo/skills/qodo-review-notes/SKILL.md",
+      "summary": "Preserve reasoning for independent review of plans and PRs through Qodo notes tools. Use during substantive planning and development, when decisions, scope or validation change, wh"
+    },
+    {
+      "topic": "qodo-review-resolver",
+      "path": "qodo/skills/qodo-review-resolver/SKILL.md",
+      "summary": "Read or resolve a pull request's Qodo review using Qodo managed tools through MCP or the CLI — fetch structured status, reviewed commit SHA, and findings for ANY PR as JSON, with o"
+    },
+    {
+      "topic": "qodo-setup",
+      "path": "qodo/skills/qodo-setup/SKILL.md",
+      "summary": "Set up Qodo in a coding agent — install the CLI, sign in, and verify tools. Use after plugin installation, on setup requests, or when a Qodo skill finds a missing CLI or login."
+    }
+  ],
+  "archive": "source-archive/sources.zip",
+  "reader": "scripts/read-source.ps1"
+}

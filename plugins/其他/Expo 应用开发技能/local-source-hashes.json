@@ -1,0 +1,279 @@
+{
+  "sources": [
+    {
+      "source": "expo",
+      "files": [
+        {
+          "path": "LICENSE",
+          "sha256": "49c5f9c7097c9a940ff663a54c27a4c60e379df6cc2b3052df0d37a09a85df93"
+        },
+        {
+          "path": "README.md",
+          "sha256": "1cb33fd3bb5b0adc37c30a1ff7148f6d0ab8248df88b16990c9fca583fed12d1"
+        },
+        {
+          "path": ".codex-plugin/plugin.json",
+          "sha256": "a6e33e1afc271f069d7b24c92384a068dc7e778faf4f3e7ce8d9bf23cca59824"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "232294ea2f9ff9b11738e3d42f9d096cfe18015c19d3a1ef46863ee448dddcf4"
+        },
+        {
+          "path": "assets/expo.png",
+          "sha256": "8a0da01fdd368341cb7d5103c6435d7b94a8a09521da6c65d57be34e97c4cb2a"
+        },
+        {
+          "path": "commands/setup-codex-run-actions.md",
+          "sha256": "29e4ec56fb3c9d6019c9d6333d7d12836c6db4dfa720320d623aa679e8456944"
+        },
+        {
+          "path": "skills/building-native-ui/SKILL.md",
+          "sha256": "6c0ae7dbd727a0d8092990508b65539ae52785e9e20f3a0ce1c3f0edf8178c6b"
+        },
+        {
+          "path": "skills/building-native-ui/agents/openai.yaml",
+          "sha256": "37fa8a5ece35fa4b5e25f34810e07618e57fac94fab478d15b18417652bdbc11"
+        },
+        {
+          "path": "skills/building-native-ui/references/animations.md",
+          "sha256": "3e855090009f0fde1652694344b2bfb7d9ed9c645789e243933c3e58f28c3670"
+        },
+        {
+          "path": "skills/building-native-ui/references/controls.md",
+          "sha256": "e63a7e92cac8a5d0ceb9ed5f05e19ea9cd4d865a8bea6ff8f8a82c74c77fa180"
+        },
+        {
+          "path": "skills/building-native-ui/references/form-sheet.md",
+          "sha256": "947de9cf35a15aacf3f02e96e45942b5e4826e536e529570886e5ddbb7ec8591"
+        },
+        {
+          "path": "skills/building-native-ui/references/gradients.md",
+          "sha256": "63ced0392f67c41bf90e726613d139a389db609799bfcb91124e6e69b9a66e70"
+        },
+        {
+          "path": "skills/building-native-ui/references/icons.md",
+          "sha256": "0436582534ae1cc468805ac5ab9a3cb0fb25faeaededb1d5f415ea246814c596"
+        },
+        {
+          "path": "skills/building-native-ui/references/media.md",
+          "sha256": "b05966f4b2ab48b57ea82da172359000295726585f7ffe18a2e5a1be93f2c14f"
+        },
+        {
+          "path": "skills/building-native-ui/references/route-structure.md",
+          "sha256": "4c3d70edeb7e36d965c4d96fa150f23ee57e01be5f6c57dd3e34c6309aab7e87"
+        },
+        {
+          "path": "skills/building-native-ui/references/search.md",
+          "sha256": "6eefcc0345167031b3661d17090100b101cbedc1053de2e679090405658dfa92"
+        },
+        {
+          "path": "skills/building-native-ui/references/storage.md",
+          "sha256": "265e8bc21adcd698062f18fa442e0e07e99e67868576f18aac2112e5381ffbf1"
+        },
+        {
+          "path": "skills/building-native-ui/references/tabs.md",
+          "sha256": "2793a7ac0a45cf65564bcf2f6f9282539d201a4b8bea620dc0b53de092454de4"
+        },
+        {
+          "path": "skills/building-native-ui/references/toolbar-and-headers.md",
+          "sha256": "14d9a71dd949bd2b28a5bd531f6b9c1b4f3fa847a86db8c5218fee67b5295769"
+        },
+        {
+          "path": "skills/building-native-ui/references/visual-effects.md",
+          "sha256": "2c1dfd5438f27e4c15bc09ececc57810a58a13e633dc782caac93f8f52cadadf"
+        },
+        {
+          "path": "skills/building-native-ui/references/webgpu-three.md",
+          "sha256": "3a247a7740e4bab4aea5dec8b81c7782a5918bb221838a05f6a94c669f145679"
+        },
+        {
+          "path": "skills/building-native-ui/references/zoom-transitions.md",
+          "sha256": "cacc1665e9f3044762765d2cd55fd1ead9627f06478f12dfa2280c6f9ae88ede"
+        },
+        {
+          "path": "skills/codex-expo-run-actions/SKILL.md",
+          "sha256": "d8c01d9ac8d2171d42f66601996a892b96f5f8d813d66de6a44a16900c862c7c"
+        },
+        {
+          "path": "skills/codex-expo-run-actions/agents/openai.yaml",
+          "sha256": "2e0afe62e9e8721057c5aef96fdcac19c86ea6a688ff4463d33f5b37ed0b8d6c"
+        },
+        {
+          "path": "skills/codex-expo-run-actions/references/expo-run-button-bootstrap.md",
+          "sha256": "b0fbf09a5c88032f72c703ff6539237abe9f4e42989301fd4ab91e382e6602d5"
+        },
+        {
+          "path": "skills/expo-api-routes/SKILL.md",
+          "sha256": "db4d2cd6fbce04d9a7914db6e37513c218d5fb678e962c034ebfc122c7406fd3"
+        },
+        {
+          "path": "skills/expo-api-routes/agents/openai.yaml",
+          "sha256": "cfaf0243073828023a84ee54c555475728a6b829f0ea7a074d7acd96cf9df7d1"
+        },
+        {
+          "path": "skills/expo-cicd-workflows/SKILL.md",
+          "sha256": "1c2fd381c0270cd3f3c49798715ddd4f41d23df0dcc9fcdba6e38a3933beaaf2"
+        },
+        {
+          "path": "skills/expo-cicd-workflows/agents/openai.yaml",
+          "sha256": "3254670525cef0edd1a97e081a07cb16885eb4752c40fa3e167570836797696b"
+        },
+        {
+          "path": "skills/expo-cicd-workflows/scripts/fetch.js",
+          "sha256": "6e00c6fa7277c429c18ae211d1b6515caf2fdf500136cf297921c05d27447483"
+        },
+        {
+          "path": "skills/expo-cicd-workflows/scripts/package.json",
+          "sha256": "c405e32c72836c09697b19e326ac56786b6d06d830fce577d0785c9382a69daf"
+        },
+        {
+          "path": "skills/expo-cicd-workflows/scripts/validate.js",
+          "sha256": "6cae9885ca926a450dc8ad08775d80334f551ed5192c7d1acadf89d34201bd4c"
+        },
+        {
+          "path": "skills/expo-deployment/SKILL.md",
+          "sha256": "81b700b0cfe12ac175d4f64d052464db5f7ddc40e8a29cba52c642d87acee0dd"
+        },
+        {
+          "path": "skills/expo-deployment/agents/openai.yaml",
+          "sha256": "824534f57daa620a560653f922878fad0a2e8d619d37da8f00582aa02f2d45e1"
+        },
+        {
+          "path": "skills/expo-deployment/references/app-store-metadata.md",
+          "sha256": "47fbf9077985548a1f58daf584f5fadea24f8b7edc9107230b5d93765708d81f"
+        },
+        {
+          "path": "skills/expo-deployment/references/ios-app-store.md",
+          "sha256": "714ecc7855d899892dda359be4a2f8f55f636a4c12c95d96b623046fb4ca0b9b"
+        },
+        {
+          "path": "skills/expo-deployment/references/play-store.md",
+          "sha256": "54b7bf0729e8706bcb24c66c16b2c4fea81a4689709a37b6ed5776bc2974f074"
+        },
+        {
+          "path": "skills/expo-deployment/references/testflight.md",
+          "sha256": "2f6d2451c676f1360f46defcad6feebb1ad341926a49ed015c5d2aa100c9525d"
+        },
+        {
+          "path": "skills/expo-deployment/references/workflows.md",
+          "sha256": "01b66f8fd1754cf2d51c90a4f65505aae32deeea0c6bed169cf8db151f8f415e"
+        },
+        {
+          "path": "skills/expo-dev-client/SKILL.md",
+          "sha256": "aa79e42e9cd96ea92d4e691fb8222145055dec1b868b7defce224a41d8878a5f"
+        },
+        {
+          "path": "skills/expo-dev-client/agents/openai.yaml",
+          "sha256": "5264dcf91147638731286e38421b65de4bd60858bba93707ab6b4f1f1ad854aa"
+        },
+        {
+          "path": "skills/expo-module/SKILL.md",
+          "sha256": "87c32776432d024d7de00478ae56222a6f44af7029751c13aaa77c79ab15d25f"
+        },
+        {
+          "path": "skills/expo-module/agents/openai.yaml",
+          "sha256": "cb7a56ee8e8a36e5ed35c49dba249e70056a17c195163ba2cb9cf369e4be6d84"
+        },
+        {
+          "path": "skills/expo-module/references/config-plugin.md",
+          "sha256": "f1e0d7e421e41037368afbc3ddd31a466843398600579364239b63c574445246"
+        },
+        {
+          "path": "skills/expo-module/references/lifecycle.md",
+          "sha256": "b54a9c6e3d2e78f5535aba936efa92cb59dc25a525e8b3b4f821d441432166bf"
+        },
+        {
+          "path": "skills/expo-module/references/module-config.md",
+          "sha256": "347c0e913dee523c3ae9fa2d87bfcd426fc99cc0e12077890c3e47d9ea27b2bb"
+        },
+        {
+          "path": "skills/expo-module/references/native-module.md",
+          "sha256": "69c7cb2cc0044f15c11a594f495aef108c227ce24134aef5f57f59712ccdffe1"
+        },
+        {
+          "path": "skills/expo-module/references/native-view.md",
+          "sha256": "cde788f4dfad2b56be9395d76939527b43e35216fc2ed970adb24b4000a7a9f4"
+        },
+        {
+          "path": "skills/expo-tailwind-setup/SKILL.md",
+          "sha256": "6abfc223a376571e0ee84014b3b474a3f2828ac2ebcde59c5c2b6b4bc802e233"
+        },
+        {
+          "path": "skills/expo-tailwind-setup/agents/openai.yaml",
+          "sha256": "31dcb98d27e7f55c97cb019772f526323ee1445625edc156b42c6a57d1bb83c4"
+        },
+        {
+          "path": "skills/expo-ui-jetpack-compose/SKILL.md",
+          "sha256": "063410a0256d11f12616c7d8354f2ab121fd8577adc582696cf23ac5e77b0d8c"
+        },
+        {
+          "path": "skills/expo-ui-jetpack-compose/agents/openai.yaml",
+          "sha256": "d10e4e9211ca8c5602310711bfe65d1775c1bd851a878c38b916591486a9ee0e"
+        },
+        {
+          "path": "skills/expo-ui-swift-ui/SKILL.md",
+          "sha256": "a35450a1ce1528b0c25c6ba40c457991f6c9ce87a119dec988d1f66f81634192"
+        },
+        {
+          "path": "skills/expo-ui-swift-ui/agents/openai.yaml",
+          "sha256": "a2dc881ebd34c2859994f3b7a4480e94cdb842c81a743b4169d49e08aa1afd94"
+        },
+        {
+          "path": "skills/native-data-fetching/SKILL.md",
+          "sha256": "ab855acdad6f593eb597b2891671808bf57fc4618fb0eaa26a84ea30576a5d5e"
+        },
+        {
+          "path": "skills/native-data-fetching/agents/openai.yaml",
+          "sha256": "fac4963b9e8a548760d2712f15b65e7e60be6e38a6b49bcbfdd7a7ef67f1edda"
+        },
+        {
+          "path": "skills/native-data-fetching/references/expo-router-loaders.md",
+          "sha256": "f842c86483a15380c44a4b49db27bf3d41e17b48b1f44b9a2bbacc563a9dcbe6"
+        },
+        {
+          "path": "skills/upgrading-expo/SKILL.md",
+          "sha256": "373efb08acd4002922b1d6eb6dbfff6a871e38841f72f0753f4928650ed70ee1"
+        },
+        {
+          "path": "skills/upgrading-expo/agents/openai.yaml",
+          "sha256": "990bf6080d5ba71303db669367f388058a2550e1ba4d54b34223c4ff7cfcf237"
+        },
+        {
+          "path": "skills/upgrading-expo/references/expo-av-to-audio.md",
+          "sha256": "b66df7e8722339e2b0ae5e22da225e313794744eb0648303ad6cfc43632cc6a1"
+        },
+        {
+          "path": "skills/upgrading-expo/references/expo-av-to-video.md",
+          "sha256": "e222bf0e767baee721f7e42ce68d2c26a8b844d723e830d81cdfecac805564a2"
+        },
+        {
+          "path": "skills/upgrading-expo/references/native-tabs.md",
+          "sha256": "bf945b38a970a556769d1c406f8089d8ece34b5f204fe32a0e10fbedc24fff83"
+        },
+        {
+          "path": "skills/upgrading-expo/references/new-architecture.md",
+          "sha256": "32479e9be069c5e4931dfdf3e475119ddc7a879bac8a475e259e5193bcf32cff"
+        },
+        {
+          "path": "skills/upgrading-expo/references/react-19.md",
+          "sha256": "bf600571e38dd7d114b58e0f6ace5a560792624dcfdc49c421134cd1669a0d77"
+        },
+        {
+          "path": "skills/upgrading-expo/references/react-compiler.md",
+          "sha256": "ad485033650cff963abdfd8a98d5bbe5f0825a853ffebd6cfe11a4c80b3c63db"
+        },
+        {
+          "path": "skills/use-dom/SKILL.md",
+          "sha256": "7041bb26db02e24c45eb6c4c4879138a0f52786dd928eefd66c90a35b0e3197d"
+        },
+        {
+          "path": "skills/use-dom/agents/openai.yaml",
+          "sha256": "bd4ef942149c5483bf319bb7660e138e1cb2d52f48d160f3dd9fff7197141772"
+        }
+      ],
+      "archive": "sources.zip"
+    }
+  ],
+  "storage": "zip-original-paths-v1"
+}

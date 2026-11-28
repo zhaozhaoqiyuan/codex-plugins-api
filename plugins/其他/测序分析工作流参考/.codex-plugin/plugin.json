@@ -1,0 +1,15 @@
+{
+  "name": "extra-ngs-analysis",
+  "version": "1.0.0",
+  "description": "参考原有测序分析技能安排数据和统计步骤，核对样本信息、工具版本与结果证据。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "测序分析工作流参考",
+    "shortDescription": "参考原有测序分析技能安排数据和统计步骤，核对样本信息、工具版本与结果证据。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

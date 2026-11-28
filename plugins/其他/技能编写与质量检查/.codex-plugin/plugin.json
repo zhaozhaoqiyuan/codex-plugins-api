@@ -1,0 +1,15 @@
+{
+  "name": "extra-skill-creator",
+  "version": "1.0.0",
+  "description": "结合已有技能工程原稿创建或改进 Codex 技能，验证入口、资源路径及实际行为。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "技能编写与质量检查",
+    "shortDescription": "结合已有技能工程原稿创建或改进 Codex 技能，验证入口、资源路径及实际行为。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

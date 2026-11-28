@@ -1,0 +1,15 @@
+{
+  "name": "extra-cloudflare",
+  "version": "1.0.0",
+  "description": "参考 Workers 与 Agents 等已有资料编写和检查代码，按需使用 Wrangler 与服务配置。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Cloudflare 开发参考",
+    "shortDescription": "参考 Workers 与 Agents 等已有资料编写和检查代码，按需使用 Wrangler 与服务配置。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

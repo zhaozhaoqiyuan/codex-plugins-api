@@ -1,0 +1,37 @@
+{
+  "source": "build-web-apps",
+  "topics": [
+    {
+      "topic": "frontend-app-builder",
+      "path": "build-web-apps/skills/frontend-app-builder/SKILL.md",
+      "summary": "Use for new frontend applications, dashboards, games, creative websites, hero sections, and visually driven UI from scratch, or when the user explicitly asks for a redesign/restyle"
+    },
+    {
+      "topic": "frontend-testing-debugging",
+      "path": "build-web-apps/skills/frontend-testing-debugging/SKILL.md",
+      "summary": "Use when testing, debugging, or making targeted improvements to rendered frontend apps through the Build Web Apps or web dev plugin: local dev servers, UI regressions, interaction "
+    },
+    {
+      "topic": "react-best-practices",
+      "path": "build-web-apps/skills/react-best-practices/SKILL.md",
+      "summary": "React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optima"
+    },
+    {
+      "topic": "shadcn-best-practices",
+      "path": "build-web-apps/skills/shadcn-best-practices/SKILL.md",
+      "summary": "Manages shadcn components and projects — adding, searching, fixing, debugging, styling, and composing UI. Provides project context, component docs, and usage examples. Applies when"
+    },
+    {
+      "topic": "stripe-best-practices",
+      "path": "build-web-apps/skills/stripe-best-practices/SKILL.md",
+      "summary": "Guides Stripe integration decisions — API selection (Checkout Sessions vs PaymentIntents), Connect platform setup (Accounts v2, controller properties), billing/subscriptions, Treas"
+    },
+    {
+      "topic": "supabase-best-practices",
+      "path": "build-web-apps/skills/supabase-best-practices/SKILL.md",
+      "summary": "Postgres performance optimization and best practices from Supabase. Use this skill when writing, reviewing, or optimizing Postgres queries, schema designs, or database configuratio"
+    }
+  ],
+  "archive": "source-archive/sources.zip",
+  "reader": "scripts/read-source.ps1"
+}

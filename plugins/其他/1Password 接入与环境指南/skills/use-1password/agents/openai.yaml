@@ -1,0 +1,4 @@
+interface:
+  display_name: "1Password 接入与环境指南"
+  short_description: "指导 API 模式连接本地 1Password 服务，核对平台支持与环境变量的授权范围。"
+  default_prompt: "使用 $extra-1password:use-1password 按我的实际要求完成任务，核对结果与限制。"

@@ -1,0 +1,15 @@
+{
+  "name": "extra-mixpanel-headless",
+  "version": "1.0.0",
+  "description": "依据已有 Mixpanel 资料编写查询与分析流程，核对项目、时间范围和服务授权。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Mixpanel 数据接口指南",
+    "shortDescription": "依据已有 Mixpanel 资料编写查询与分析流程，核对项目、时间范围和服务授权。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

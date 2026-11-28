@@ -1,0 +1,151 @@
+{
+  "sources": [
+    {
+      "source": "qodo",
+      "files": [
+        {
+          "path": "plugin.json",
+          "sha256": "f1ae3886af2cc21a22f365fb6711de583b7e803f9b8a58d8eff8069a0d551a0f"
+        },
+        {
+          "path": ".codex-plugin/plugin.json",
+          "sha256": "13068ac912d7662f35683d61de0b079e464a389ec57281a79f73f996f656bde1"
+        },
+        {
+          "path": "assets/qodo.png",
+          "sha256": "3b55f9064c1bd1c68de454db1c0056baaf3d881946770a94dc7252f3ce1ebeab"
+        },
+        {
+          "path": "skills/qodo-codebase-wisdom/SKILL.md",
+          "sha256": "532affdc19a71792966979968320837613ea24a6880f2172f7c5686d15509bb6"
+        },
+        {
+          "path": "skills/qodo-codebase-wisdom/agents/openai.yaml",
+          "sha256": "13ab43600a11d5142c3192da5cdca1849f0cdbb6ca7547b28657fcbf6d1b272a"
+        },
+        {
+          "path": "skills/qodo-codebase-wisdom/references/skill-updates.md",
+          "sha256": "79ba59edb2c73d32cadf0cf29048409c060f82f5efc217ee41bcbaeaa46b026a"
+        },
+        {
+          "path": "skills/qodo-codebase-wisdom/references/windows-launcher.md",
+          "sha256": "3b05b5282668a30e664e104b0eb2d1fb4a36e22f567f56c661fa8ad3de4f74f4"
+        },
+        {
+          "path": "skills/qodo-codebase-wisdom/references/windows-shells.md",
+          "sha256": "b7580d7b1e81bf81308bcdf1f010848814b462c0f3f83baf13da0b13ef780246"
+        },
+        {
+          "path": "skills/qodo-review/SKILL.md",
+          "sha256": "6ebb90f2cc5258e6d20f1806321491bab69a2bdc00080d5dd037cebf3b1250c2"
+        },
+        {
+          "path": "skills/qodo-review/agents/openai.yaml",
+          "sha256": "7d79f2c208b10fe923c147c96e7cb0e6150cd1fa22fc332c6a133f3ab086e3c8"
+        },
+        {
+          "path": "skills/qodo-review/references/cli-execution.md",
+          "sha256": "0f467d15eeee3da970d7d90f2bbfcd1316f07f857262a66b4ae599129994b587"
+        },
+        {
+          "path": "skills/qodo-review/references/connected-progress.md",
+          "sha256": "9cc8b4ea109f4f1afd4faa5096af05cb7d7e2d368b7aab6e148494e0dcd95ea5"
+        },
+        {
+          "path": "skills/qodo-review/references/context-delivery.md",
+          "sha256": "27fbda3f1aecc79ace66a8a498a59e353d6dbe8f9815851c0058106dd2a512e1"
+        },
+        {
+          "path": "skills/qodo-review/references/finding-results.md",
+          "sha256": "58e312d749db73ae3811e73ceb07a2eac30e34d78531b6af280d7e762c12503d"
+        },
+        {
+          "path": "skills/qodo-review/references/local-triage.md",
+          "sha256": "3d9e70c9f3cbfb4a7ecee97d13f36e3519a520d84fee47fa89f7ed839bcb50c0"
+        },
+        {
+          "path": "skills/qodo-review/references/mcp-review.md",
+          "sha256": "5ee6d37158498303064a8e499fc1756a5fc158737af3327c0d2eede87039cb6d"
+        },
+        {
+          "path": "skills/qodo-review/references/review-turn-context.md",
+          "sha256": "0a5762a5ab03fdf1a3d78debc47519699e64aabf973fe0c177fa39b7353b9af9"
+        },
+        {
+          "path": "skills/qodo-review/references/skill-updates.md",
+          "sha256": "79ba59edb2c73d32cadf0cf29048409c060f82f5efc217ee41bcbaeaa46b026a"
+        },
+        {
+          "path": "skills/qodo-review/references/windows-launcher.md",
+          "sha256": "3b05b5282668a30e664e104b0eb2d1fb4a36e22f567f56c661fa8ad3de4f74f4"
+        },
+        {
+          "path": "skills/qodo-review/references/windows-shells.md",
+          "sha256": "b7580d7b1e81bf81308bcdf1f010848814b462c0f3f83baf13da0b13ef780246"
+        },
+        {
+          "path": "skills/qodo-review-notes/SKILL.md",
+          "sha256": "d9d9937be4e37f621e4bf93753e646448ec631a546798b8761e77bee41d96f1b"
+        },
+        {
+          "path": "skills/qodo-review-notes/agents/openai.yaml",
+          "sha256": "02284b8052d5a45d0bc9bd4e735bfbedb1b7df3d2cb171ac00097f074b2170ed"
+        },
+        {
+          "path": "skills/qodo-review-notes/references/windows-launcher.md",
+          "sha256": "3b05b5282668a30e664e104b0eb2d1fb4a36e22f567f56c661fa8ad3de4f74f4"
+        },
+        {
+          "path": "skills/qodo-review-notes/references/windows-shells.md",
+          "sha256": "913ec8f0f50db4d03949296f878fc4c7882d680c1488d346d51649d74a076366"
+        },
+        {
+          "path": "skills/qodo-review-resolver/SKILL.md",
+          "sha256": "9b3f1c8bc83bc646204dfc38abb667f46f4d2e4e395475bc5ac78116dc8e260b"
+        },
+        {
+          "path": "skills/qodo-review-resolver/agents/openai.yaml",
+          "sha256": "ea1bb374865ca6044702c9b1d038fafc7af7f651e52b1e1e9bb5c870591e9e7f"
+        },
+        {
+          "path": "skills/qodo-review-resolver/references/skill-updates.md",
+          "sha256": "79ba59edb2c73d32cadf0cf29048409c060f82f5efc217ee41bcbaeaa46b026a"
+        },
+        {
+          "path": "skills/qodo-review-resolver/references/windows-launcher.md",
+          "sha256": "3b05b5282668a30e664e104b0eb2d1fb4a36e22f567f56c661fa8ad3de4f74f4"
+        },
+        {
+          "path": "skills/qodo-review-resolver/references/windows-shells.md",
+          "sha256": "b7580d7b1e81bf81308bcdf1f010848814b462c0f3f83baf13da0b13ef780246"
+        },
+        {
+          "path": "skills/qodo-setup/SKILL.md",
+          "sha256": "163c6193753ed026306e2ee4e686c064c3bb2d5f46ffa0de0cec0b807af03dd2"
+        },
+        {
+          "path": "skills/qodo-setup/agents/openai.yaml",
+          "sha256": "58ded57c6ea8f73170b6306dfc541d3ea6b3610b27459befa1c36827f347dbd1"
+        },
+        {
+          "path": "skills/qodo-setup/references/authentication.md",
+          "sha256": "636a4576425f51f9f692c70f0c6a55be0e4dd2e0b2c4e6afbc11a416f2a0dbab"
+        },
+        {
+          "path": "skills/qodo-setup/references/host-recovery.md",
+          "sha256": "0ea0b368295c7ec50c037e96c0c30371e8a01766d5e6e51a37c31480e52cb5fb"
+        },
+        {
+          "path": "skills/qodo-setup/references/runtime.md",
+          "sha256": "60d08dbeecb236c200273a55db2b8de0f6a81779635e8fb79526a368b57d724f"
+        },
+        {
+          "path": "skills/qodo-setup/references/skill-updates.md",
+          "sha256": "4a331dd4127ebb38695c8e75c9b8ca89747831a5920e5a21062627f9c0daf371"
+        }
+      ],
+      "archive": "sources.zip"
+    }
+  ],
+  "storage": "zip-original-paths-v1"
+}

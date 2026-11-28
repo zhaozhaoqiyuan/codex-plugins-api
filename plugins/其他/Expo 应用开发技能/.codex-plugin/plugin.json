@@ -1,0 +1,15 @@
+{
+  "name": "extra-expo",
+  "version": "1.0.0",
+  "description": "参考已下载的 Expo 与 React Native 资料实现跨平台应用，核对路由、构建和测试环境。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Expo 应用开发技能",
+    "shortDescription": "参考已下载的 Expo 与 React Native 资料实现跨平台应用，核对路由、构建和测试环境。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

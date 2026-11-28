@@ -1,0 +1,15 @@
+{
+  "name": "extra-superdesign",
+  "version": "1.0.0",
+  "description": "使用已下载的 Superdesign 设计资料规划界面与视觉方案，按需检查 CLI 和服务登录。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Superdesign 设计技能",
+    "shortDescription": "使用已下载的 Superdesign 设计资料规划界面与视觉方案，按需检查 CLI 和服务登录。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}
