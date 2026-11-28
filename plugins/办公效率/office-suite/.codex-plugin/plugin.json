@@ -1,0 +1,20 @@
+{
+  "name": "office-suite",
+  "version": "1.0.0",
+  "description": "本地创建 Word、Excel、PPT，读取文档、编辑单元格并另存。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Office 文档助手",
+    "shortDescription": "本地创建 Word、Excel、PPT，读取文档、编辑单元格并另存。",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ]
+  },
+  "license": "MIT"
+}

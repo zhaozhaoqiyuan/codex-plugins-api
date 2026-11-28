@@ -1,14 +1,11 @@
 # 办公效率
 
-用于收录Word、Excel、PPT、PDF、会议纪要和工作报告相关插件。
+| 插件 | 标识与版本 | 功能 | 主要限制 |
+| --- | --- | --- | --- |
+| Office 文档助手 | office-suite 1.0.0 | Word 创建与读取、Excel 创建/单元格编辑/读取、PPT 创建与读取 | 基础排版；不计算 Excel 公式；不含 Office 渲染 |
+| 文档转 Markdown | markitdown 1.0.0 | PDF、DOCX、XLSX、PPTX、旧 XLS、HTML、文本内容提取；长文分页 | 25 MiB 输入上限；不含 OCR；不保留原始版式 |
+| PDF 实用工具 | pdf-toolkit 1.0.0 | 中文文本创建 PDF、提取、合并、选页拆分、PNG 渲染 | 不含 OCR；不支持加密 PDF；100 MiB/2000 页限制 |
 
-## 收录要求
+三项均使用本地 stdio MCP，无需第三方账号或额外 API 密钥。环境：Windows 10/11 x64、支持插件命令的 Codex。首次自动准备 Python 和依赖需要联网。
 
-- 在明确记录的 Windows、Codex 版本和 API 接入环境中完成安装与功能验证。
-- 写明运行依赖、额外配置、使用条件及费用（如有）。
-- 提供使用示例和测试记录。
-- 在干净的 Windows 环境复测后，再加入市场安装目录。
-
-## 已收录插件
-
-暂无，待验证后添加。
+一键安装：仓库根目录 install-all.cmd。客户配置位于 %LOCALAPPDATA%/CodexApiPlugins/config，更新时保留。

@@ -1,0 +1,19 @@
+{
+  "name": "markitdown",
+  "version": "1.0.0",
+  "description": "从 PDF、Word、Excel、PPT 和文本文件提取 Markdown，支持长文分页。",
+  "author": {
+    "name": "dorlanpabon / zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "文档转 Markdown",
+    "shortDescription": "从 PDF、Word、Excel、PPT 和文本文件提取 Markdown，支持长文分页。",
+    "category": "Productivity",
+    "capabilities": [
+      "Read"
+    ]
+  },
+  "license": "MIT"
+}

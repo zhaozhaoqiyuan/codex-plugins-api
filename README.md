@@ -1,2 +1,61 @@
-# codex-plugins-api
-面向 Codex API 登录用户的精选插件市场，涵盖办公效率、学习研究、数据处理、金融研究、编程开发与内容创作，以实际 API 环境中的安装和功能验证作为收录标准。
+# Codex API 用户插件市场
+
+面向 Windows 10/11 x64 的 Codex API 用户。插件使用本地 MCP 和开源文档处理库，不依赖 ChatGPT 账号连接器，也不修改模型、API 地址或密钥。
+
+## 客户一键安装
+
+1. 先安装并配置好 Codex Desktop（含支持插件命令的 CLI）或官方 Codex CLI 0.171.0 及以上。
+2. 在本仓库选择 **Code → Download ZIP**，解压到本地。
+3. 双击根目录 **install-all.cmd**。它会添加 GitHub 市场、批量安装全部已发布插件，并为当前 Windows 用户配置自动更新。
+4. 安装完成后重启 Codex 或开启新会话，使新的 MCP 服务加载。
+
+仅在 Codex 界面中“添加市场”会显示插件目录；批量安装及自动更新需要执行一次 install-all.cmd。首次准备环境需要访问 GitHub、python.org、pypi.org 和 files.pythonhosted.org。网络不可达时会记录错误，可恢复联网后重试。
+
+## 已发布分类
+
+| 分类 | 本批插件 | 状态 |
+| --- | --- | --- |
+| 办公效率 | Office 文档助手、文档转 Markdown、PDF 实用工具 | 本批验证与发布 |
+| 学习研究 | 待下一批确认 | 尚未收录 |
+| 数据分析 | 待下一批确认 | 尚未收录 |
+| 金融研究 | 待下一批确认 | 尚未收录 |
+| 编程开发 | 待下一批确认 | 尚未收录 |
+| 内容创作 | 待下一批确认 | 尚未收录 |
+| 日常自动化 | GitHub 等服务自动化将在此分类 | 尚未收录 |
+
+## 更新行为
+
+GitHub main 分支是版本源。安装器为当前用户建立登录时和每小时运行的 Windows 计划任务；联网后刷新市场，比较每个插件的 major.minor.patch 版本，仅安装更高版本，并自动安装本市场后续新增的插件。
+
+- 安装候选版本之前准备依赖并执行健康检查，失败时跳过该插件，其他插件继续处理。
+- 版本未提高时不会覆盖客户代码；日志会提示同版本内容改变。发布者必须提升 .codex-plugin/plugin.json 中的 version。
+- 用户主动禁用的已安装插件，在后台更新中保持禁用。
+- 下载、依赖或候选检查失败会保留已有插件并以非零退出码结束；下次检查重试。
+- Codex 原生缓存安装按插件进行替换，不承诺整批插件同时切换。正在运行的 MCP 进程在重启/新会话后加载新代码。离线时继续使用已有版本，不承诺离线也保持最新版。
+
+## 客户配置与日志
+
+插件设置：%LOCALAPPDATA%\CodexApiPlugins\config\<插件名>.json
+
+示例：
+
+```json
+{"allowedRoot": "C:\\Users\\你的用户名\\Documents"}
+```
+
+allowedRoot 为 null 时使用当前用户可访问的本地文件；配置目录与插件代码分离，更新不会覆盖它。配置仅限制插件的文件操作，不限制整个 Codex。
+
+更新器设置、状态与日志：%LOCALAPPDATA%\CodexApiMarket\
+插件依赖、运行环境与启动日志：%LOCALAPPDATA%\CodexApiPlugins\
+
+日志包含时间、版本、代码哈希、步骤、退出码和错误路径。更新器不读取或输出 API 密钥。旧式插件目录内的 config/、.env、settings.local.json、config.local.json、.mcp.local.json 会在更新前备份并恢复；建议把自定义设置迁移到上述独立配置目录。
+
+高级安装、检查更新与停用更新的命令见 [工具说明](tools/README.md)。
+
+## 能力范围与验证
+
+本市场按 Windows x64、Python 3.12 和 Codex CLI 0.171.0 验证。Python 环境由启动器自动准备，依赖按 requirements.lock.txt 的版本及 SHA256 安装。首次联网准备成功后，文档处理在本地执行。
+
+Office 工具生成可编辑的基本文档和幻灯片；Excel 公式保存但不计算。PDF 不含 OCR，不支持加密文档。文档转 Markdown 提取内容，不复刻原始排版。具体限制见 plugins/办公效率/README.md。软件与网络条件会变化，不作“任何电脑永不报错”的承诺。
+
+开源来源及修改记录保留在各插件中。MarkItDown 集成来自 dorlanpabon/markitdown-codex（MIT），其余封装和安装工具采用本仓库 MIT 许可证。
