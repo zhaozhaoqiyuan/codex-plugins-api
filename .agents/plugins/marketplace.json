@@ -99,6 +99,66 @@
         "authentication": "ON_USE"
       },
       "category": "Productivity"
+    },
+    {
+      "name": "language-learning",
+      "source": {
+        "source": "local",
+        "path": "./plugins/学习研究/外语学习与翻译"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "study-planner",
+      "source": {
+        "source": "local",
+        "path": "./plugins/学习研究/学习计划与自测"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "knowledge-notes",
+      "source": {
+        "source": "local",
+        "path": "./plugins/学习研究/知识整理与复习"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "paper-reading",
+      "source": {
+        "source": "local",
+        "path": "./plugins/学习研究/论文阅读与批判"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "literature-search",
+      "source": {
+        "source": "local",
+        "path": "./plugins/学习研究/文献检索与引用"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
     }
   ]
 }

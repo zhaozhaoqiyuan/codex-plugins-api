@@ -1,0 +1,15 @@
+{
+  "name": "knowledge-notes",
+  "version": "1.0.0",
+  "description": "教材笔记、概念卡片、知识关系和间隔复习安排。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "知识整理与复习",
+    "shortDescription": "教材笔记、概念卡片、知识关系和间隔复习安排。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,15 @@
+{
+  "name": "paper-reading",
+  "version": "1.0.0",
+  "description": "论文方法与证据评估、阅读笔记和学术表达润色。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "论文阅读与批判",
+    "shortDescription": "论文方法与证据评估、阅读笔记和学术表达润色。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

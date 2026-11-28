@@ -1,0 +1,2 @@
+# Preserve the bytes of user-provided source archives and their recorded hashes.
+plugins/**/source-archive/** -text

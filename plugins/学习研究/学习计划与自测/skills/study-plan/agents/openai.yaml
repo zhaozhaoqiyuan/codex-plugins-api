@@ -1,0 +1,4 @@
+interface:
+  display_name: "学习计划与进度安排"
+  short_description: "将学习目标拆成可执行的阶段、每日任务和检查点，结合已有基础、可用时间与截止日期调整安排。"
+  default_prompt: "使用 $study-planner:study-plan，根据我提供的材料和目标完成学习计划与进度安排。"

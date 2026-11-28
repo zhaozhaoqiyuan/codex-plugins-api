@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文阅读与证据评估"
+  short_description: "阅读用户提供的论文或研究材料，提取问题、方法、结果与局限，核对论据位置并评估偏倚和统计解释。"
+  default_prompt: "使用 $paper-reading:scientific-critical-thinking，根据我提供的材料和目标完成论文阅读与证据评估。"

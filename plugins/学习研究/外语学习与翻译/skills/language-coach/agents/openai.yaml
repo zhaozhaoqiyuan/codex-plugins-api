@@ -1,0 +1,4 @@
+interface:
+  display_name: "外语学习与情景练习"
+  short_description: "根据用户水平进行外语词汇、语法、阅读和文字情景对话练习，并按实际回答给出纠错与复习建议。"
+  default_prompt: "使用 $language-learning:language-coach，根据我提供的材料和目标完成外语学习与情景练习。"

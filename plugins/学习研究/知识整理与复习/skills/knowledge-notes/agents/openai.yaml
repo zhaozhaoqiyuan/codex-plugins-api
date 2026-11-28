@@ -1,0 +1,4 @@
+interface:
+  display_name: "知识整理与学习笔记"
+  short_description: "把用户提供的教材、文章和已有笔记整理成有出处的概念卡片、章节笔记或知识关系图，并区分原文与补充说明。"
+  default_prompt: "使用 $knowledge-notes:knowledge-notes，根据我提供的材料和目标完成知识整理与学习笔记。"

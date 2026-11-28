@@ -1,0 +1,4 @@
+interface:
+  display_name: "复习卡片与间隔复习"
+  short_description: "从学习笔记和错题制作原子化问答卡片、复习列表与自查任务，按用户回忆表现调整复习间隔。"
+  default_prompt: "使用 $knowledge-notes:spaced-review，根据我提供的材料和目标完成复习卡片与间隔复习。"

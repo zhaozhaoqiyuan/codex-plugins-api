@@ -1,0 +1,4 @@
+interface:
+  display_name: "练习测验与错题分析"
+  short_description: "依据用户教材或明确主题生成练习题、答案解析和错题复盘，支持分步出题与可追溯的知识点覆盖。"
+  default_prompt: "使用 $study-planner:practice-quiz，根据我提供的材料和目标完成练习测验与错题分析。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "翻译与双语润色"
+  short_description: "翻译或润色用户提供的邮件、学习材料和一般文章，保持术语、数字、格式与语气，并解释影响含义的歧义。"
+  default_prompt: "使用 $language-learning:practical-translation，根据我提供的材料和目标完成翻译与双语润色。"

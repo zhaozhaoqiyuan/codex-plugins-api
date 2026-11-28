@@ -41,7 +41,7 @@ Get-ScheduledTask -TaskName 'Codex API Plugins *' | Disable-ScheduledTask
 
 修改对应分类插件目录中的代码，提升 .codex-plugin/plugin.json 的 version（例如 1.0.0 → 1.0.1），验证后提交到 GitHub main。现有插件更新不需要修改市场清单；新增插件需要同步添加 .agents/plugins/marketplace.json 条目。
 
-每个插件必须自包含 skills/、manifest、scripts/run.ps1 --check、requirements.lock.txt。--check 必须在依赖缺失或不可运行时非零退出；通过依赖检查不代表全部业务功能已经验证，发布前还需运行实际文件功能测试。
+每个插件必须自包含 skills/、manifest 和 scripts/run.ps1 --check；使用 Python MCP 服务的插件还必须提供 requirements.lock.txt，纯技能插件不需要虚设 Python 依赖。--check 必须在必要资源缺失或不可运行时非零退出；通过检查不代表全部业务功能已经验证，发布前还需验证实际功能和 Codex 技能发现。
 
 requirements.lock.txt 中记录用于 Windows x64 / CPython 3.12 的完整依赖版本和安装包 SHA256。更新依赖必须重新生成锁文件并验证，不能仅改掉哈希来绕过失败。
 

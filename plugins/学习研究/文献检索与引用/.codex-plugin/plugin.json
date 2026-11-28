@@ -1,0 +1,15 @@
+{
+  "name": "literature-search",
+  "version": "1.0.0",
+  "description": "通过公开 Crossref 接口查找文献元数据并核对 DOI。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "文献检索与引用",
+    "shortDescription": "通过公开 Crossref 接口查找文献元数据并核对 DOI。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}
