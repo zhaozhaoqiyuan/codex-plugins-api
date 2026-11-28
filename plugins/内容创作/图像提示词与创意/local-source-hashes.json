@@ -1,0 +1,30 @@
+{
+  "sources": [
+    {
+      "source": "cn-image-prompt-optimizer",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "974d512dc09e667af51a8fb8f422ced2c8949d12876be6613e39c936665a8c29"
+        },
+        {
+          "path": "references/keyword-preferences.md",
+          "sha256": "bcdcc009de4a5041368407d29a38c0099bf44dc09418b9261d5b155e0d5afb82"
+        },
+        {
+          "path": "references/prompt-templates.md",
+          "sha256": "7f3d64788e95708d78c4bb18ccd48d16e0d64e572d994be45084c4879a79ea83"
+        }
+      ]
+    },
+    {
+      "source": "image-creator",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "108661c3b11bee9bc83e9b6d1df9f27eef1ea8594112ea1302e915ff29cb1b9a"
+        }
+      ]
+    }
+  ]
+}

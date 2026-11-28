@@ -1,0 +1,4 @@
+interface:
+  display_name: "商务沟通与客户文案"
+  short_description: "根据用户提供的产品和客户背景起草商务邮件、介绍与跟进材料，明确价值、依据和行动请求。"
+  default_prompt: "使用 $business-copywriting:business-copywriting 按我的实际要求完成任务，核对结果与限制。"

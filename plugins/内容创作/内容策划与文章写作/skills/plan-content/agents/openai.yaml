@@ -1,0 +1,4 @@
+interface:
+  display_name: "选题与内容策划"
+  short_description: "结合用户目标和已有资料规划选题、角度与内容结构，标明热点时效、证据和待核实信息。"
+  default_prompt: "使用 $content-writing:plan-content 按我的实际要求完成任务，核对结果与限制。"

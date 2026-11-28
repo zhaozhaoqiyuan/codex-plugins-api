@@ -1,0 +1,16 @@
+{
+  "name": "offline-presentations",
+  "version": "1.0.0",
+  "description": "结合本机 PPT 技能与 reveal.js，生成包含本地资源的单文件 HTML 演示文稿。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "离线演示文稿",
+    "shortDescription": "结合本机 PPT 技能与 reveal.js，生成包含本地资源的单文件 HTML 演示文稿。",
+    "category": "Productivity"
+  },
+  "license": "MIT",
+  "mcpServers": "./.mcp.json"
+}

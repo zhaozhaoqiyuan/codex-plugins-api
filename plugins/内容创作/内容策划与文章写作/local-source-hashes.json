@@ -1,0 +1,13 @@
+{
+  "sources": [
+    {
+      "source": "hot-topic-tracker",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "8754bed5d033880252c35e4682866cd458fbf28fd09c29472c048a759bdc2a31"
+        }
+      ]
+    }
+  ]
+}

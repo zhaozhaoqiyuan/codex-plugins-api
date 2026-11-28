@@ -1,0 +1,4 @@
+interface:
+  display_name: "文章写作与改写"
+  short_description: "依据材料和受众起草文章、脚本或改写稿，保留原意、关键数字和引用，核对输出范围。"
+  default_prompt: "使用 $content-writing:write-edit-content 按我的实际要求完成任务，核对结果与限制。"

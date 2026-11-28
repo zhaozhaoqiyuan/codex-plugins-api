@@ -1,0 +1,4 @@
+interface:
+  display_name: "图像提示词与创意"
+  short_description: "将创意转为主体、场景、构图、光线和风格清晰的图像提示词，按目标平台提供可调整版本。"
+  default_prompt: "使用 $visual-prompt-design:design-image-prompt 按我的实际要求完成任务，核对结果与限制。"

@@ -1,0 +1,15 @@
+{
+  "name": "business-copywriting",
+  "version": "1.0.0",
+  "description": "根据已知产品与客户场景起草介绍、邮件和跟进文案，保留事实与授权边界。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "商务沟通与客户文案",
+    "shortDescription": "根据已知产品与客户场景起草介绍、邮件和跟进文案，保留事实与授权边界。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "离线演示文稿制作"
+  short_description: "将材料整理为分镜清晰的幻灯片，通过本地工具生成可离线演示的 HTML，并核对内容与页面。"
+  default_prompt: "使用 $offline-presentations:offline-presentations 按我的实际要求完成任务，核对结果与限制。"

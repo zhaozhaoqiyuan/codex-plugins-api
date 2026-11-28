@@ -1,0 +1,13 @@
+{
+  "sources": [
+    {
+      "source": "b2b-lead-engine",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "1e9ad808bc2075f0511cc5f27fdc79d3efe6486db79a5c9aefc79f5e515c2dfd"
+        }
+      ]
+    }
+  ]
+}

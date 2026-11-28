@@ -2,3 +2,5 @@
 plugins/**/source-archive/** -text
 plugins/数据分析/**/requirements.lock.txt text eol=lf
 plugins/金融研究/**/requirements.lock.txt text eol=lf
+plugins/内容创作/**/requirements.lock.txt text eol=lf
+plugins/内容创作/**/scripts/vendor/** -text

@@ -327,6 +327,54 @@
         "authentication": "ON_USE"
       },
       "category": "Productivity"
+    },
+    {
+      "name": "content-writing",
+      "source": {
+        "source": "local",
+        "path": "./plugins/内容创作/内容策划与文章写作"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "business-copywriting",
+      "source": {
+        "source": "local",
+        "path": "./plugins/内容创作/商务沟通与客户文案"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "visual-prompt-design",
+      "source": {
+        "source": "local",
+        "path": "./plugins/内容创作/图像提示词与创意"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "offline-presentations",
+      "source": {
+        "source": "local",
+        "path": "./plugins/内容创作/离线演示文稿"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
     }
   ]
 }

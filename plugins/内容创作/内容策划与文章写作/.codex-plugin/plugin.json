@@ -1,0 +1,15 @@
+{
+  "name": "content-writing",
+  "version": "1.0.0",
+  "description": "围绕真实材料策划选题、写作和改写，核对事实、来源与受众。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "内容策划与文章写作",
+    "shortDescription": "围绕真实材料策划选题、写作和改写，核对事实、来源与受众。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

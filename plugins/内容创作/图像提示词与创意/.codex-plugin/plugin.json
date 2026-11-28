@@ -1,0 +1,15 @@
+{
+  "name": "visual-prompt-design",
+  "version": "1.0.0",
+  "description": "把用户创意整理为图像提示词和构图说明，适配实际使用的平台能力。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "图像提示词与创意",
+    "shortDescription": "把用户创意整理为图像提示词和构图说明，适配实际使用的平台能力。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

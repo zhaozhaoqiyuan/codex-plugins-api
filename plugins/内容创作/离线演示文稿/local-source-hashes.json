@@ -1,0 +1,40 @@
+{
+  "sources": [
+    {
+      "source": "html-presentation-generator",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "d22e3329c08cf9eedc3857c76390135023584fe288eeb271aadab2a6521699fb"
+        }
+      ]
+    },
+    {
+      "source": "ppt-generation-expert",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "72dc0410a7e914cbfeee5dace34965828651d3dba5a29a75dc7a95e53995822b"
+        }
+      ]
+    },
+    {
+      "source": "ppt",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "18491e6af71282ea846c7d825c833af761627ada08fa589a938db46d928e7c09"
+        }
+      ]
+    },
+    {
+      "source": "mckinsey-presentation-generator",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "5e56adf71927bf6ba0ebb4cc9ce042b199eee83b2fad019986357a0ebf228768"
+        }
+      ]
+    }
+  ]
+}
