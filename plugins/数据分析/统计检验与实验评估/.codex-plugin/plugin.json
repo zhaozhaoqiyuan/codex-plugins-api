@@ -1,0 +1,16 @@
+{
+  "name": "statistics-workbench",
+  "version": "1.0.0",
+  "description": "计算均值置信区间、两组差异和相关性，报告样本与方法限制。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "统计检验与实验评估",
+    "shortDescription": "计算均值置信区间、两组差异和相关性，报告样本与方法限制。",
+    "category": "Productivity"
+  },
+  "license": "MIT",
+  "mcpServers": "./.mcp.json"
+}

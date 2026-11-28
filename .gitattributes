@@ -1,2 +1,3 @@
 # Preserve the bytes of user-provided source archives and their recorded hashes.
 plugins/**/source-archive/** -text
+plugins/数据分析/**/requirements.lock.txt text eol=lf

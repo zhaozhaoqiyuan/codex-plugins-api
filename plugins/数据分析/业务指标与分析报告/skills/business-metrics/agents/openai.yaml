@@ -1,0 +1,4 @@
+interface:
+  display_name: "业务指标口径"
+  short_description: "把业务问题拆成可验证指标，定义分子分母、时间和维度，并核对数据来源、比较口径与异常。"
+  default_prompt: "使用 $business-analysis:business-metrics 完成当前任务，核对数据口径、输出和实际限制。"

@@ -1,0 +1,16 @@
+{
+  "name": "data-visualization",
+  "version": "1.0.0",
+  "description": "从本地表格生成可导出的柱状图、趋势图、散点图与直方图。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "数据可视化与图表",
+    "shortDescription": "从本地表格生成可导出的柱状图、趋势图、散点图与直方图。",
+    "category": "Productivity"
+  },
+  "license": "MIT",
+  "mcpServers": "./.mcp.json"
+}

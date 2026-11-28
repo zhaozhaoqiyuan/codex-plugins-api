@@ -1,0 +1,105 @@
+{
+  "source": "minimax-xlsx",
+  "files": [
+    {
+      "path": "SKILL.md",
+      "sha256": "4ffb70af6ccd00e90c3b14516d50a850ae0f2f1807a01d326aa1393e0067dd41"
+    },
+    {
+      "path": "references/create.md",
+      "sha256": "56ca500af2a9880ee72148f07000486512c6022fbcee20afd1c202874653c3b9"
+    },
+    {
+      "path": "references/edit.md",
+      "sha256": "515cbce48c43abc769140bc3ca8bb1b72506d035d68eaf134e6a030cb5041f4e"
+    },
+    {
+      "path": "references/fix.md",
+      "sha256": "5d91be6bc928b61741848381e5c82e3ae664b97bfb3064cd7d71ba0592e1a647"
+    },
+    {
+      "path": "references/format.md",
+      "sha256": "60ad868439aaf7b0a255f55ea92eaa629ae1238abf10503faf43727fc47b569c"
+    },
+    {
+      "path": "references/ooxml-cheatsheet.md",
+      "sha256": "cc285ed13d967ed65a7c4e404a724532ab4b57af6a993ceabc93ab65f2924eed"
+    },
+    {
+      "path": "references/read-analyze.md",
+      "sha256": "78fc8f0c982ae36e3c3141a0d7e2d93a9d85b6c04c1a57645001628ac32c59a4"
+    },
+    {
+      "path": "references/validate.md",
+      "sha256": "fee73ec103df50dcc88c1cfd5ce769c24ef85570fd90dab1dacf45239261da08"
+    },
+    {
+      "path": "scripts/formula_check.py",
+      "sha256": "94661b6ebbfef0450b762392b45477678a7cd641982e0eb9397fef7bcb716e15"
+    },
+    {
+      "path": "scripts/libreoffice_recalc.py",
+      "sha256": "a7967a78aff2f8f74f4975db2f674215a4dce1086c38b5312e353f7bad084f87"
+    },
+    {
+      "path": "scripts/shared_strings_builder.py",
+      "sha256": "18cecc1990a59b6c208173a405de48d6bfb983b4682938bcb1f949ef05cd7c7c"
+    },
+    {
+      "path": "scripts/style_audit.py",
+      "sha256": "4ac17193e5ad306cb89007a7fe8492b9117de0d4b0136a3ffaa65223e60abcb6"
+    },
+    {
+      "path": "scripts/xlsx_add_column.py",
+      "sha256": "8575ecfb6b8863933e36546339202de9d3cc54d4a811ac3f9f5a7754a79f1bd8"
+    },
+    {
+      "path": "scripts/xlsx_insert_row.py",
+      "sha256": "e67f580d55577cd080eabde9455869169dd1c8635a173d16f51bde05fd14c445"
+    },
+    {
+      "path": "scripts/xlsx_pack.py",
+      "sha256": "a267748f5e0265987094380b99e6d7a61bc3af73a82aa55763d5e99c917e22d9"
+    },
+    {
+      "path": "scripts/xlsx_reader.py",
+      "sha256": "585071399f9e5683700081db959812bcce02edb694bb5a7dece94d9b89a5e1f0"
+    },
+    {
+      "path": "scripts/xlsx_shift_rows.py",
+      "sha256": "bcfdafa80414fd74c4dbfd7c11bcc69dae986ffd84b7ffacdd2d000b82911c6d"
+    },
+    {
+      "path": "scripts/xlsx_unpack.py",
+      "sha256": "9169017fde883e6c5685fa6111b22b9027052e4721142785b037ceaf7a60fe18"
+    },
+    {
+      "path": "templates/minimal_xlsx/[Content_Types].xml",
+      "sha256": "af1b5e212ea1c6081649269e2126f0f8c28bea7cc0b8039731f4cdd064eb9a09"
+    },
+    {
+      "path": "templates/minimal_xlsx/xl/sharedStrings.xml",
+      "sha256": "2f5b6bb2ad8bc9b7d3077555917377404f7c14e0b2736ad7ba936ae5b99fca95"
+    },
+    {
+      "path": "templates/minimal_xlsx/xl/styles.xml",
+      "sha256": "7a83fa48c30277de1f2110a699f18fe6496af31a6f7264a01e3cbdff5313da32"
+    },
+    {
+      "path": "templates/minimal_xlsx/xl/workbook.xml",
+      "sha256": "64a5961f39a8c255ba5d0c49d1e0be86c01d25ca1fd87445759d2d92756380dc"
+    },
+    {
+      "path": "templates/minimal_xlsx/_rels/.rels",
+      "sha256": "04fb672e829ec6d5942a95014326ff1a89365346d8593631fe58a067379f79db"
+    },
+    {
+      "path": "templates/minimal_xlsx/xl/worksheets/sheet1.xml",
+      "sha256": "666bff4e34691adb89a53cecddc3d84a6f1f04b38eba353c188b7d1693e342ac"
+    },
+    {
+      "path": "templates/minimal_xlsx/xl/_rels/workbook.xml.rels",
+      "sha256": "f60ff34ef9eeae7a2c01f2e316180b6771cce3ce96bbef4a6ca4c8c4c60704c9"
+    }
+  ]
+}

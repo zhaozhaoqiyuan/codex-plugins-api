@@ -1,0 +1,4 @@
+interface:
+  display_name: "数据可视化与图表"
+  short_description: "从本地表格生成柱状图、趋势图、散点图和直方图，导出 PNG 或 SVG 并核对使用的数据。"
+  default_prompt: "使用 $data-visualization:data-charts 完成当前任务，核对数据口径、输出和实际限制。"

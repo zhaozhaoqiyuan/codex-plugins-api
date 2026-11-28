@@ -1,0 +1,15 @@
+{
+  "name": "business-analysis",
+  "version": "1.0.0",
+  "description": "梳理业务指标口径、分析证据与报告，结合已有行业研究技能。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "业务指标与分析报告",
+    "shortDescription": "梳理业务指标口径、分析证据与报告，结合已有行业研究技能。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

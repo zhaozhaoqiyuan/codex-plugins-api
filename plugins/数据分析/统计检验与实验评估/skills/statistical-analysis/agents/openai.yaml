@@ -1,0 +1,4 @@
+interface:
+  display_name: "统计检验与实验评估"
+  short_description: "对本地数据计算均值置信区间、两组差异和相关性，说明样本排除、方法假设与解释边界。"
+  default_prompt: "使用 $statistics-workbench:statistical-analysis 完成当前任务，核对数据口径、输出和实际限制。"

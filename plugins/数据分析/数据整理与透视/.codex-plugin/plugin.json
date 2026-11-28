@@ -1,0 +1,16 @@
+{
+  "name": "dataframe-workbench",
+  "version": "1.0.0",
+  "description": "整理 CSV 和 Excel，执行宽长表转换、透视聚合和受约束关联。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "数据整理与透视",
+    "shortDescription": "整理 CSV 和 Excel，执行宽长表转换、透视聚合和受约束关联。",
+    "category": "Productivity"
+  },
+  "license": "MIT",
+  "mcpServers": "./.mcp.json"
+}

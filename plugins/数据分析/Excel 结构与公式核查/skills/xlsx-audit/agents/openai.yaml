@@ -1,0 +1,4 @@
+interface:
+  display_name: "Excel 结构与公式核查"
+  short_description: "只读检查 XLSX 和 XLSM 的工作表、公式缓存、错误与引用，保留原文件并区分静态核查限制。"
+  default_prompt: "使用 $xlsx-structure:xlsx-audit 完成当前任务，核对数据口径、输出和实际限制。"

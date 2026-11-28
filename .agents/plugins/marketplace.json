@@ -159,6 +159,66 @@
         "authentication": "ON_USE"
       },
       "category": "Productivity"
+    },
+    {
+      "name": "dataframe-workbench",
+      "source": {
+        "source": "local",
+        "path": "./plugins/数据分析/数据整理与透视"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "statistics-workbench",
+      "source": {
+        "source": "local",
+        "path": "./plugins/数据分析/统计检验与实验评估"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "data-visualization",
+      "source": {
+        "source": "local",
+        "path": "./plugins/数据分析/数据可视化与图表"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "xlsx-structure",
+      "source": {
+        "source": "local",
+        "path": "./plugins/数据分析/Excel 结构与公式核查"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "business-analysis",
+      "source": {
+        "source": "local",
+        "path": "./plugins/数据分析/业务指标与分析报告"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
     }
   ]
 }

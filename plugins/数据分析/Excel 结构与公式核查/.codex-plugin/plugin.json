@@ -1,0 +1,16 @@
+{
+  "name": "xlsx-structure",
+  "version": "1.0.0",
+  "description": "只读检查 Excel 结构、缓存错误和公式引用，报告核查范围。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Excel 结构与公式核查",
+    "shortDescription": "只读检查 Excel 结构、缓存错误和公式引用，报告核查范围。",
+    "category": "Productivity"
+  },
+  "license": "MIT",
+  "mcpServers": "./.mcp.json"
+}
