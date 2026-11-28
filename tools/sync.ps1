@@ -24,14 +24,19 @@ function Save-Json($Value,[string]$File){
  if(Test-Path -LiteralPath $File){[IO.File]::Replace($tmp,$File,[NullString]::Value)}else{[IO.File]::Move($tmp,$File)}
 }
 function Invoke-Codex([string[]]$Arguments){
- Log ('codex '+($Arguments -join ' '))
- $errFile=Join-Path $logDir ($runId+'-native.err')
- $old=$ErrorActionPreference;$ErrorActionPreference='Continue'
- $output=& $script:Codex @Arguments 2> $errFile;$code=$LASTEXITCODE;$ErrorActionPreference=$old
- foreach($line in @(Get-Content -LiteralPath $errFile -ErrorAction SilentlyContinue)){Log ([string]$line) 'CODEX'}
- Log ('exit='+$code)
- if($code -ne 0){throw ('Codex command failed, exit '+$code)}
- return (($output -join [Environment]::NewLine)|ConvertFrom-Json)
+ $attempts=1
+ if($Arguments.Count -ge 3 -and $Arguments[1] -eq 'marketplace' -and $Arguments[2] -in @('add','upgrade')){$attempts=3}
+ for($attempt=1;$attempt -le $attempts;$attempt++){
+  Log ('codex '+($Arguments -join ' ')+'; attempt='+$attempt+'/'+$attempts)
+  $errFile=Join-Path $logDir ($runId+'-native-'+$attempt+'.err')
+  $old=$ErrorActionPreference;$ErrorActionPreference='Continue'
+  $output=& $script:Codex @Arguments 2> $errFile;$code=$LASTEXITCODE;$ErrorActionPreference=$old
+  foreach($line in @(Get-Content -LiteralPath $errFile -ErrorAction SilentlyContinue)){Log ([string]$line) 'CODEX'}
+  Log ('exit='+$code)
+  if($code -eq 0){return (($output -join [Environment]::NewLine)|ConvertFrom-Json)}
+  if($attempt -lt $attempts){Log 'Marketplace command failed; retrying after a short delay.' 'WARN';Start-Sleep -Seconds (2*$attempt)}
+ }
+ throw ('Codex command failed after '+$attempts+' attempt(s), exit '+$code)
 }
 function Find-Codex {
  foreach($name in @('codex.cmd','codex.exe','codex')){
