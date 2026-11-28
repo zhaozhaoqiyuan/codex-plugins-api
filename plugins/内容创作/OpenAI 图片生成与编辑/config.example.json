@@ -1,0 +1,8 @@
+{
+  "allowedRoot": null,
+  "apiBaseUrl": "https://api.openai.com/v1",
+  "downloadHosts": [
+    "blob.core.windows.net"
+  ],
+  "credentialEnv": "CODEX_IMAGE_API_KEY"
+}

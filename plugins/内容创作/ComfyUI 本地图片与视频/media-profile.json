@@ -1,0 +1,12 @@
+{
+  "provider": "comfyui",
+  "name": "comfyui-media-generation",
+  "defaults": {
+    "apiBaseUrl": "http://127.0.0.1:8188",
+    "downloadHosts": [],
+    "imageCheckpoint": "DreamShaper_8_pruned.safetensors",
+    "videoUnet": "wan2.1_t2v_1.3B_fp16.safetensors",
+    "videoClip": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+    "videoVae": "wan_2.1_vae.safetensors"
+  }
+}

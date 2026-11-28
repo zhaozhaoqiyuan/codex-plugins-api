@@ -1,0 +1,16 @@
+{
+  "name": "openai-image-generation",
+  "version": "1.0.0",
+  "description": "通过独立图片 API 生成或编辑图片，保存真实图像文件并保留任务记录。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "OpenAI 图片生成与编辑",
+    "shortDescription": "通过独立图片 API 生成或编辑图片，保存真实图像文件并保留任务记录。",
+    "category": "Productivity"
+  },
+  "license": "MIT AND Apache-2.0",
+  "mcpServers": "./.mcp.json"
+}

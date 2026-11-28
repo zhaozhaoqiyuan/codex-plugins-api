@@ -1,0 +1,8 @@
+{
+  "allowedRoot": null,
+  "apiBaseUrl": "https://queue.fal.run",
+  "downloadHosts": [
+    "fal.media"
+  ],
+  "credentialEnv": "FAL_KEY"
+}

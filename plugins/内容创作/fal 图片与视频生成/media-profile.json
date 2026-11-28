@@ -1,0 +1,11 @@
+{
+  "provider": "fal",
+  "name": "fal-media-generation",
+  "defaults": {
+    "apiBaseUrl": "https://queue.fal.run",
+    "downloadHosts": [
+      "fal.media"
+    ],
+    "credentialEnv": "FAL_KEY"
+  }
+}

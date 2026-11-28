@@ -975,6 +975,54 @@
         "authentication": "ON_USE"
       },
       "category": "Productivity"
+    },
+    {
+      "name": "openai-image-generation",
+      "source": {
+        "source": "local",
+        "path": "./plugins/内容创作/OpenAI 图片生成与编辑"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "fal-media-generation",
+      "source": {
+        "source": "local",
+        "path": "./plugins/内容创作/fal 图片与视频生成"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "replicate-media-generation",
+      "source": {
+        "source": "local",
+        "path": "./plugins/内容创作/Replicate 图片与视频生成"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "comfyui-media-generation",
+      "source": {
+        "source": "local",
+        "path": "./plugins/内容创作/ComfyUI 本地图片与视频"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
     }
   ]
 }

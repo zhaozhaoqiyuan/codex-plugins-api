@@ -1,0 +1,10 @@
+{
+  "codex_api_mode": true,
+  "required_at_plugin_start": [],
+  "execution_requirements": [
+    "REPLICATE_API_TOKEN for this service, model access and sufficient service balance."
+  ],
+  "chatgpt_account_required": false,
+  "upstream_sdk_runtime_required": false,
+  "validation_scope": "Real Codex install/discovery and MCP operations; cloud contracts tested with local HTTP fixtures, local ComfyUI tested separately. No paid cloud calls in tests."
+}

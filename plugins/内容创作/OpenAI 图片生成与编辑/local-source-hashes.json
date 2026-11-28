@@ -1,0 +1,45 @@
+{
+  "storage": "zip-original-paths-v1",
+  "sources": [
+    {
+      "source": "openai-openai-python",
+      "archive": "sources.zip",
+      "files": [
+        {
+          "path": "src/openai/resources/images.py",
+          "sha256": "17f8c993540298c8d13ffd593e53982b55680c638399001398e2cb745e3ffb76"
+        },
+        {
+          "path": "src/openai/types/image_model.py",
+          "sha256": "77d7d62ece5f5be651336693d1e141f8bb421c3e2c604b8c07a87c62e4a709e6"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "636eb7d79da9bb6d515a4b3fd417aa26679eb3cf16396ddab4bc55fa74e616e4"
+        }
+      ]
+    },
+    {
+      "source": "user-media-skills",
+      "archive": "sources.zip",
+      "files": [
+        {
+          "path": "image-creator/SKILL.md",
+          "sha256": "108661c3b11bee9bc83e9b6d1df9f27eef1ea8594112ea1302e915ff29cb1b9a"
+        },
+        {
+          "path": "cn-image-prompt-optimizer/SKILL.md",
+          "sha256": "974d512dc09e667af51a8fb8f422ced2c8949d12876be6613e39c936665a8c29"
+        },
+        {
+          "path": "cn-image-prompt-optimizer/references/keyword-preferences.md",
+          "sha256": "bcdcc009de4a5041368407d29a38c0099bf44dc09418b9261d5b155e0d5afb82"
+        },
+        {
+          "path": "cn-image-prompt-optimizer/references/prompt-templates.md",
+          "sha256": "7f3d64788e95708d78c4bb18ccd48d16e0d64e572d994be45084c4879a79ea83"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "storage": "zip-original-paths-v1",
+  "sources": [
+    {
+      "source": "Comfy-Org-ComfyUI",
+      "archive": "sources.zip",
+      "files": [
+        {
+          "path": "script_examples/basic_api_example.py",
+          "sha256": "8bf77cd877f989445ca317efab08ae72c36071a2839bf1f0fc992e5907b005ec"
+        },
+        {
+          "path": "script_examples/websockets_api_example.py",
+          "sha256": "4a72a56f184092ee828b120e7920162f0499bfe11510d881d8df7fc2506e3532"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+        }
+      ]
+    },
+    {
+      "source": "user-local-media",
+      "archive": "sources.zip",
+      "files": [
+        {
+          "path": "local_media_mcp.py",
+          "sha256": "b29ac4d490e9320ac0975852662e5620a7429f17c727d3d48e3c31cd1a0fdf8e"
+        },
+        {
+          "path": "workflow_ui.py",
+          "sha256": "579a8f031ac3b1c04863b8a0ac418e14d22f428663df0d2bebfb9b7c307ff7ff"
+        },
+        {
+          "path": "README-使用说明.md",
+          "sha256": "af03e455b7582f81168d29a6f896678579fe45fa17f8e59cdebc972b733a3859"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Replicate 图片与视频生成"
+  short_description: "调用 Replicate 图片和视频模型，查看输入要求、跟踪任务并保存生成文件。"
+  default_prompt: "使用 $replicate-media-generation:generate-replicate-media 按我的实际要求完成任务，核对结果与限制。"

@@ -1,0 +1,16 @@
+{
+  "name": "replicate-media-generation",
+  "version": "1.0.0",
+  "description": "调用 Replicate 图片和视频模型，查看输入要求、跟踪任务并保存生成文件。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Replicate 图片与视频生成",
+    "shortDescription": "调用 Replicate 图片和视频模型，查看输入要求、跟踪任务并保存生成文件。",
+    "category": "Productivity"
+  },
+  "license": "MIT AND Apache-2.0",
+  "mcpServers": "./.mcp.json"
+}

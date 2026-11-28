@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenAI 图片生成与编辑"
+  short_description: "通过独立图片 API 生成或编辑图片，保存真实图像文件并保留任务记录。"
+  default_prompt: "使用 $openai-image-generation:generate-openai-media 按我的实际要求完成任务，核对结果与限制。"

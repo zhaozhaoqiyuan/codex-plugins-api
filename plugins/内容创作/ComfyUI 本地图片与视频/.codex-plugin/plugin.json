@@ -1,0 +1,16 @@
+{
+  "name": "comfyui-media-generation",
+  "version": "1.0.0",
+  "description": "连接本地 ComfyUI，运行已有图片和 Wan 视频工作流并保存真实生成文件。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "ComfyUI 本地图片与视频",
+    "shortDescription": "连接本地 ComfyUI，运行已有图片和 Wan 视频工作流并保存真实生成文件。",
+    "category": "Productivity"
+  },
+  "license": "MIT AND GPL-3.0-only",
+  "mcpServers": "./.mcp.json"
+}

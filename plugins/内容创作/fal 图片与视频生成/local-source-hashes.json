@@ -1,0 +1,37 @@
+{
+  "storage": "zip-original-paths-v1",
+  "sources": [
+    {
+      "source": "fal-ai-fal",
+      "archive": "sources.zip",
+      "files": [
+        {
+          "path": "projects/fal_client/src/fal_client/client.py",
+          "sha256": "8521ef96a7bbf67fc5cb0ed7930bfa8d5523bc8b275b06c4839b8030c6384a01"
+        },
+        {
+          "path": "projects/fal_client/src/fal_client/auth.py",
+          "sha256": "48f111d4648b2954ad68deee466bc1691ecee37fd6e8c688e459740b75d3eb9f"
+        },
+        {
+          "path": "projects/fal_client/README.md",
+          "sha256": "5e008b1e10379a6f3a2a53bf74219d397c0ce5030137bb0d78c7dbfe03ac4d94"
+        },
+        {
+          "path": "LICENSE",
+          "sha256": "c5cd488c00dea64e15d64d4a5a7832cede329f2c31a481890cf8a272107c4c45"
+        }
+      ]
+    },
+    {
+      "source": "user-media-skills",
+      "archive": "sources.zip",
+      "files": [
+        {
+          "path": "story-video-generator/SKILL.md",
+          "sha256": "3b4930f7e63a30bf08df7c0118427258ceefdd32ab3b4da1eb940b6f19ae9448"
+        }
+      ]
+    }
+  ]
+}

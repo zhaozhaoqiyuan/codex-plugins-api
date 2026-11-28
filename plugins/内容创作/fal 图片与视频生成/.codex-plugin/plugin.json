@@ -1,0 +1,16 @@
+{
+  "name": "fal-media-generation",
+  "version": "1.0.0",
+  "description": "通过 fal 队列提交图片或视频模型任务，查询进度、取消并下载生成结果。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "fal 图片与视频生成",
+    "shortDescription": "通过 fal 队列提交图片或视频模型任务，查询进度、取消并下载生成结果。",
+    "category": "Productivity"
+  },
+  "license": "MIT AND Apache-2.0",
+  "mcpServers": "./.mcp.json"
+}

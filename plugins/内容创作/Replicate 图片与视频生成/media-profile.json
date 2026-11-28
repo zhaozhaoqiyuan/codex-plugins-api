@@ -1,0 +1,11 @@
+{
+  "provider": "replicate",
+  "name": "replicate-media-generation",
+  "defaults": {
+    "apiBaseUrl": "https://api.replicate.com/v1",
+    "downloadHosts": [
+      "replicate.delivery"
+    ],
+    "credentialEnv": "REPLICATE_API_TOKEN"
+  }
+}
