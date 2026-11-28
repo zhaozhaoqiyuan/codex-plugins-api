@@ -49,6 +49,16 @@ assert state["plugins"]["office-suite"]["version"]=="1.0.2"
 assert new.exists() and (new/".env").exists()
 assert hashlib.sha256(custom_config.read_bytes()).hexdigest()==custom_hash
 print("UPDATE PASS: broken 1.0.3 rejected; working 1.0.2 retained",flush=True)
+config_path=home/"config.toml"
+text=config_path.read_text(encoding="utf-8-sig")
+enabled='[plugins."office-suite@codex-plugins-api"]\nenabled = true'
+assert enabled in text,text
+config_path.write_text(text.replace(enabled,enabled.replace('true','false')),encoding="utf-8")
+output=run(client/"sync.ps1","-Mode","Update","-ClientRoot",client)
+assert "office-suite disabled by user; unchanged." in output,output
+assert tomllib.loads(config_path.read_text(encoding="utf-8-sig"))["plugins"]["office-suite@codex-plugins-api"]["enabled"] is False
+assert new.exists() and hashlib.sha256(custom_config.read_bytes()).hexdigest()==custom_hash
+print("UPDATE PASS: user-disabled plugin stays disabled and skips broken candidate",flush=True)
 config=tomllib.loads((home/"config.toml").read_text(encoding="utf-8-sig"))
 for key,value in tomllib.loads(original_config).items(): assert config[key]==value,(key,config[key])
 assert (home/"auth.json").read_bytes()==auth
