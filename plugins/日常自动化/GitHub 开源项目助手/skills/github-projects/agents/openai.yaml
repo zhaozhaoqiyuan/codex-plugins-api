@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub 开源项目查询"
+  short_description: "查找 GitHub 开源仓库、读取问题和文本文件，核对仓库、分支、许可证与来源，不自动执行下载内容。"
+  default_prompt: "使用 $github-projects:github-projects 按我的实际要求完成任务，核对结果与限制。"

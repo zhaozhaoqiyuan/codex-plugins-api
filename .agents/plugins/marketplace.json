@@ -375,6 +375,42 @@
         "authentication": "ON_USE"
       },
       "category": "Productivity"
+    },
+    {
+      "name": "github-projects",
+      "source": {
+        "source": "local",
+        "path": "./plugins/日常自动化/GitHub 开源项目助手"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "local-file-workflows",
+      "source": {
+        "source": "local",
+        "path": "./plugins/日常自动化/本地文件整理"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "work-notes",
+      "source": {
+        "source": "local",
+        "path": "./plugins/日常自动化/工作笔记与任务复核"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
     }
   ]
 }

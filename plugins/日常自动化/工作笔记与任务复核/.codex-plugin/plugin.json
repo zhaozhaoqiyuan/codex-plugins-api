@@ -1,0 +1,16 @@
+{
+  "name": "work-notes",
+  "version": "1.0.0",
+  "description": "按用户要求保存和查询本地工作笔记，并拆解任务、记录操作与核对结果。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "工作笔记与任务复核",
+    "shortDescription": "按用户要求保存和查询本地工作笔记，并拆解任务、记录操作与核对结果。",
+    "category": "Productivity"
+  },
+  "license": "MIT",
+  "mcpServers": "./.mcp.json"
+}

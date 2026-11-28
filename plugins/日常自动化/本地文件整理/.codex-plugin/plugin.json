@@ -1,0 +1,16 @@
+{
+  "name": "local-file-workflows",
+  "version": "1.0.0",
+  "description": "按自然顺序查看文件、检测重复，并将明确选择的文件复制到新位置。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "本地文件整理",
+    "shortDescription": "按自然顺序查看文件、检测重复，并将明确选择的文件复制到新位置。",
+    "category": "Productivity"
+  },
+  "license": "MIT",
+  "mcpServers": "./.mcp.json"
+}

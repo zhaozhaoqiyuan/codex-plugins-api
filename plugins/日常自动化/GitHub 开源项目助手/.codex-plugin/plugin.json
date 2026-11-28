@@ -1,0 +1,16 @@
+{
+  "name": "github-projects",
+  "version": "1.0.0",
+  "description": "通过 GitHub REST 查询开源仓库、问题和文本文件，公开项目无需额外 Token。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "GitHub 开源项目助手",
+    "shortDescription": "通过 GitHub REST 查询开源仓库、问题和文本文件，公开项目无需额外 Token。",
+    "category": "Productivity"
+  },
+  "license": "MIT",
+  "mcpServers": "./.mcp.json"
+}

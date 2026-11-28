@@ -1,5 +1,7 @@
 """Exercise real Codex install/update commands in an isolated API-configured home."""
-import hashlib, json, os, pathlib, shutil, subprocess, sys, tomllib, uuid
+import asyncio, hashlib, json, os, pathlib, shutil, subprocess, sys, tomllib, uuid
+from mcp import ClientSession, StdioServerParameters
+from mcp.client.stdio import stdio_client
 repo=pathlib.Path(sys.argv[1]).resolve()
 work=pathlib.Path(sys.argv[2]).resolve()/("update-test-"+uuid.uuid4().hex[:8])
 fixture=work/"market";home=work/"codex-home";client=work/"client"
@@ -11,6 +13,17 @@ original_config='model = "gpt-5.1"\nmodel_provider = "customer-api"\n\n[model_pr
 auth=b'{"OPENAI_API_KEY":"test-not-a-real-key"}'
 (home/"auth.json").write_bytes(auth)
 env=dict(os.environ, CODEX_MARKET_TEST_KEY="test-not-a-real-key")
+env['CODEX_WORK_NOTES_DIR']=str(work/'notes-data')
+
+async def note_call(plugin_path, tool, arguments):
+    params=StdioServerParameters(command='powershell.exe',args=['-NoProfile','-NonInteractive','-ExecutionPolicy','Bypass','-File',str(plugin_path/'scripts/run.ps1')],cwd=str(plugin_path),env=env)
+    async with stdio_client(params) as (reader,writer):
+        async with ClientSession(reader,writer) as session:
+            await session.initialize()
+            result=await session.call_tool(tool,arguments)
+            assert not result.isError,result.content
+            value=result.structuredContent or json.loads(result.content[0].text)
+            return value.get('result',value)
 def run(script,*args,expected=0):
     process=subprocess.run(["powershell.exe","-NoProfile","-NonInteractive","-ExecutionPolicy","Bypass","-File",str(script),*map(str,args)],env=env,stdout=subprocess.PIPE,stderr=subprocess.STDOUT,encoding="utf-8",errors="replace",timeout=1200)
     (work/("run-"+str(len(list(work.glob("run-*.log"))))+".log")).write_text(process.stdout,encoding="utf-8")
@@ -20,6 +33,9 @@ run(repo/"tools/install.ps1","-NoSchedule","-Source",fixture,"-ClientRoot",clien
 state=json.loads((client/"state.json").read_text(encoding="utf-8-sig"))
 expected_count=len(json.loads((fixture/".agents/plugins/marketplace.json").read_text(encoding="utf-8-sig"))["plugins"])
 assert len(state["plugins"])==expected_count,state
+notes_before=pathlib.Path(state['plugins']['work-notes']['installedPath'])
+saved_note=asyncio.run(note_call(notes_before,'save_work_note',{'title':'更新保留验证','text':'客户笔记必须跨插件版本保留','tags':['验收']}))
+saved_note_hash=hashlib.sha256(pathlib.Path(saved_note['path']).read_bytes()).hexdigest()
 old=pathlib.Path(state["plugins"]["office-suite"]["installedPath"])
 (old/".env").write_text("CUSTOMER_SETTING=keep-me\n",encoding="utf-8")
 custom_config=pathlib.Path(env["CODEX_API_PLUGIN_CACHE"])/"config/office-suite.json"
@@ -33,12 +49,24 @@ manifest_file=office_source/".codex-plugin/plugin.json"
 manifest=json.loads(manifest_file.read_text(encoding="utf-8-sig"))
 manifest["version"]="1.0.2"
 manifest_file.write_text(json.dumps(manifest,ensure_ascii=False),encoding="utf-8")
+notes_source=fixture/next(p['source']['path'] for p in catalog['plugins'] if p['name']=='work-notes')
+notes_manifest_file=notes_source/'.codex-plugin/plugin.json'
+notes_manifest=json.loads(notes_manifest_file.read_text(encoding='utf-8-sig'))
+notes_manifest['version']='1.0.1'
+notes_manifest_file.write_text(json.dumps(notes_manifest,ensure_ascii=False),encoding='utf-8')
 run(client/"sync.ps1","-Mode","Update","-ClientRoot",client)
 state=json.loads((client/"state.json").read_text(encoding="utf-8-sig"))
 assert state["plugins"]["office-suite"]["version"]=="1.0.2",state
 new=pathlib.Path(state["plugins"]["office-suite"]["installedPath"])
 assert (new/".env").read_text(encoding="utf-8-sig")=="CUSTOMER_SETTING=keep-me\n"
 assert hashlib.sha256(custom_config.read_bytes()).hexdigest()==custom_hash
+assert state['plugins']['work-notes']['version']=='1.0.1'
+notes_after=pathlib.Path(state['plugins']['work-notes']['installedPath'])
+assert notes_after!=notes_before
+read_note=asyncio.run(note_call(notes_after,'read_work_note',{'note_id':saved_note['id']}))
+assert read_note['text']=='客户笔记必须跨插件版本保留'
+assert hashlib.sha256(pathlib.Path(saved_note['path']).read_bytes()).hexdigest()==saved_note_hash
+print('UPDATE PASS: work-notes 1.0.0 -> 1.0.1; actual saved note read after version switch; original bytes preserved',flush=True)
 print("UPDATE PASS: 1.0.1 -> 1.0.2, external settings and legacy .env preserved",flush=True)
 manifest["version"]="1.0.3"
 manifest_file.write_text(json.dumps(manifest,ensure_ascii=False),encoding="utf-8")

@@ -1,0 +1,63 @@
+{
+  "sources": [
+    {
+      "source": "open-memory-system",
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "2b94609d7e8ae83aa9a894f981c8916f749e7c67f5bcb083fa14e6fd05c0da42"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "fb0f8a47c6745478d34eb92a3207be8345a76afbad88daf05da6814facdf1915"
+        },
+        {
+          "path": "crons/memory-crons.txt",
+          "sha256": "cab84ffd3812bef26da550e4967e34344a315998211c979f7b3516f633caab4a"
+        },
+        {
+          "path": "scripts/distill_l2.py",
+          "sha256": "51d646285b1eba5f23559b0dbeaf4fc6d9a0ddcf1f0a9e02644f7ad3f9cf8e2f"
+        },
+        {
+          "path": "scripts/memory.py",
+          "sha256": "2012e1f79a09bf66b6b370791026838203d436e201332de3801b0743e7f4224f"
+        },
+        {
+          "path": "scripts/auto-load-memory/handler.js",
+          "sha256": "e36488ab9a45d284a34c45806f747b7e8a36917a4d5adec85f2e4789b8eedf5d"
+        },
+        {
+          "path": "scripts/auto-load-memory/HOOK.md",
+          "sha256": "89cb325c9255b1bf0189ca9f5440d84e301dfe2ef79c268f6194f3e53b57c2c6"
+        },
+        {
+          "path": "scripts/auto-save-memory/handler.js",
+          "sha256": "577ca8162e8b51ab42f8da839d6a16849b8ab8fb7bbd48a32ed943b1082627d3"
+        },
+        {
+          "path": "scripts/auto-save-memory/HOOK.md",
+          "sha256": "97a3ed9e1a69ddfbaecda88012eb5481b12ea38ce6b83c466e59c3ad22a5f20a"
+        }
+      ]
+    },
+    {
+      "source": "openclaw-assistant",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "fda07075d904ed1111e7d7fc82690ac865de59946ac22541f2cd6e13a002b2ea"
+        }
+      ]
+    },
+    {
+      "source": "openclaw-self-evolution-pack",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "bf156e00a51717f05d3304fcbc4c48844d5ec161ca01a29f4273fc06252c4aa2"
+        }
+      ]
+    }
+  ]
+}
