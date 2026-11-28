@@ -27,7 +27,9 @@ settings=json.loads(custom_config.read_text(encoding="utf-8-sig"))
 settings["customerNote"]="保留客户自定义配置"
 custom_config.write_text(json.dumps(settings,ensure_ascii=False),encoding="utf-8")
 custom_hash=hashlib.sha256(custom_config.read_bytes()).hexdigest()
-manifest_file=fixture/"plugins/办公效率/office-suite/.codex-plugin/plugin.json"
+catalog=json.loads((fixture/".agents/plugins/marketplace.json").read_text(encoding="utf-8-sig"))
+office_source=fixture/next(p["source"]["path"] for p in catalog["plugins"] if p["name"]=="office-suite")
+manifest_file=office_source/".codex-plugin/plugin.json"
 manifest=json.loads(manifest_file.read_text(encoding="utf-8-sig"))
 manifest["version"]="1.0.2"
 manifest_file.write_text(json.dumps(manifest,ensure_ascii=False),encoding="utf-8")
@@ -40,7 +42,7 @@ assert hashlib.sha256(custom_config.read_bytes()).hexdigest()==custom_hash
 print("UPDATE PASS: 1.0.1 -> 1.0.2, external settings and legacy .env preserved",flush=True)
 manifest["version"]="1.0.3"
 manifest_file.write_text(json.dumps(manifest,ensure_ascii=False),encoding="utf-8")
-entry=fixture/"plugins/办公效率/office-suite/scripts/office_tools.py"
+entry=office_source/"scripts/office_tools.py"
 source=entry.read_text(encoding="utf-8-sig")
 entry.write_text(source.replace("if args.check:","if args.check:\n        raise RuntimeError('intentional broken release fixture')"),encoding="utf-8")
 run(client/"sync.ps1","-Mode","Update","-ClientRoot",client,expected=1)

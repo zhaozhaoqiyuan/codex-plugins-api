@@ -8,7 +8,7 @@
       "name": "office-suite",
       "source": {
         "source": "local",
-        "path": "./plugins/办公效率/office-suite"
+        "path": "./plugins/办公效率/Office 文档助手"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -20,7 +20,7 @@
       "name": "markitdown",
       "source": {
         "source": "local",
-        "path": "./plugins/办公效率/markitdown"
+        "path": "./plugins/办公效率/文档转 Markdown"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -32,7 +32,7 @@
       "name": "pdf-toolkit",
       "source": {
         "source": "local",
-        "path": "./plugins/办公效率/pdf-toolkit"
+        "path": "./plugins/办公效率/PDF 实用工具"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -44,7 +44,7 @@
       "name": "excel-workbench",
       "source": {
         "source": "local",
-        "path": "./plugins/办公效率/excel-workbench"
+        "path": "./plugins/办公效率/Excel 表格工作台"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -56,7 +56,7 @@
       "name": "word-workbench",
       "source": {
         "source": "local",
-        "path": "./plugins/办公效率/word-workbench"
+        "path": "./plugins/办公效率/Word 文档排版与模板"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -68,7 +68,7 @@
       "name": "presentation-workbench",
       "source": {
         "source": "local",
-        "path": "./plugins/办公效率/presentation-workbench"
+        "path": "./plugins/办公效率/PPT 汇报制作"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -80,7 +80,7 @@
       "name": "office-data-insights",
       "source": {
         "source": "local",
-        "path": "./plugins/办公效率/office-data-insights"
+        "path": "./plugins/办公效率/办公数据理解"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -92,7 +92,7 @@
       "name": "office-workflows",
       "source": {
         "source": "local",
-        "path": "./plugins/办公效率/office-workflows"
+        "path": "./plugins/办公效率/日常办公写作与计划"
       },
       "policy": {
         "installation": "AVAILABLE",

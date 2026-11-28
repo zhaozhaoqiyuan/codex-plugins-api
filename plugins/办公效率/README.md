@@ -1,8 +1,8 @@
 # 办公效率插件清单
 
-本分类共 **8 个 Codex 插件**，全部位于 `plugins/办公效率/<插件标识>/`，通过 `.agents/plugins/marketplace.json` 登记。支持范围：Windows x64、Codex 插件命令、API 登录；不依赖 ChatGPT 账号连接器。
+本分类共 **8 个 Codex 插件**，全部位于 `plugins/办公效率/<中文插件名>/`，通过 `.agents/plugins/marketplace.json` 登记。支持范围：Windows x64、Codex 插件命令、API 登录；不依赖 ChatGPT 账号连接器。
 
-| 插件 | 标识 / 文件夹 | 版本 | 主要用途 |
+| 插件 / 文件夹名称 | 内部标识 | 版本 | 主要用途 |
 |---|---|---|---|
 | Office 文档助手 | `office-suite` | 1.0.1 | Word、Excel、PPT 的基础创建与读取 |
 | 文档转 Markdown | `markitdown` | 1.0.0 | PDF / Word / Excel / PPT 转 Markdown |
@@ -12,6 +12,8 @@
 | PPT 汇报制作 | `presentation-workbench` | 1.0.0 | 商务布局、双栏、可编辑图表、表格、图片、备注 |
 | 办公数据理解 | `office-data-insights` | 1.0.0 | 缺失、重复、指标、异常、分组、清洗和多表匹配 |
 | 日常办公写作与计划 | `office-workflows` | 1.0.0 | 会议纪要、邮件通知、周报复盘、工作计划 |
+
+文件夹名称与插件显示名称一致。内部英文标识保持不变，供 Codex 安装、版本更新和客户配置文件使用；例如 `plugins/办公效率/Excel 表格工作台/` 对应内部标识 `excel-workbench`。
 
 ## 如何选择
 

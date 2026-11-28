@@ -16,6 +16,10 @@ OUT = pathlib.Path(sys.argv[2]).resolve()
 OUT.mkdir(parents=True, exist_ok=False)
 
 def plugin_path(name):
+    catalog_file = ROOT / ".agents/plugins/marketplace.json"
+    if catalog_file.exists():
+        catalog = json.loads(catalog_file.read_text(encoding="utf-8-sig"))
+        return ROOT / next(p["source"]["path"] for p in catalog["plugins"] if p["name"] == name)
     direct = ROOT / "plugins" / "办公效率" / name
     if direct.exists():
         return direct

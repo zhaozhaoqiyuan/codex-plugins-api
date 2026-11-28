@@ -12,7 +12,12 @@ def data(result):
     if result.structuredContent is not None: return result.structuredContent
     return json.loads(result.content[0].text)
 async def session(name, fn):
-    plugin=ROOT/"plugins"/"办公效率"/name
+    catalog_file=ROOT/".agents/plugins/marketplace.json"
+    if catalog_file.exists():
+        catalog=json.loads(catalog_file.read_text(encoding="utf-8-sig"))
+        plugin=ROOT/next(p["source"]["path"] for p in catalog["plugins"] if p["name"]==name)
+    else:
+        plugin=ROOT/"plugins"/"办公效率"/name
     if not plugin.exists():
         manifests=list((ROOT/"plugins/cache/codex-plugins-api"/name).glob("*/.codex-plugin/plugin.json"))
         plugin=max(manifests,key=lambda p:tuple(map(int,p.parent.parent.name.split(".")))).parent.parent
