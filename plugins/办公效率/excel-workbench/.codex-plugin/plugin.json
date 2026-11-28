@@ -1,0 +1,16 @@
+{
+  "name": "excel-workbench",
+  "version": "1.0.0",
+  "description": "创建和编辑表格、公式、筛选、格式、图表与透视表。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Excel 表格工作台",
+    "shortDescription": "创建和编辑表格、公式、筛选、格式、图表与透视表。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

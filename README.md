@@ -15,7 +15,7 @@
 
 | 分类 | 本批插件 | 状态 |
 | --- | --- | --- |
-| 办公效率 | Office 文档助手、文档转 Markdown、PDF 实用工具 | 本批验证与发布 |
+| 办公效率 | 8 个插件，覆盖 Excel、Word、PPT、PDF、文档转换、数据理解和办公写作 | 已发布，见[完整清单](plugins/办公效率/README.md) |
 | 学习研究 | 待下一批确认 | 尚未收录 |
 | 数据分析 | 待下一批确认 | 尚未收录 |
 | 金融研究 | 待下一批确认 | 尚未收录 |
@@ -54,8 +54,8 @@ allowedRoot 为 null 时使用当前用户可访问的本地文件；配置目�
 
 ## 能力范围与验证
 
-本市场按 Windows x64、Python 3.12 和 Codex CLI 0.171.0 验证。Python 环境由启动器自动准备，依赖按 requirements.lock.txt 的版本及 SHA256 安装。首次联网准备成功后，文档处理在本地执行。
+本市场按 Windows x64、Python 3.12 和 Codex CLI 0.171.0 验证。Python 环境由启动器自动准备，依赖按 requirements.lock.txt 的版本及 SHA256 安装。首次联网准备成功后，文档处理在本地执行。办公写作由客户当前配置的模型完成，相关 API 调用遵循客户既有配置。
 
-Office 工具生成可编辑的基本文档和幻灯片；Excel 公式保存但不计算。PDF 不含 OCR，不支持加密文档。文档转 Markdown 提取内容，不复刻原始排版。具体限制见 plugins/办公效率/README.md。软件与网络条件会变化，不作“任何电脑永不报错”的承诺。
+Office 工具生成可编辑的基本文档和幻灯片；基础 Office 工具保存 Excel 公式但不计算；新增 Excel 工作台提供上游支持的公式计算、图表和透视表。PDF 不含 OCR，不支持加密文档。文档转 Markdown 提取内容，不复刻原始排版。具体限制见 plugins/办公效率/README.md。软件与网络条件会变化，不作“任何电脑永不报错”的承诺。
 
 开源来源及修改记录保留在各插件中。MarkItDown 集成来自 dorlanpabon/markitdown-codex（MIT），其余封装和安装工具采用本仓库 MIT 许可证。

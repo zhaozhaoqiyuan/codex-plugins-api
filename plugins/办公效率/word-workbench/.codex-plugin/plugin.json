@@ -1,0 +1,16 @@
+{
+  "name": "word-workbench",
+  "version": "1.0.0",
+  "description": "模板填充、中文排版、页眉页脚、表格美化、批量文字替换。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Word 文档排版与模板",
+    "shortDescription": "模板填充、中文排版、页眉页脚、表格美化、批量文字替换。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

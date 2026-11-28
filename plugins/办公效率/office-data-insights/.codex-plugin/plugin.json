@@ -1,0 +1,16 @@
+{
+  "name": "office-data-insights",
+  "version": "1.0.0",
+  "description": "分析 Excel 和 CSV 的字段、缺失、重复、统计指标、分组和异常，生成分析报告。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "办公数据理解",
+    "shortDescription": "分析 Excel 和 CSV 的字段、缺失、重复、统计指标、分组和异常，生成分析报告。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

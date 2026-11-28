@@ -39,6 +39,66 @@
         "authentication": "ON_USE"
       },
       "category": "Productivity"
+    },
+    {
+      "name": "excel-workbench",
+      "source": {
+        "source": "local",
+        "path": "./plugins/办公效率/excel-workbench"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "word-workbench",
+      "source": {
+        "source": "local",
+        "path": "./plugins/办公效率/word-workbench"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "presentation-workbench",
+      "source": {
+        "source": "local",
+        "path": "./plugins/办公效率/presentation-workbench"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "office-data-insights",
+      "source": {
+        "source": "local",
+        "path": "./plugins/办公效率/office-data-insights"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "office-workflows",
+      "source": {
+        "source": "local",
+        "path": "./plugins/办公效率/office-workflows"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
     }
   ]
 }

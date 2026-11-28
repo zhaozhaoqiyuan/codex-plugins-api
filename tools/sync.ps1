@@ -118,7 +118,7 @@ try {
    $old=$ErrorActionPreference;$ErrorActionPreference='Continue';$health=& powershell.exe @healthArgs 2> $healthLog;$code=$LASTEXITCODE;$ErrorActionPreference=$old
    if($code -ne 0){throw ($name+' candidate check failed; existing plugin retained. See '+$healthLog)}
    $healthResult=($health -join [Environment]::NewLine)|ConvertFrom-Json;if(-not $healthResult.ok){throw 'Candidate health check did not report success.'}
-   $legacyBackup=Join-Path $ClientRoot ('preserved-config\'+$name)
+   $legacyBackup=Join-Path $ClientRoot ('preserved-config\'+$name+'\'+$runId)
    if($oldState.ContainsKey($name) -and $oldState[$name].installedPath){
     foreach($relative in @('config','.env','settings.local.json','config.local.json','.mcp.local.json')){
      $oldConfig=Join-Path $oldState[$name].installedPath $relative

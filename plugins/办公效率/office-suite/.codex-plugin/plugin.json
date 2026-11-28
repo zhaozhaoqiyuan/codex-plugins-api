@@ -1,6 +1,6 @@
 {
   "name": "office-suite",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "本地创建 Word、Excel、PPT，读取文档、编辑单元格并另存。",
   "author": {
     "name": "zhaozhaoqiyuan"

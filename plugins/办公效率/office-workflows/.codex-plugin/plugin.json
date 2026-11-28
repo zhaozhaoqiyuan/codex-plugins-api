@@ -1,0 +1,15 @@
+{
+  "name": "office-workflows",
+  "version": "1.0.0",
+  "description": "会议纪要、工作邮件、周报复盘、项目计划等常见办公写作流程。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "日常办公写作与计划",
+    "shortDescription": "会议纪要、邮件与通知、周报、项目计划。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

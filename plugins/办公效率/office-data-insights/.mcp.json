@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "office-data-insights": {
+      "command": "powershell.exe",
+      "args": [
+        "-NoLogo",
+        "-NoProfile",
+        "-NonInteractive",
+        "-ExecutionPolicy",
+        "Bypass",
+        "-File",
+        "scripts/run.ps1"
+      ],
+      "cwd": ".",
+      "startup_timeout_sec": 1200,
+      "tool_timeout_sec": 180
+    }
+  }
+}

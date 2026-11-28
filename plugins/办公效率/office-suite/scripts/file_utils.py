@@ -28,6 +28,11 @@ def new_path(value, suffix):
     if not p.is_absolute() or "://" in value or value.startswith(("\\\\", "//")):
         raise ValueError("Output must be an absolute local path.")
     p = p.resolve()
+    allowed = os.environ.get("CODEX_API_ALLOWED_ROOT")
+    if allowed and not p.is_relative_to(Path(allowed).resolve()):
+        raise ValueError("Output is outside the configured allowedRoot.")
+    if str(p).startswith(("\\\\", "//")):
+        raise ValueError("Network shares are not supported.")
     if p.suffix.lower() != suffix or not p.parent.is_dir():
         raise ValueError("Check the output extension and existing parent directory.")
     if p.exists():

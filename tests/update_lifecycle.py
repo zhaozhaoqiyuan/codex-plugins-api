@@ -18,7 +18,8 @@ def run(script,*args,expected=0):
     return process.stdout
 run(repo/"tools/install.ps1","-NoSchedule","-Source",fixture,"-ClientRoot",client,"-CodexHome",home)
 state=json.loads((client/"state.json").read_text(encoding="utf-8-sig"))
-assert len(state["plugins"])==3,state
+expected_count=len(json.loads((fixture/".agents/plugins/marketplace.json").read_text(encoding="utf-8-sig"))["plugins"])
+assert len(state["plugins"])==expected_count,state
 old=pathlib.Path(state["plugins"]["office-suite"]["installedPath"])
 (old/".env").write_text("CUSTOMER_SETTING=keep-me\n",encoding="utf-8")
 custom_config=pathlib.Path(env["CODEX_API_PLUGIN_CACHE"])/"config/office-suite.json"
@@ -28,26 +29,26 @@ custom_config.write_text(json.dumps(settings,ensure_ascii=False),encoding="utf-8
 custom_hash=hashlib.sha256(custom_config.read_bytes()).hexdigest()
 manifest_file=fixture/"plugins/办公效率/office-suite/.codex-plugin/plugin.json"
 manifest=json.loads(manifest_file.read_text(encoding="utf-8-sig"))
-manifest["version"]="1.0.1"
+manifest["version"]="1.0.2"
 manifest_file.write_text(json.dumps(manifest,ensure_ascii=False),encoding="utf-8")
 run(client/"sync.ps1","-Mode","Update","-ClientRoot",client)
 state=json.loads((client/"state.json").read_text(encoding="utf-8-sig"))
-assert state["plugins"]["office-suite"]["version"]=="1.0.1",state
+assert state["plugins"]["office-suite"]["version"]=="1.0.2",state
 new=pathlib.Path(state["plugins"]["office-suite"]["installedPath"])
 assert (new/".env").read_text(encoding="utf-8-sig")=="CUSTOMER_SETTING=keep-me\n"
 assert hashlib.sha256(custom_config.read_bytes()).hexdigest()==custom_hash
-print("UPDATE PASS: 1.0.0 -> 1.0.1, external settings and legacy .env preserved",flush=True)
-manifest["version"]="1.0.2"
+print("UPDATE PASS: 1.0.1 -> 1.0.2, external settings and legacy .env preserved",flush=True)
+manifest["version"]="1.0.3"
 manifest_file.write_text(json.dumps(manifest,ensure_ascii=False),encoding="utf-8")
 entry=fixture/"plugins/办公效率/office-suite/scripts/office_tools.py"
 source=entry.read_text(encoding="utf-8-sig")
 entry.write_text(source.replace("if args.check:","if args.check:\n        raise RuntimeError('intentional broken release fixture')"),encoding="utf-8")
 run(client/"sync.ps1","-Mode","Update","-ClientRoot",client,expected=1)
 state=json.loads((client/"state.json").read_text(encoding="utf-8-sig"))
-assert state["plugins"]["office-suite"]["version"]=="1.0.1"
+assert state["plugins"]["office-suite"]["version"]=="1.0.2"
 assert new.exists() and (new/".env").exists()
 assert hashlib.sha256(custom_config.read_bytes()).hexdigest()==custom_hash
-print("UPDATE PASS: broken 1.0.2 rejected; working 1.0.1 retained",flush=True)
+print("UPDATE PASS: broken 1.0.3 rejected; working 1.0.2 retained",flush=True)
 config=tomllib.loads((home/"config.toml").read_text(encoding="utf-8-sig"))
 for key,value in tomllib.loads(original_config).items(): assert config[key]==value,(key,config[key])
 assert (home/"auth.json").read_bytes()==auth

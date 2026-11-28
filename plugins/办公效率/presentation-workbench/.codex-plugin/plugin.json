@@ -1,0 +1,16 @@
+{
+  "name": "presentation-workbench",
+  "version": "1.0.0",
+  "description": "商务主题、标题和双栏布局、可编辑图表与表格、模板和文字修改。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "PPT 汇报制作",
+    "shortDescription": "商务主题、标题和双栏布局、可编辑图表与表格、模板和文字修改。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

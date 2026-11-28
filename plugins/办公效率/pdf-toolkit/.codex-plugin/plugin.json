@@ -1,6 +1,6 @@
 {
   "name": "pdf-toolkit",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "本地 PDF 提取、合并、拆分、PNG 预览和中文文本生成 PDF。",
   "author": {
     "name": "zhaozhaoqiyuan"
