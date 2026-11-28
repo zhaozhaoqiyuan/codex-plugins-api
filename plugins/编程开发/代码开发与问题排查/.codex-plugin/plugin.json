@@ -1,0 +1,15 @@
+{
+  "name": "coding-workbench",
+  "version": "1.0.0",
+  "description": "根据现有项目实现功能、复现问题并验证修复，保留用户已有代码与配置。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "代码开发与问题排查",
+    "shortDescription": "根据现有项目实现功能、复现问题并验证修复，保留用户已有代码与配置。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

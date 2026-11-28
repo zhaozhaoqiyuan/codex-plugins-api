@@ -279,6 +279,54 @@
         "authentication": "ON_USE"
       },
       "category": "Productivity"
+    },
+    {
+      "name": "coding-workbench",
+      "source": {
+        "source": "local",
+        "path": "./plugins/编程开发/代码开发与问题排查"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "code-review-refactor",
+      "source": {
+        "source": "local",
+        "path": "./plugins/编程开发/代码审查与重构"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "legacy-language-workbench",
+      "source": {
+        "source": "local",
+        "path": "./plugins/编程开发/C 与 C# 项目维护"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "requirements-prototype",
+      "source": {
+        "source": "local",
+        "path": "./plugins/编程开发/需求分析与交互原型"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
     }
   ]
 }

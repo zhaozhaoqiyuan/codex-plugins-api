@@ -1,0 +1,15 @@
+{
+  "name": "code-review-refactor",
+  "version": "1.0.0",
+  "description": "对照需求和项目约定审查代码，并在验证行为的前提下改进结构。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "代码审查与重构",
+    "shortDescription": "对照需求和项目约定审查代码，并在验证行为的前提下改进结构。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

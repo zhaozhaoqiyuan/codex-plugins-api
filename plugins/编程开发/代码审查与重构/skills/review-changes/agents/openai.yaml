@@ -1,0 +1,4 @@
+interface:
+  display_name: "代码变更审查"
+  short_description: "对照实际需求和仓库约定审查代码变更，给出可复现的问题、位置、影响与优先级。"
+  default_prompt: "使用 $code-review-refactor:review-changes 按我的实际要求完成任务，核对结果与限制。"

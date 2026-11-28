@@ -1,0 +1,15 @@
+{
+  "name": "requirements-prototype",
+  "version": "1.0.0",
+  "description": "将产品需求拆成可验证范围，使用现有技术栈实现能演示的界面或逻辑原型。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "需求分析与交互原型",
+    "shortDescription": "将产品需求拆成可验证范围，使用现有技术栈实现能演示的界面或逻辑原型。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,60 @@
+{
+  "sources": [
+    {
+      "source": "ai-coder",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "56f43a0b4af36f62828c534e9cf4edcf82c295486cd6bacd8b235c9bfa685dc4"
+        }
+      ]
+    },
+    {
+      "source": "code-expert",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "6aab289d6822d18b4aaff840e6f34d9a686ef4531069269a10f502703a9ce7a4"
+        }
+      ]
+    },
+    {
+      "source": "mattpocock-diagnosing-bugs",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "9fa4eeeeda5ed5220efc1ea8184c30d9b8e6b3c00bdfbbff23942c7b1c071d5c"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "201e45543b9093db13837cfa84754da50506adcc09334e258d2f9d3146379897"
+        },
+        {
+          "path": "scripts/hitl-loop.template.sh",
+          "sha256": "f293ac2ef14f27309efbb6457a43ae6bdc47b4d7d209b91956b98620bf655c86"
+        }
+      ]
+    },
+    {
+      "source": "mattpocock-tdd",
+      "files": [
+        {
+          "path": "mocking.md",
+          "sha256": "5146451dc9f1229a5cf95d370fd9e2fdeabb71df320e951cd61544fb4c32d168"
+        },
+        {
+          "path": "SKILL.md",
+          "sha256": "5198a86890bff1c1a6379d24bd74bc9bd44dab9b0184fc05eb08b246b5a07410"
+        },
+        {
+          "path": "tests.md",
+          "sha256": "5c993ba791affdf16490e77bfb634c9cffc4af5122ed05a6d7a9789aba1f517d"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "sha256": "c03b3189030b0ddc8da8a265a9f8d719f5d7e663270af1514b63dbb056bec570"
+        }
+      ]
+    }
+  ]
+}

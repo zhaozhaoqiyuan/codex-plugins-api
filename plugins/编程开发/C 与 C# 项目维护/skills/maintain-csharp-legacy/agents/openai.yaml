@@ -1,0 +1,4 @@
+interface:
+  display_name: "旧版 C# 项目维护"
+  short_description: "依据旧版 C# 和 .NET 项目目标修复代码，保留框架兼容性、配置与现有部署约束。"
+  default_prompt: "使用 $legacy-language-workbench:maintain-csharp-legacy 按我的实际要求完成任务，核对结果与限制。"

@@ -1,0 +1,15 @@
+{
+  "name": "legacy-language-workbench",
+  "version": "1.0.0",
+  "description": "维护 C 与旧版 C# 项目，遵循现有编译器、目标框架、ABI 和部署环境。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "C 与 C# 项目维护",
+    "shortDescription": "维护 C 与旧版 C# 项目，遵循现有编译器、目标框架、ABI 和部署环境。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

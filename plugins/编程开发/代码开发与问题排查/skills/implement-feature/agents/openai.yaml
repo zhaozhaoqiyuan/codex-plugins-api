@@ -1,0 +1,4 @@
+interface:
+  display_name: "功能开发与验证"
+  short_description: "依据现有仓库和需求实现功能，沿用项目技术栈，核对行为、错误处理和相关测试后交付。"
+  default_prompt: "使用 $coding-workbench:implement-feature 按我的实际要求完成任务，核对结果与限制。"

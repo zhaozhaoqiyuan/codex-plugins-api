@@ -1,0 +1,4 @@
+interface:
+  display_name: "问题复现与修复"
+  short_description: "用可观察的失败现象定位缺陷或性能回退，比较假设、验证修复并报告未能复现的限制。"
+  default_prompt: "使用 $coding-workbench:diagnose-bug 按我的实际要求完成任务，核对结果与限制。"

@@ -1,0 +1,22 @@
+{
+  "sources": [
+    {
+      "source": "c-senior-engineer",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "cd11312247c5c4790582ea855f2b3afc42f7507b7df80e0a35fda2a42a4de882"
+        }
+      ]
+    },
+    {
+      "source": "csharp-legacy-expert",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "97445424c6001f40dc338c87e0751c2e8beea3ba370a93c5ed2c1b82efd02ade"
+        }
+      ]
+    }
+  ]
+}
