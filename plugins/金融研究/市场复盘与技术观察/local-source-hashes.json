@@ -1,0 +1,31 @@
+{
+  "sources": [
+    {
+      "source": "ac-stock-ultrashort",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "8d27d8f4f5118e201f7ef5729bcb9153bbf10d946a44a58ed0cc1dafdb9f42c6"
+        }
+      ]
+    },
+    {
+      "source": "three-line-dragon-stock",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "1c851e1cb5973ff0a3632285d8c0f6db0129c7ac4602a5dfcc1645f6169414a3"
+        }
+      ]
+    },
+    {
+      "source": "crypto-trading-master",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "ea1270630aebc753bffbb7301a63ddcbb7bdc172be31747bfea757e728e8bfbb"
+        }
+      ]
+    }
+  ]
+}

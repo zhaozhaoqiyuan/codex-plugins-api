@@ -1,0 +1,15 @@
+{
+  "name": "company-financial-research",
+  "version": "1.0.0",
+  "description": "核对公司报表、经营模式和估值假设，基于可核实资料进行研究。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "公司财报与估值",
+    "shortDescription": "核对公司报表、经营模式和估值假设，基于可核实资料进行研究。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

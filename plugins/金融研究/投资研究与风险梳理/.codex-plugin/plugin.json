@@ -1,0 +1,15 @@
+{
+  "name": "investment-research",
+  "version": "1.0.0",
+  "description": "整理基本面、事件和风险证据，形成有来源、有假设的投资研究报告。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "投资研究与风险梳理",
+    "shortDescription": "整理基本面、事件和风险证据，形成有来源、有假设的投资研究报告。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

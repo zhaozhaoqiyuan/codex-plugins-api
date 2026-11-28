@@ -1,0 +1,4 @@
+interface:
+  display_name: "金融数据来源与导入"
+  short_description: "核对金融数据的来源、代码、复权、周期和权限，优先使用已有文件，明确可选行情服务条件。"
+  default_prompt: "使用 $financial-data-sources:financial-data-sources 按我的实际要求完成任务，核对结果与限制。"

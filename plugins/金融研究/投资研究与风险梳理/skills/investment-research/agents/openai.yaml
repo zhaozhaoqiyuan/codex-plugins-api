@@ -1,0 +1,4 @@
+interface:
+  display_name: "投资研究与风险梳理"
+  short_description: "结合可核实的基本面、事件和价格资料整理研究论点、反证与风险，说明数据日期和研究限制。"
+  default_prompt: "使用 $investment-research:investment-research 按我的实际要求完成任务，核对结果与限制。"

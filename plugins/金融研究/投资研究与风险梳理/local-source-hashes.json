@@ -1,0 +1,22 @@
+{
+  "sources": [
+    {
+      "source": "investment-research-analyst",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "34ac4ffb3d1b90e11029d7816cd7d8e73fd1435c7aced996472a1ca03791bcf8"
+        }
+      ]
+    },
+    {
+      "source": "stock-investment-expert-zip",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "dbdce919e0511df7609329f66ddcf9655c6a09ff97593df9307dc1a3522dedb7"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "加密市场资料研究"
+  short_description: "整理加密资产的市场、项目、供给和链上资料，核实来源与时间并评估数据和杠杆风险。"
+  default_prompt: "使用 $market-review:crypto-research 按我的实际要求完成任务，核对结果与限制。"

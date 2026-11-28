@@ -1,0 +1,15 @@
+{
+  "name": "financial-data-sources",
+  "version": "1.0.0",
+  "description": "识别金融数据口径、权限和时效，支持用户已有文件的研究与导入规划。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "金融数据来源与导入",
+    "shortDescription": "识别金融数据口径、权限和时效，支持用户已有文件的研究与导入规划。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

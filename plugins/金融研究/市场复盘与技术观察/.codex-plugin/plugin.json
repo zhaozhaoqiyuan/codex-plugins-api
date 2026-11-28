@@ -1,0 +1,15 @@
+{
+  "name": "market-review",
+  "version": "1.0.0",
+  "description": "核对行情样本、技术观察和加密市场证据，形成复盘与研究记录。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "市场复盘与技术观察",
+    "shortDescription": "核对行情样本、技术观察和加密市场证据，形成复盘与研究记录。",
+    "category": "Productivity"
+  },
+  "license": "MIT"
+}

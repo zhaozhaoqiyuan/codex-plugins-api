@@ -1,0 +1,22 @@
+{
+  "sources": [
+    {
+      "source": "company-value-analyzer",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "f277f9d7557caf725cf3c348af281cafed55101a27265a2a1d20ae2363059352"
+        }
+      ]
+    },
+    {
+      "source": "stock-financial-analysis",
+      "files": [
+        {
+          "path": "SKILL.md",
+          "sha256": "d62b28fd2c48e29fdb23e3b983881684a3da23fd990f8375f89d4e5543deea52"
+        }
+      ]
+    }
+  ]
+}

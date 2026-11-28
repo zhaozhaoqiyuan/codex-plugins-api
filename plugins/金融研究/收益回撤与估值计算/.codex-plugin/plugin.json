@@ -1,0 +1,16 @@
+{
+  "name": "financial-calculations",
+  "version": "1.0.0",
+  "description": "用本地数据计算历史收益、波动、回撤和 Sharpe，并计算明确假设的 DCF 情景。",
+  "author": {
+    "name": "zhaozhaoqiyuan"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "收益回撤与估值计算",
+    "shortDescription": "用本地数据计算历史收益、波动、回撤和 Sharpe，并计算明确假设的 DCF 情景。",
+    "category": "Productivity"
+  },
+  "license": "MIT AND Apache-2.0",
+  "mcpServers": "./.mcp.json"
+}

@@ -219,6 +219,66 @@
         "authentication": "ON_USE"
       },
       "category": "Productivity"
+    },
+    {
+      "name": "company-financial-research",
+      "source": {
+        "source": "local",
+        "path": "./plugins/金融研究/公司财报与估值"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "investment-research",
+      "source": {
+        "source": "local",
+        "path": "./plugins/金融研究/投资研究与风险梳理"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "market-review",
+      "source": {
+        "source": "local",
+        "path": "./plugins/金融研究/市场复盘与技术观察"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "financial-data-sources",
+      "source": {
+        "source": "local",
+        "path": "./plugins/金融研究/金融数据来源与导入"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "financial-calculations",
+      "source": {
+        "source": "local",
+        "path": "./plugins/金融研究/收益回撤与估值计算"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
     }
   ]
 }

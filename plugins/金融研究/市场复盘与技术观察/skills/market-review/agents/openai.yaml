@@ -1,0 +1,4 @@
+interface:
+  display_name: "市场复盘与技术观察"
+  short_description: "依据已验证的行情和成交量复盘市场、均线与题材，记录观察条件、风险和数据时点。"
+  default_prompt: "使用 $market-review:market-review 按我的实际要求完成任务，核对结果与限制。"
