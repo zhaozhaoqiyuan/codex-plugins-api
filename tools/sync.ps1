@@ -47,6 +47,22 @@ function Find-Codex {
  if($app){$candidate=Join-Path $app.InstallLocation 'app\resources\codex.exe';if(Test-Path -LiteralPath $candidate){return $candidate}}
  throw 'Codex CLI not found. Install/update Codex Desktop or the official Codex CLI, then run install-all.cmd again.'
 }
+function Use-WindowsProxy {
+ if($env:HTTPS_PROXY -or $env:ALL_PROXY){return}
+ $network=Get-ItemProperty -LiteralPath 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Internet Settings' -ErrorAction SilentlyContinue
+ if(-not $network -or $network.ProxyEnable -ne 1 -or -not $network.ProxyServer){return}
+ $proxy=[string]$network.ProxyServer
+ if($proxy.Contains('=')){
+  $https=@($proxy.Split(';')|Where-Object{$_ -match '^https='}|Select-Object -First 1)
+  if(-not $https.Count){return};$proxy=$https[0].Substring(6)
+ }
+ if($proxy -notmatch '^https?://'){$proxy='http://'+$proxy}
+ $uri=$null
+ if([Uri]::TryCreate($proxy,[UriKind]::Absolute,[ref]$uri) -and $uri.Scheme -in @('http','https')){
+  $env:HTTPS_PROXY=$proxy
+  Log 'Using the current Windows proxy for this process; system proxy settings unchanged.'
+ }
+}
 function Get-CodeHash([string]$Root){
  $items=Get-ChildItem -LiteralPath $Root -File -Recurse|Where-Object{$_.FullName -notmatch '[\\/](__pycache__|config)[\\/]' -and $_.Name -notmatch '(\.pyc$|^\.env$|\.local\.json$)'}|Sort-Object FullName
  $lines=@($items|ForEach-Object{($_.FullName.Substring($Root.Length).Replace('\','/'))+':'+(Get-FileSha256 $_.FullName)})
@@ -70,6 +86,7 @@ try {
  if(Test-Path -LiteralPath $settingsFile){$settings=Get-Content -LiteralPath $settingsFile -Raw -Encoding UTF8|ConvertFrom-Json}
  if($settings -and $Mode -ne 'Install'){$CodexHome=$settings.codexHome;if(-not $Source){$Source=$settings.source}}
  if(-not $Source){$Source='https://github.com/zhaozhaoqiyuan/codex-plugins-api.git'}
+ Use-WindowsProxy
  $CodexHome=[IO.Path]::GetFullPath($CodexHome);$env:CODEX_HOME=$CodexHome;[IO.Directory]::CreateDirectory($CodexHome)|Out-Null
  $sha=[Security.Cryptography.SHA256]::Create();$script:HomeId=([BitConverter]::ToString($sha.ComputeHash([Text.Encoding]::UTF8.GetBytes($CodexHome.ToLowerInvariant())))).Replace('-','').Substring(0,16);$sha.Dispose()
  $mutex=New-Object Threading.Mutex($false,('Local\CodexApiMarket-'+$script:HomeId))
